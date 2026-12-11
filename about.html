@@ -3,18 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About the Founder | Colorado Commercial Videographer | Mx Market Media</title>
-  <meta name="description" content="Meet Matthew Fudala, founder of Mx Market Media in Northglenn, CO. He personally shoots, edits, and delivers every commercial photo, video, and marketing project across Colorado." />
+  <title>About Matthew | Commercial Videographer & Photographer | Mx Market Media</title>
+  <meta name="description" content="Meet Matthew, founder of MxMarket Media LLC in Northglenn, CO. One person personally films, edits, and delivers every photo, video, and marketing project across the Denver metro." />
   <link rel="canonical" href="https://mxmarketmedia.com/about.html" />
-  <meta property="og:title" content="About the Founder | Mx Market Media" />
-  <meta property="og:description" content="Cinema-grade commercial production and direct-response marketing in Northglenn and the Denver metro—personally shot, edited, and delivered by Matthew Fudala." />
+  <meta property="og:title" content="About Mx Market Media | Northglenn & Denver Photo, Video & Marketing" />
+  <meta property="og:description" content="Owner-led commercial production in Northglenn & Denver. Personally shot, edited, and delivered with zero handoff." />
   <meta property="og:url" content="https://mxmarketmedia.com/about.html" />
   <meta property="og:type" content="website" />
 
   <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
-
   <header>
     <a href="index.html">
       <img src="images/logo.png" alt="Mx Market Media" class="site-logo" onerror="this.onerror=null; this.src='images/logo.webp';" />
@@ -45,48 +44,31 @@
 
   <section class="page-hero">
     <h1>About Mx Market Media</h1>
-    <p>Cinema-grade storytelling, technical precision, and high-volume media delivery tailored for your needs.</p>
+    <p>Commercial photo, video, and direct-response marketing in Northglenn, Denver, and across the Colorado Front Range—personally shot, edited, and delivered.</p>
   </section>
 
   <section class="content-section">
     <div class="info-card">
-      <h3>My Vision & Standards</h3>
-      <p style="color: var(--text-muted); margin-bottom: 15px;">
-        I founded Mx Market Media to deliver modern, high-converting visual media across Colorado's commercial markets. Instead of handing your project off to junior freelancers or bloated agency teams, I personally shoot, edit, and deliver every production—bringing cinema-grade optics and color science into industries that demand visual authority.
+      <h3>Owner-Led Execution From First Shot to Final Delivery</h3>
+      <p style="color: var(--text-muted); margin-bottom: 18px;">
+        Based in Northglenn, Colorado, I founded MxMarket Media LLC to give real estate agents, automotive brands, event organizers, and local businesses cinema-grade visuals and marketing assets without agency bloat or handoffs to junior editors.
       </p>
       <p style="color: var(--text-muted);">
-        Whether capturing luxury real estate listings, high-speed automotive films, live events, or direct-response brand campaigns, my focus remains absolute: clean glass, sharp audio, and rapid turnaround times.
+        When you book a shoot, you work directly with me from planning and on-location filming to color grading, sound design, and final delivery—keeping turnaround fast and every detail tailored to your goals.
       </p>
     </div>
-  </section>
 
-  <section id="booking" class="booking-section">
-    <div class="form-container">
-      <h2 style="text-align: center; margin-bottom: 25px; color: #FFF;">Start Your Project</h2>
-      <form action="https://formspree.io/f/mkodbawg" method="POST">
-        <div class="form-group">
-          <label for="service">Select Service</label>
-          <select id="service" name="service" required>
-            <option value="Real Estate">Real Estate Media</option>
-            <option value="Automotive">Automotive Media</option>
-            <option value="Event Coverage">Event Coverage</option>
-            <option value="Commercial Marketing">Commercial / Brand</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="name">Your Name</label>
-          <input type="text" id="name" name="name" placeholder="John Doe" required />
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address</label>
-          <input type="email" id="email" name="email" placeholder="john@example.com" required />
-        </div>
-        <div class="form-group">
-          <label for="details">Project Details / Location</label>
-          <textarea id="details" name="details" rows="4" placeholder="Tell me about your timeline or location..."></textarea>
-        </div>
-        <button type="submit" class="btn-gold" style="width: 100%;">Submit Request</button>
-      </form>
+    <div class="info-card">
+      <h3>Our 3-Step Workflow</h3>
+      <p style="color: var(--text-muted); margin-bottom: 10px;">
+        <strong>1. Discovery & Pre-Production:</strong> Lock in your goals, location logistics, and shot list so shoot day runs smoothly.
+      </p>
+      <p style="color: var(--text-muted); margin-bottom: 10px;">
+        <strong>2. On-Location Production:</strong> Capture sharp 4K video, HDR photography, and clean wireless audio using full-frame cinema optics and stabilized rigs.
+      </p>
+      <p style="color: var(--text-muted);">
+        <strong>3. Post-Production & Fast Delivery:</strong> Custom color grading, pacing, and platform-ready exports delivered straight to you on schedule.
+      </p>
     </div>
   </section>
 
@@ -107,28 +89,61 @@
         <h4>Contact & Booking</h4>
         <a href="mailto:matthew@mxmarketmedia.com">Email: matthew@mxmarketmedia.com</a>
         <a href="tel:+17207459644">Phone: +1 (720) 745-9644</a>
-        <a href="#booking" style="color: var(--accent-gold) !important; font-weight: 600; margin-top: 5px;">Book A Shoot ➔</a>
+        <a href="index.html#booking" style="color: var(--accent-gold) !important; font-weight: 600; margin-top: 5px;">Book A Shoot ➔</a>
       </div>
     </div>
     <div class="footer-bottom">© 2026 MxMarket Media LLC • Northglenn, CO. All rights reserved.</div>
   </footer>
 
-  <!-- Floating Booking Icon -->
-  <div class="floating-booking-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matthewfudala10623/booking'}); return false;">
+  <!-- Fast Floating Booking Icon -->
+  <a href="https://calendly.com/matthewfudala10623/booking"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="floating-booking-btn"
+     id="calendlyFloatBtn"
+     aria-label="Book a shoot with Mx Market Media">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
       <line x1="16" y1="2" x2="16" y2="6"></line>
       <line x1="8" y1="2" x2="8" y2="6"></line>
       <line x1="3" y1="10" x2="21" y2="10"></line>
     </svg>
-  </div>
-
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
-  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  </a>
 
   <script>
+    (function () {
+      const CALENDLY_URL = 'https://calendly.com/matthewfudala10623/booking';
+      let calendlyLoading = false;
+
+      function preloadCalendly() {
+        if (calendlyLoading || window.Calendly) return;
+        calendlyLoading = true;
+
+        const css = document.createElement('link');
+        css.rel = 'stylesheet';
+        css.href = 'https://assets.calendly.com/assets/external/widget.css';
+        document.head.appendChild(css);
+
+        const script = document.createElement('script');
+        script.src = 'https://assets.calendly.com/assets/external/widget.js';
+        script.async = true;
+        document.head.appendChild(script);
+      }
+
+      const btn = document.getElementById('calendlyFloatBtn');
+      if (btn) {
+        btn.addEventListener('mouseenter', preloadCalendly, { once: true });
+        btn.addEventListener('touchstart', preloadCalendly, { once: true, passive: true });
+        btn.addEventListener('click', function (e) {
+          if (window.Calendly) {
+            e.preventDefault();
+            Calendly.initPopupWidget({ url: CALENDLY_URL });
+          }
+        });
+      }
+    })();
+
     document.addEventListener('DOMContentLoaded', () => {
-      // Mobile Dropdown Toggle
       document.querySelectorAll('.dropdown').forEach(dropdown => {
         dropdown.addEventListener('click', (e) => {
           document.querySelectorAll('.dropdown').forEach(other => {
@@ -142,13 +157,11 @@
         document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
       });
 
-      // Highlight Active Tab
       const currentPath = window.location.pathname.split("/").pop() || 'index.html';
       document.querySelectorAll('nav a').forEach(link => {
         if (link.getAttribute('href') === currentPath) link.classList.add('active-link');
       });
     });
   </script>
-  
 </body>
 </html>
