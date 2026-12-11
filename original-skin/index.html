@@ -3,130 +3,141 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Original Skin Medspa | Natural Botox, Fillers &amp; Aesthetics in Broomfield, CO</title>
-  <meta name="description" content="Look rested, balanced, and unmistakably like you—never frozen or pressured. Book a free, needle-free 15-minute consultation with owner Shiloh Brown in Broomfield, CO." />
+  <title>Original Skin Medspa | Natural Botox, Filler &amp; Brows in Broomfield, CO</title>
+  <meta name="description" content="Look rested, balanced, and unmistakably like you—never frozen or pressured. Book a free, zero-pressure 15-minute consultation with owner Shiloh Brown at Original Skin Medspa in Broomfield, CO." />
+  <meta property="og:title" content="Original Skin Medspa | Broomfield, CO" />
+  <meta property="og:description" content="Whole-face mapping, conservative BOTOX®, natural lip &amp; cheek balance, and 5× Certified PMU in Broomfield, CO. $0 consultation &amp; upfront pricing." />
+  <meta property="og:type" content="website" />
+
+  <!-- Editorial Serif + Clean Modern Sans Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
+  <!-- Local Medspa Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Original Skin Medspa",
+    "url": "https://originalskinclinic.com",
+    "telephone": "+1-303-438-8555",
+    "email": "info@originalskinclinic.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "6821 W 120th Ave, Suite A",
+      "addressLocality": "Broomfield",
+      "addressRegion": "CO",
+      "postalCode": "80020",
+      "addressCountry": "US"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "85"
+    }
+  }
+  </script>
+
   <style>
     :root {
-      --obsidian: #0e0c0a;
-      --velvet: #191512;
-      --bronze-dark: #251f19;
-      --taupe-mist: #e4d9c9;
-      --silk: #f7f2ea;
-      --alabaster: #fbf8f3;
-      --card-light: rgba(255, 253, 249, 0.88);
-      --gold: #d6b265;
-      --gold-bright: #e7c882;
-      --gold-deep: #9c7932;
-      --ink-dark: #1d1915;
-      --ink-muted: #5d554c;
-      --ink-light: #f6f1e8;
-      --ink-light-muted: rgba(246, 241, 232, 0.74);
-      --border-gold: rgba(214, 178, 101, 0.28);
-      --border-warm: rgba(29, 25, 21, 0.09);
-      --radius-xl: 26px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --shadow-luxury: 0 24px 60px rgba(14, 12, 10, 0.14);
-      --shadow-dark: 0 28px 70px rgba(0, 0, 0, 0.45);
+      --bg-primary: #FAF7F2;
+      --bg-secondary: #F1ECE3;
+      --bg-card: #FFFFFF;
+      --bg-espresso: #231F1D;
+      --bg-espresso-soft: #2E2926;
+      --text-primary: #1F1B18;
+      --text-secondary: #57504A;
+      --text-muted: #7C736B;
+      --text-on-dark: #F8F5F0;
+      --text-on-dark-muted: #C7BEB5;
+      --gold: #C5A059;
+      --gold-hover: #B38D46;
+      --gold-soft: rgba(197, 160, 89, 0.14);
+      --border-light: rgba(35, 31, 29, 0.09);
+      --border-dark: rgba(255, 255, 255, 0.12);
+      --shadow-sm: 0 6px 20px rgba(31, 27, 24, 0.05);
+      --shadow-md: 0 14px 36px rgba(31, 27, 24, 0.08);
+      --shadow-gold: 0 10px 26px rgba(197, 160, 89, 0.28);
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 24px;
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     html {
       scroll-behavior: smooth;
-      background: var(--obsidian);
-      color: var(--ink-dark);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
 
     body {
-      overflow-x: hidden;
-      background: var(--obsidian);
+      margin: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
       line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    /* Golden Haze Selection, Tap & Focus Glow */
-    ::selection {
-      background: rgba(214, 178, 101, 0.32);
-      color: #fff8e6;
-      text-shadow: 0 0 12px rgba(214, 178, 101, 0.5);
+    img {
+      max-width: 100%;
+      display: block;
     }
 
-    a, button, input, select, textarea, [role="button"] {
-      -webkit-tap-highlight-color: rgba(214, 178, 101, 0.24);
+    a {
+      color: inherit;
+      text-decoration: none;
     }
 
-    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 2px solid var(--gold);
-      outline-offset: 3px;
-      box-shadow: 0 0 0 5px rgba(214, 178, 101, 0.22);
-    }
-
-    h1, h2, h3, .serif {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    /* Scroll Reveal Motion */
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
+    button {
+      font-family: inherit;
+      cursor: pointer;
     }
 
     /* Top Trust Ribbon */
-    .top-ribbon {
-      background: rgba(14, 12, 10, 0.96);
-      border-bottom: 1px solid rgba(214, 178, 101, 0.16);
-      padding: 8px 16px;
+    .trust-ribbon {
+      background: var(--bg-espresso);
+      color: var(--text-on-dark);
       text-align: center;
-      font-size: 0.75rem;
-      color: var(--ink-light-muted);
+      font-size: 0.76rem;
+      font-weight: 500;
       letter-spacing: 0.02em;
-    }
-    .top-ribbon strong {
-      color: var(--gold-bright);
-      font-weight: 600;
+      padding: 8px 14px;
+      line-height: 1.4;
     }
 
-    /* Glass Sticky Header */
+    .trust-ribbon span.gold-star {
+      color: var(--gold);
+    }
+
+    /* Single Slim Sticky Header */
     .site-header {
       position: sticky;
       top: 0;
-      z-index: 60;
-      background: rgba(14, 12, 10, 0.82);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid rgba(214, 178, 101, 0.15);
-      transition: background 0.3s ease;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
     }
 
     .header-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 12px 18px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
       gap: 12px;
     }
 
@@ -134,1159 +145,962 @@
       display: flex;
       align-items: center;
       gap: 11px;
-      text-decoration: none;
-      color: #fff;
     }
 
-    .brand-crest {
-      width: 40px;
-      height: 40px;
+    .brand-emblem {
+      width: 38px;
+      height: 38px;
       border-radius: 50%;
-      border: 1px solid rgba(214, 178, 101, 0.45);
-      background: radial-gradient(circle, rgba(214, 178, 101, 0.18), rgba(14, 12, 10, 0.9));
-      display: flex;
+      background: var(--bg-espresso);
+      color: var(--gold);
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      overflow: hidden;
+      font-size: 1rem;
       flex-shrink: 0;
-    }
-
-    .brand-crest img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
+      box-shadow: 0 4px 12px rgba(35, 31, 29, 0.14);
     }
 
     .brand-text {
       display: flex;
       flex-direction: column;
-      line-height: 1.05;
+      line-height: 1.12;
     }
-    .brand-text .title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.15rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: #fff;
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--text-primary);
     }
-    .brand-text .sub {
-      font-size: 0.62rem;
-      letter-spacing: 0.24em;
-      color: var(--gold);
+
+    .brand-sub {
+      font-size: 0.67rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-hover);
       margin-top: 2px;
     }
 
-    .nav-links {
-      display: none;
-      align-items: center;
-      gap: 24px;
-    }
-    .nav-links a {
-      color: var(--ink-light-muted);
-      text-decoration: none;
-      font-size: 0.85rem;
-      font-weight: 500;
-      transition: color 0.2s ease;
-    }
-    .nav-links a:hover {
-      color: var(--gold-bright);
-    }
-
-    .header-cta {
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #16120c;
+    .btn-header {
+      background: var(--gold);
+      color: #1A1612;
       border: none;
       border-radius: 999px;
-      padding: 9px 16px;
-      font-size: 0.8rem;
+      padding: 10px 18px;
+      font-size: 0.84rem;
       font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 8px 24px rgba(214, 178, 101, 0.25);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
       white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(197, 160, 89, 0.25);
+      transition: background 0.18s ease, transform 0.18s ease;
     }
-    .header-cta:hover {
+
+    .btn-header:hover {
+      background: var(--gold-hover);
       transform: translateY(-1px);
-      box-shadow: 0 12px 28px rgba(214, 178, 101, 0.38);
     }
 
-    @media (min-width: 860px) {
-      .nav-links { display: flex; }
+    /* Container & Section Spacing */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 18px;
     }
 
-    /* ============================================================
-       1. CINEMATIC HERO WITH AMBIENT PHOTOGRAPHY & SMOOTH FADE
-       ============================================================ */
-    .hero {
-      position: relative;
-      padding: 52px 0 88px;
-      color: var(--ink-light);
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 75% 22%, rgba(214, 178, 101, 0.16), transparent 52%),
-        radial-gradient(circle at 15% 75%, rgba(156, 121, 50, 0.14), transparent 55%),
-        linear-gradient(180deg, #0e0c0a 0%, #171310 68%, #221c16 100%);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 36px;
-      align-items: center;
-    }
-
-    @media (min-width: 920px) {
-      .hero { padding: 76px 0 110px; }
-      .hero-grid {
-        grid-template-columns: 1.12fr 0.88fr;
-        gap: 48px;
-      }
+    section {
+      padding: 48px 0;
+      scroll-margin-top: 72px;
     }
 
     .eyebrow-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: rgba(214, 178, 101, 0.1);
-      border: 1px solid rgba(214, 178, 101, 0.28);
-      color: var(--gold-bright);
-      font-size: 0.7rem;
+      gap: 7px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      color: var(--text-secondary);
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
     }
 
     .eyebrow-dot {
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: var(--gold-bright);
-      box-shadow: 0 0 10px var(--gold-bright);
+      background: var(--gold);
+      flex-shrink: 0;
     }
 
-    .hero h1 {
-      font-size: clamp(2.55rem, 6.2vw, 4.15rem);
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      font-weight: 600;
+      margin: 0;
+      color: var(--text-primary);
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: 32px 0 44px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.35rem, 6.2vw, 3.65rem);
       line-height: 1.06;
-      color: #fffaf2;
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: #9E7932;
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      margin: 0 0 24px;
+      max-width: 560px;
+    }
+
+    .cta-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
       margin-bottom: 20px;
     }
 
-    .hero h1 em {
-      font-style: italic;
-      color: var(--gold-bright);
-      font-weight: 500;
-    }
-
-    .hero-sub {
-      font-size: 1.03rem;
-      color: var(--ink-light-muted);
-      max-width: 540px;
-      margin-bottom: 28px;
-      line-height: 1.68;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
-
-    @media (min-width: 540px) {
-      .hero-actions {
-        flex-direction: row;
-        align-items: center;
-      }
-    }
-
-    .btn-primary-gold {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      background: linear-gradient(135deg, #ebd08c 0%, #cfa756 100%);
-      color: #16120c;
-      font-weight: 700;
-      font-size: 0.96rem;
-      padding: 16px 28px;
-      border-radius: 999px;
-      border: none;
-      text-decoration: none;
-      cursor: pointer;
-      box-shadow: 0 14px 34px rgba(214, 178, 101, 0.3);
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .btn-primary-gold:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 42px rgba(214, 178, 101, 0.42);
-    }
-
-    .btn-glass {
+    .btn-primary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.05);
-      color: #f6f1e8;
-      border: 1px solid rgba(214, 178, 101, 0.3);
-      padding: 15px 24px;
+      background: var(--gold);
+      color: #1A1612;
+      border: none;
       border-radius: 999px;
-      font-size: 0.92rem;
+      padding: 15px 28px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-gold);
+      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 14px 24px;
+      font-size: 0.94rem;
       font-weight: 600;
-      text-decoration: none;
-      cursor: pointer;
-      backdrop-filter: blur(10px);
-      transition: background 0.2s ease, border-color 0.2s ease;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.18s ease, background 0.18s ease;
     }
 
-    .btn-glass:hover {
-      background: rgba(214, 178, 101, 0.12);
-      border-color: var(--gold-bright);
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      background: #FFFDF9;
     }
 
-    .hero-reassurance {
-      font-size: 0.8rem;
-      color: rgba(246, 241, 232, 0.62);
+    .hero-checks {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px 14px;
+      gap: 10px 20px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      font-weight: 500;
     }
 
-    /* Hero Editorial Visual Frame */
+    .hero-checks span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .check-icon {
+      color: #8F6D29;
+      font-weight: 700;
+    }
+
+    /* Hero Sunlit Visual Card */
     .hero-visual-card {
       position: relative;
-      border-radius: var(--radius-xl);
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid rgba(214, 178, 101, 0.32);
-      box-shadow: var(--shadow-dark);
-      aspect-ratio: 4 / 4.7;
-      background: #1b1612;
+      background: linear-gradient(135deg, #EAE1D3 0%, #DFD3C1 100%);
+      aspect-ratio: 4 / 3;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-light);
     }
 
     .hero-visual-card img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
-      animation: slowKenBurns 18s ease-in-out infinite alternate;
     }
 
-    @keyframes slowKenBurns {
-      0% { transform: scale(1) translate(0, 0); }
-      100% { transform: scale(1.07) translate(-1%, -1%); }
-    }
-
-    .hero-visual-overlay {
+    .visual-caption-badge {
       position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(14, 12, 10, 0.12) 0%, rgba(14, 12, 10, 0.25) 55%, rgba(14, 12, 10, 0.92) 100%);
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
       display: flex;
-      flex-direction: column;
-      justify-content: flex-end;
-      padding: 24px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
     }
 
-    .hero-quote-chip {
-      background: rgba(20, 17, 14, 0.78);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(214, 178, 101, 0.28);
-      border-radius: 16px;
-      padding: 16px 18px;
+    .visual-caption-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-primary);
     }
 
-    .hero-quote-chip p {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-style: italic;
-      font-size: 1.12rem;
-      line-height: 1.4;
-      color: #fffaf2;
-      margin-bottom: 6px;
-    }
-
-    .hero-quote-chip span {
+    .visual-caption-sub {
       font-size: 0.74rem;
-      color: var(--gold-bright);
-      font-weight: 600;
-      letter-spacing: 0.03em;
+      color: var(--text-secondary);
     }
 
-    /* ============================================================
-       SMOOTH ATMOSPHERIC TRANSITION: OBSIDIAN -> WARM SILK
-       ============================================================ */
-    .atmosphere-dissolve-to-light {
-      background: linear-gradient(180deg, #221c16 0%, #3a3026 18%, #8f7e68 46%, #dfd3c2 74%, #f7f2ea 100%);
-      padding: 36px 0 64px;
-      position: relative;
+    .badge-tag {
+      background: var(--gold-soft);
+      color: #7E5E20;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
     }
 
-    /* ============================================================
-       2. INTERACTIVE VIDEO WALKTHROUGH SHOWCASE
-       ============================================================ */
-    .walkthrough-shell {
-      background: rgba(22, 18, 15, 0.92);
-      backdrop-filter: blur(18px);
-      border: 1px solid rgba(214, 178, 101, 0.32);
-      border-radius: var(--radius-xl);
-      padding: 22px;
-      color: var(--ink-light);
-      box-shadow: var(--shadow-dark);
+    /* Client Reviews Stack */
+    .reviews-section {
+      padding-top: 12px;
+      padding-bottom: 48px;
     }
 
-    @media (min-width: 768px) {
-      .walkthrough-shell { padding: 34px; }
-    }
-
-    .walkthrough-header {
+    .reviews-header {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: flex-end;
-      gap: 14px;
+      justify-content: space-between;
+      gap: 12px;
       margin-bottom: 22px;
     }
 
-    .walkthrough-header h2 {
-      font-size: clamp(1.85rem, 4vw, 2.55rem);
-      color: #fffaf2;
+    .section-heading {
+      font-size: clamp(1.9rem, 4.8vw, 2.65rem);
       line-height: 1.12;
-    }
-
-    .walkthrough-tag {
-      display: inline-block;
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-      margin-bottom: 6px;
-    }
-
-    .video-stage-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 22px;
-      align-items: stretch;
-    }
-
-    @media (min-width: 880px) {
-      .video-stage-grid {
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 28px;
-      }
-    }
-
-    .video-frame {
-      position: relative;
-      border-radius: 18px;
-      overflow: hidden;
-      aspect-ratio: 16 / 10;
-      background: #0d0b09;
-      border: 1px solid rgba(214, 178, 101, 0.25);
-    }
-
-    .video-frame video,
-    .video-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: opacity 0.45s ease, transform 6s ease;
-    }
-
-    .video-frame-hud {
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(180deg, rgba(14, 12, 10, 0.35) 0%, transparent 38%, rgba(14, 12, 10, 0.88) 100%);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 16px;
-    }
-
-    .hud-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .rec-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      background: rgba(14, 12, 10, 0.74);
-      border: 1px solid rgba(214, 178, 101, 0.35);
-      border-radius: 999px;
-      padding: 5px 12px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      color: #fff;
-    }
-
-    .rec-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--gold-bright);
-      animation: pulseGold 1.8s infinite;
-    }
-
-    @keyframes pulseGold {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.8); }
-    }
-
-    .hud-bottom {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .hud-caption {
-      font-size: 0.9rem;
-      color: #fffaf2;
-      font-weight: 500;
-    }
-
-    .hud-progress-track {
-      height: 4px;
-      background: rgba(255, 255, 255, 0.18);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-
-    .hud-progress-fill {
-      height: 100%;
-      width: 25%;
-      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
-      border-radius: 999px;
-      transition: width 0.4s ease;
-    }
-
-    /* Interactive 4-Step Chapter List */
-    .chapter-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      justify-content: center;
-    }
-
-    .chapter-btn {
-      width: 100%;
-      text-align: left;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(214, 178, 101, 0.18);
-      border-radius: 14px;
-      padding: 13px 15px;
-      color: var(--ink-light);
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-
-    .chapter-btn:hover {
-      background: rgba(214, 178, 101, 0.1);
-      border-color: rgba(214, 178, 101, 0.42);
-    }
-
-    .chapter-btn.active {
-      background: linear-gradient(135deg, rgba(214, 178, 101, 0.2), rgba(214, 178, 101, 0.08));
-      border-color: var(--gold-bright);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
-    }
-
-    .chapter-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 3px;
-    }
-
-    .chapter-title {
-      font-weight: 700;
-      font-size: 0.9rem;
-      color: #fffaf2;
-    }
-
-    .chapter-time {
-      font-size: 0.72rem;
-      color: var(--gold-bright);
-      font-weight: 600;
-    }
-
-    .chapter-desc {
-      font-size: 0.8rem;
-      color: var(--ink-light-muted);
-      line-height: 1.45;
-    }
-
-    /* ============================================================
-       3. SILK ALABASTER EDITORIAL BAND (TREATMENTS + SLIDER)
-       ============================================================ */
-    .silk-band {
-      background:
-        radial-gradient(circle at 85% 18%, rgba(214, 178, 101, 0.14), transparent 45%),
-        radial-gradient(circle at 12% 72%, rgba(214, 178, 101, 0.12), transparent 48%),
-        linear-gradient(180deg, #f7f2ea 0%, #fbf8f3 52%, #f2ebe0 100%);
-      padding: 40px 0 84px;
-      color: var(--ink-dark);
-    }
-
-    .section-head {
-      text-align: center;
-      max-width: 650px;
-      margin: 0 auto 32px;
-    }
-
-    .section-pill {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(156, 121, 50, 0.1);
-      border: 1px solid rgba(156, 121, 50, 0.22);
-      color: var(--gold-deep);
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(2.05rem, 4.5vw, 3rem);
-      line-height: 1.1;
-      color: var(--ink-dark);
-      margin-bottom: 12px;
-    }
-
-    .section-head p {
-      color: var(--ink-muted);
-      font-size: 0.98rem;
-    }
-
-    /* Interactive Treatment Tab Pills */
-    .treatment-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 9px;
-      margin-bottom: 26px;
-    }
-
-    .t-tab {
-      background: rgba(255, 255, 255, 0.78);
-      border: 1px solid var(--border-warm);
-      color: var(--ink-dark);
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.22s ease;
-    }
-
-    .t-tab:hover {
-      border-color: var(--gold-deep);
-      background: #fff;
-    }
-
-    .t-tab.active {
-      background: var(--obsidian);
-      color: var(--gold-bright);
-      border-color: var(--obsidian);
-      box-shadow: 0 10px 24px rgba(14, 12, 10, 0.16);
-    }
-
-    /* Visual Treatment Showcase Card */
-    .treatment-showcase {
-      background: var(--card-light);
-      border: 1px solid rgba(156, 121, 50, 0.2);
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-luxury);
-      display: grid;
-      grid-template-columns: 1fr;
-    }
-
-    @media (min-width: 860px) {
-      .treatment-showcase {
-        grid-template-columns: 0.95fr 1.05fr;
-      }
-    }
-
-    .treatment-media {
-      position: relative;
-      min-height: 270px;
-      background: #e6ddd0;
-      overflow: hidden;
-    }
-
-    .treatment-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.6s ease, opacity 0.35s ease;
-    }
-
-    .specialist-badge {
-      position: absolute;
-      bottom: 14px;
-      left: 14px;
-      background: rgba(14, 12, 10, 0.84);
-      backdrop-filter: blur(10px);
-      color: #fffaf2;
-      border: 1px solid rgba(214, 178, 101, 0.35);
-      border-radius: 999px;
-      padding: 6px 14px;
-      font-size: 0.75rem;
-      font-weight: 600;
-    }
-
-    .treatment-body {
-      padding: 26px 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    @media (min-width: 768px) {
-      .treatment-body { padding: 36px; }
-    }
-
-    .treatment-body h3 {
-      font-size: clamp(1.65rem, 3.2vw, 2.2rem);
-      line-height: 1.15;
-      margin-bottom: 10px;
-      color: var(--ink-dark);
-    }
-
-    .treatment-body p {
-      color: var(--ink-muted);
-      font-size: 0.95rem;
-      line-height: 1.68;
-    }
-
-    .protocol-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      margin-top: 16px;
-    }
-
-    .protocol-item {
-      background: rgba(247, 242, 234, 0.9);
-      border: 1px solid var(--border-warm);
-      border-radius: 12px;
-      padding: 11px 13px;
-    }
-
-    .protocol-item span {
-      display: block;
-      font-size: 0.67rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--gold-deep);
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .protocol-item strong {
-      font-size: 0.84rem;
-      color: var(--ink-dark);
-    }
-
-    /* ============================================================
-       4. INTERACTIVE BEFORE / AFTER NATURAL BALANCE SLIDER
-       ============================================================ */
-    .ba-section {
-      margin-top: 68px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 28px;
-      align-items: center;
-      background: rgba(255, 253, 249, 0.72);
-      border: 1px solid rgba(156, 121, 50, 0.2);
-      border-radius: var(--radius-xl);
-      padding: 24px;
-      box-shadow: var(--shadow-luxury);
-    }
-
-    @media (min-width: 880px) {
-      .ba-section {
-        grid-template-columns: 0.9fr 1.1fr;
-        padding: 36px;
-        gap: 38px;
-      }
-    }
-
-    .ba-slider {
-      position: relative;
-      height: 320px;
-      border-radius: 18px;
-      overflow: hidden;
-      user-select: none;
-      touch-action: pan-y;
-      background: #1b1714;
-      border: 1px solid rgba(214, 178, 101, 0.35);
-    }
-
-    .ba-slider img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-      display: block;
-    }
-
-    .ba-before-tone {
-      filter: contrast(0.92) saturate(0.72) brightness(0.9);
-    }
-
-    .ba-after {
-      clip-path: inset(0 50% 0 0);
-      filter: contrast(1.03) saturate(1.08) brightness(1.04);
-    }
-
-    .ba-divider {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: 50%;
-      width: 2px;
-      background: var(--gold-bright);
-      box-shadow: 0 0 12px rgba(0, 0, 0, 0.75);
-      pointer-events: none;
-      transform: translateX(-50%);
-    }
-
-    .ba-knob {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #16120c;
-      font-weight: 800;
-      font-size: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transform: translate(-50%, -50%);
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
-      pointer-events: none;
-    }
-
-    .ba-slider input[type="range"] {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      margin: 0;
-      opacity: 0;
-      cursor: ew-resize;
-      z-index: 3;
-    }
-
-    .ba-badge {
-      position: absolute;
-      top: 12px;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      background: rgba(14, 12, 10, 0.74);
-      backdrop-filter: blur(8px);
-      color: #fff;
-      pointer-events: none;
-      z-index: 2;
-    }
-    .ba-badge-after { left: 12px; color: var(--gold-bright); }
-    .ba-badge-before { right: 12px; }
-
-    /* ============================================================
-       SMOOTH ATMOSPHERIC TRANSITION: SILK -> VELVET OBSIDIAN
-       ============================================================ */
-    .atmosphere-dissolve-to-dark {
-      background: linear-gradient(180deg, #f2ebe0 0%, #c8b9a3 22%, #594b3b 52%, #1d1813 80%, #0e0c0a 100%);
-      height: 110px;
-    }
-
-    /* ============================================================
-       5. "SECOND HOME" MEET SHILOH & SPECIALISTS (VELVET OBSIDIAN)
-       ============================================================ */
-    .owner-sanctuary {
-      background:
-        radial-gradient(circle at 22% 20%, rgba(214, 178, 101, 0.14), transparent 50%),
-        radial-gradient(circle at 82% 78%, rgba(214, 178, 101, 0.1), transparent 50%),
-        #0e0c0a;
-      color: var(--ink-light);
-      padding: 24px 0 88px;
-    }
-
-    .owner-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    @media (min-width: 900px) {
-      .owner-grid {
-        grid-template-columns: 0.85fr 1.15fr;
-        gap: 48px;
-      }
-    }
-
-    .owner-portrait-stack {
-      position: relative;
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      border: 1px solid rgba(214, 178, 101, 0.34);
-      box-shadow: var(--shadow-dark);
-      aspect-ratio: 4 / 4.8;
-      background: #181410;
-    }
-
-    .owner-portrait-stack img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .owner-crest-float {
-      position: absolute;
-      top: 16px;
-      right: 16px;
-      width: 66px;
-      height: 66px;
-      border-radius: 50%;
-      background: rgba(14, 12, 10, 0.86);
-      border: 1px solid rgba(214, 178, 101, 0.45);
-      padding: 6px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-    }
-
-    .owner-crest-float img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      border-radius: 50%;
-    }
-
-    .owner-portrait-caption {
-      position: absolute;
-      inset: auto 0 0 0;
-      padding: 20px;
-      background: linear-gradient(180deg, transparent 0%, rgba(14, 12, 10, 0.94) 100%);
-    }
-
-    .owner-portrait-caption strong {
-      display: block;
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 1.45rem;
-      color: #fffaf2;
-    }
-
-    .owner-portrait-caption span {
-      font-size: 0.78rem;
-      color: var(--gold-bright);
-    }
-
-    .promise-cards {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 24px;
-    }
-
-    @media (min-width: 600px) {
-      .promise-cards { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    .promise-card {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(214, 178, 101, 0.2);
-      border-radius: 16px;
-      padding: 16px 18px;
-      transition: border-color 0.25s ease, transform 0.25s ease;
-    }
-
-    .promise-card:hover {
-      border-color: var(--gold-bright);
-      transform: translateY(-2px);
-    }
-
-    .promise-num {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      color: var(--gold-bright);
-      margin-bottom: 4px;
-    }
-
-    .promise-card h4 {
-      font-size: 0.95rem;
-      color: #fffaf2;
-      margin-bottom: 4px;
-    }
-
-    .promise-card p {
-      font-size: 0.82rem;
-      color: var(--ink-light-muted);
-      line-height: 1.5;
-    }
-
-    /* Specialists Strip */
-    .team-strip {
-      margin-top: 56px;
-      padding-top: 44px;
-      border-top: 1px solid rgba(214, 178, 101, 0.16);
-    }
-
-    .team-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-      margin-top: 24px;
-    }
-
-    @media (min-width: 768px) {
-      .team-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
-    .team-card {
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid rgba(214, 178, 101, 0.18);
-      border-radius: 18px;
-      padding: 20px;
-    }
-
-    .team-role {
-      font-size: 0.68rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--gold-bright);
-      font-weight: 700;
-      margin-bottom: 4px;
-    }
-
-    .team-card h3 {
-      font-size: 1.45rem;
-      color: #fffaf2;
       margin-bottom: 8px;
     }
 
-    .team-card p {
-      font-size: 0.85rem;
-      color: var(--ink-light-muted);
-      line-height: 1.55;
-    }
-
-    /* ============================================================
-       6. FILTERABLE PATIENT STORIES & CHAMPAGNE CLOSING CTA
-       ============================================================ */
-    .reviews-champagne {
-      background:
-        radial-gradient(circle at 50% 0%, rgba(214, 178, 101, 0.16), transparent 55%),
-        linear-gradient(180deg, #161310 0%, #2b231b 16%, #efe6d8 48%, #f8f4ed 100%);
-      padding: 64px 0 110px;
-    }
-
-    .review-filters {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 8px;
-      margin-bottom: 26px;
-    }
-
-    .r-filter {
-      background: rgba(255, 255, 255, 0.82);
-      border: 1px solid var(--border-warm);
-      color: var(--ink-dark);
-      padding: 8px 16px;
-      border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .r-filter.active {
-      background: var(--obsidian);
-      color: var(--gold-bright);
-      border-color: var(--obsidian);
+    .section-sub {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin: 0;
+      max-width: 600px;
     }
 
     .reviews-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
     }
 
-    @media (min-width: 768px) {
-      .reviews-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
     .review-card {
-      background: rgba(255, 253, 249, 0.92);
-      border: 1px solid rgba(156, 121, 50, 0.2);
-      border-radius: 20px;
-      padding: 24px;
-      box-shadow: 0 14px 36px rgba(14, 12, 10, 0.08);
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
     }
 
-    .review-card.hidden {
-      display: none;
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
     }
 
     .review-stars {
-      color: #c5983c;
+      color: var(--gold);
       font-size: 0.9rem;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
     }
 
-    .review-card blockquote {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-style: italic;
+    .review-tag {
+      background: var(--bg-secondary);
+      color: var(--text-secondary);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .review-quote {
+      font-family: var(--font-serif);
       font-size: 1.18rem;
-      line-height: 1.48;
-      color: var(--ink-dark);
+      font-style: italic;
+      line-height: 1.45;
+      color: var(--text-primary);
+      margin: 0;
     }
 
     .review-author {
-      font-size: 0.76rem;
-      font-weight: 700;
-      color: var(--gold-deep);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      border-top: 1px solid var(--border-light);
+      padding-top: 12px;
     }
 
-    /* Final Invitation Card */
-    .final-invite {
-      margin-top: 64px;
-      background: linear-gradient(145deg, #161310 0%, #241d17 100%);
-      border: 1px solid rgba(214, 178, 101, 0.36);
-      border-radius: var(--radius-xl);
+    /* Dark Anchor Contrast Section: First 15 Minutes Interactive Studio Preview */
+    .studio-preview-section {
+      background: var(--bg-espresso);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-lg);
       padding: 36px 24px;
-      text-align: center;
-      color: var(--ink-light);
-      box-shadow: var(--shadow-dark);
+      margin: 0 auto;
+      box-shadow: var(--shadow-md);
     }
 
-    @media (min-width: 768px) {
-      .final-invite { padding: 54px 44px; }
+    .studio-preview-section .eyebrow-pill {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--border-dark);
+      color: var(--gold);
     }
 
-    .final-invite h2 {
-      font-size: clamp(2.1rem, 4.8vw, 3.2rem);
-      color: #fffaf2;
-      margin-bottom: 14px;
-      line-height: 1.1;
+    .studio-preview-section .section-heading {
+      color: #FFFFFF;
     }
 
-    .final-invite p {
-      color: var(--ink-light-muted);
-      max-width: 560px;
-      margin: 0 auto 26px;
-      font-size: 0.98rem;
+    .studio-preview-section .section-sub {
+      color: var(--text-on-dark-muted);
+      margin-bottom: 24px;
     }
 
-    .footer-meta {
-      margin-top: 32px;
-      padding-top: 22px;
-      border-top: 1px solid rgba(214, 178, 101, 0.16);
-      font-size: 0.8rem;
-      color: var(--ink-light-muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px 20px;
+    .preview-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 24px;
+      align-items: stretch;
     }
 
-    .footer-meta a {
-      color: var(--gold-bright);
-      text-decoration: none;
+    .preview-stage {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: linear-gradient(145deg, #352F2B, #1D1917);
+      min-height: 270px;
+      border: 1px solid var(--border-dark);
     }
 
-    /* Smart Floating Concierge Bar (Auto-hides near bottom CTA) */
-    .floating-bar {
-      position: fixed;
-      bottom: 14px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: calc(100% - 24px);
-      max-width: 520px;
-      z-index: 70;
-      background: rgba(16, 13, 11, 0.9);
-      backdrop-filter: blur(16px);
-      border: 1px solid rgba(214, 178, 101, 0.34);
+    .preview-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.25s ease;
+    }
+
+    .preview-stage-overlay {
+      position: absolute;
+      inset: auto 0 0 0;
+      background: linear-gradient(to top, rgba(22, 19, 17, 0.94) 0%, rgba(22, 19, 17, 0.65) 65%, transparent 100%);
+      padding: 28px 18px 18px;
+    }
+
+    .preview-counter {
+      display: inline-block;
+      background: var(--gold);
+      color: #1A1612;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
       border-radius: 999px;
-      padding: 7px 8px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55);
-      transition: opacity 0.3s ease, transform 0.3s ease;
+      margin-bottom: 6px;
     }
 
-    .floating-bar.is-hidden {
-      opacity: 0;
-      pointer-events: none;
-      transform: translate(-50%, 24px);
+    .preview-stage-title {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: #FFFFFF;
+      margin: 0 0 4px;
     }
 
-    .icon-circle {
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid rgba(214, 178, 101, 0.32);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--gold-bright);
+    .preview-stage-desc {
+      font-size: 0.85rem;
+      color: var(--text-on-dark-muted);
+      margin: 0;
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--bg-espresso-soft);
+      border: 1px solid var(--border-dark);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      color: var(--text-on-dark);
+      transition: border-color 0.18s ease, background 0.18s ease, transform 0.15s ease;
+    }
+
+    .step-btn:hover {
+      border-color: rgba(197, 160, 89, 0.55);
+    }
+
+    .step-btn.active {
+      background: rgba(197, 160, 89, 0.13);
+      border-color: var(--gold);
+    }
+
+    .step-btn-top {
       display: flex;
       align-items: center;
-      justify-content: center;
-      text-decoration: none;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 5px;
+    }
+
+    .step-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: #FFFFFF;
+    }
+
+    .step-badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: rgba(197, 160, 89, 0.14);
+      padding: 3px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
       flex-shrink: 0;
     }
 
-    .bar-main-btn {
-      flex: 1;
-      height: 42px;
-      border-radius: 999px;
-      border: none;
-      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #16120c;
-      font-weight: 700;
+    .step-desc {
       font-size: 0.86rem;
-      cursor: pointer;
+      color: var(--text-on-dark-muted);
+      margin: 0;
+      line-height: 1.5;
     }
 
-    /* Consultation Booking Modal */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(10, 8, 7, 0.82);
-      backdrop-filter: blur(12px);
-      display: none;
+    /* Interactive Focus Area Explorer */
+    .focus-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 24px;
+    }
+
+    .focus-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .focus-tab {
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 11px 20px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.18s ease;
+    }
+
+    .focus-tab:hover {
+      border-color: var(--gold);
+    }
+
+    .focus-tab.active {
+      background: var(--bg-espresso);
+      color: #FFFFFF;
+      border-color: var(--bg-espresso);
+    }
+
+    .focus-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+
+    .focus-media {
+      position: relative;
+      background: linear-gradient(135deg, #EAE1D3 0%, #DFD3C1 100%);
+      min-height: 250px;
+    }
+
+    .focus-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .focus-provider-pill {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      background: var(--bg-espresso);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.22);
+    }
+
+    .focus-body {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .focus-title {
+      font-size: clamp(1.7rem, 4vw, 2.2rem);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .focus-desc {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      margin: 0 0 18px;
+    }
+
+    .focus-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .focus-bullets li {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .focus-bullets li span.sparkle {
+      color: var(--gold-hover);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .spec-tile {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      padding: 13px 14px;
+    }
+
+    .spec-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold-hover);
+      margin-bottom: 4px;
+    }
+
+    .spec-value {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .focus-cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+    }
+
+    .focus-subnote {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Whole-Face Harmony Interactive Comparison Card */
+    .harmony-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 28px 22px;
+      margin-top: 28px;
+    }
+
+    .harmony-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .harmony-title {
+      font-size: 1.35rem;
+      font-weight: 700;
+      font-family: var(--font-sans);
+      margin-bottom: 4px;
+    }
+
+    .harmony-sub {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .compare-toggle {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .compare-pill {
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.18s ease;
+    }
+
+    .compare-pill.active {
+      background: var(--bg-espresso);
+      color: #FFFFFF;
+    }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .compare-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: all 0.2s ease;
+    }
+
+    .compare-box.highlighted {
+      border-color: var(--gold);
+      box-shadow: 0 8px 24px rgba(197, 160, 89, 0.16);
+    }
+
+    .compare-box.dimmed {
+      opacity: 0.62;
+    }
+
+    .compare-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .compare-badge.good {
+      background: var(--gold-soft);
+      color: #7E5E20;
+    }
+
+    .compare-badge.bad {
+      background: rgba(35, 31, 29, 0.07);
+      color: var(--text-muted);
+    }
+
+    .compare-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Care Team Section */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .team-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: var(--bg-espresso);
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      display: flex;
       align-items: center;
       justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .team-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .team-role {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold-hover);
+      margin-bottom: 4px;
+    }
+
+    .team-name {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .team-bio {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 780px;
+      margin: 24px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 18px 20px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .faq-icon {
+      color: var(--gold-hover);
+      font-size: 1.25rem;
+      line-height: 1;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      font-size: 0.91rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    /* Final Conversion Card & Footer */
+    .final-cta-card {
+      background: var(--bg-espresso);
+      color: var(--text-on-dark);
+      border-radius: var(--radius-lg);
+      padding: 40px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .final-cta-title {
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      color: #FFFFFF;
+      margin-bottom: 12px;
+      line-height: 1.12;
+    }
+
+    .final-cta-desc {
+      max-width: 520px;
+      margin: 0 auto 26px;
+      color: var(--text-on-dark-muted);
+      font-size: 0.98rem;
+    }
+
+    .final-cta-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      max-width: 360px;
+      margin: 0 auto 28px;
+    }
+
+    .final-cta-buttons .btn-primary,
+    .final-cta-buttons .btn-dark-outline {
+      width: 100%;
+    }
+
+    .btn-dark-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #FFFFFF;
+      border: 1px solid var(--border-dark);
+      border-radius: 999px;
+      padding: 14px 24px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .btn-dark-outline:hover {
+      border-color: var(--gold);
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .final-meta {
+      border-top: 1px solid var(--border-dark);
+      padding-top: 22px;
+      font-size: 0.85rem;
+      color: var(--text-on-dark-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .final-meta a {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* Interactive Booking Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(24, 20, 18, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       padding: 16px;
+      align-items: center;
+      justify-content: center;
+      overflow-y: auto;
     }
 
     .modal-backdrop.open {
@@ -1294,15 +1108,14 @@
     }
 
     .modal-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-lg);
       width: 100%;
       max-width: 460px;
-      background: #171310;
-      border: 1px solid rgba(214, 178, 101, 0.36);
-      border-radius: 24px;
       padding: 26px 22px;
-      color: var(--ink-light);
       position: relative;
-      box-shadow: var(--shadow-dark);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
     }
 
     .modal-close {
@@ -1312,842 +1125,888 @@
       width: 34px;
       height: 34px;
       border-radius: 50%;
-      border: 1px solid rgba(214, 178, 101, 0.28);
-      background: rgba(255, 255, 255, 0.05);
-      color: #fff;
+      border: 1px solid var(--border-light);
+      background: var(--bg-card);
+      color: var(--text-primary);
       font-size: 1.1rem;
-      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .modal-card h3 {
+    .modal-title {
       font-size: 1.85rem;
-      color: #fffaf2;
+      line-height: 1.15;
       margin-bottom: 6px;
+      padding-right: 34px;
     }
 
-    .modal-card p {
-      font-size: 0.86rem;
-      color: var(--ink-light-muted);
-      margin-bottom: 18px;
+    .modal-sub {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin: 0 0 18px;
     }
 
-    .field-group {
-      margin-bottom: 12px;
+    .form-field {
+      margin-bottom: 13px;
     }
 
-    .field-group label {
+    .form-field label {
       display: block;
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: var(--gold-bright);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-primary);
       margin-bottom: 5px;
     }
 
-    .field-group input,
-    .field-group select {
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
       width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-light);
+      border-radius: var(--radius-sm);
       padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(214, 178, 101, 0.26);
-      background: rgba(255, 255, 255, 0.05);
-      color: #fff;
-      font-size: 0.9rem;
       font-family: inherit;
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      outline: none;
     }
 
-    .field-group select option {
-      background: #171310;
-      color: #fff;
+    .form-field input:focus,
+    .form-field select:focus,
+    .form-field textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px var(--gold-soft);
+    }
+
+    .modal-success {
+      display: none;
+      text-align: center;
+      padding: 16px 6px;
+    }
+
+    .modal-success.visible {
+      display: block;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 860px) {
+      .hero-grid,
+      .preview-layout,
+      .focus-card,
+      .reviews-grid,
+      .team-grid,
+      .compare-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-section {
+        padding-top: 22px;
+      }
+
+      .preview-stage {
+        min-height: 230px;
+      }
+
+      .focus-media {
+        min-height: 215px;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .brand-title {
+        font-size: 1.1rem;
+      }
+
+      .btn-header {
+        padding: 9px 14px;
+        font-size: 0.8rem;
+      }
+
+      .cta-stack .btn-primary,
+      .cta-stack .btn-secondary {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Authority Bar -->
-  <div class="top-ribbon">
-    <strong>&#9733; 4.9 (85+ Google Reviews)</strong> &bull; Allergan&reg; Diamond Partner (Top 7% USA) &bull; Broomfield, CO
+  <!-- Top Trust Ribbon -->
+  <div class="trust-ribbon">
+    <span class="gold-star">★</span> <strong>4.9</strong> (85+ Google Reviews) &bull; Allergan® Diamond Partner (Top 7% USA) &bull; Broomfield, CO
   </div>
 
-  <!-- Glass Sticky Header -->
+  <!-- Single Slim Sticky Header -->
   <header class="site-header">
-    <div class="container header-inner">
-      <a href="#top" class="brand-lockup">
-        <div class="brand-crest">
-          <img src="images/os-logo-icon.png" alt="Original Skin Medspa Crest" onerror="this.style.display='none'; this.parentElement.innerHTML='&#10022;';" />
-        </div>
-        <div class="brand-text">
-          <span class="title">ORIGINAL SKIN</span>
-          <span class="sub">MEDSPA &bull; BROOMFIELD</span>
-        </div>
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Original Skin Medspa Broomfield Home">
+        <span class="brand-emblem" aria-hidden="true">✦</span>
+        <span class="brand-text">
+          <span class="brand-title">ORIGINAL SKIN</span>
+          <span class="brand-sub">Medspa &bull; Broomfield</span>
+        </span>
       </a>
-
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#walkthrough">First 15 Mins</a>
-        <a href="#treatments">Treatments</a>
-        <a href="#natural-results">Natural Balance</a>
-        <a href="#shiloh">Meet Shiloh</a>
-        <a href="#stories">Patient Stories</a>
-      </nav>
-
-      <button type="button" class="header-cta" data-open-modal="Free 15-Min Consultation">
+      <button type="button" class="btn-header" onclick="openBookingModal('Free 15-Min Consultation')">
         Free 15-Min Chat
       </button>
     </div>
   </header>
 
-  <!-- 1. CINEMATIC HERO -->
-  <section id="top" class="hero">
-    <div class="container hero-grid">
-      <div class="reveal is-visible">
-        <div class="eyebrow-pill">
-          <span class="eyebrow-dot"></span>
-          Under New Ownership &bull; Remodeled Broomfield Studio
-        </div>
+  <main id="top">
 
-        <h1>
-          Look rested, balanced, and unmistakably like you&mdash;<em>never frozen or pressured.</em>
-        </h1>
-
-        <p class="hero-sub">
-          Putting off Botox, lip filler, or permanent brows because you don&rsquo;t want to look &ldquo;overdone&rdquo; or get pushed into extra units? Start with a free, needle-free 15-minute conversation with owner Shiloh Brown in a warm studio designed to feel like a second home.
-        </p>
-
-        <div class="hero-actions">
-          <button type="button" class="btn-primary-gold" data-open-modal="Free 15-Min Consultation">
-            Schedule Your Free 15-Min Chat
-          </button>
-          <a href="#walkthrough" class="btn-glass">
-            &#9654; See Inside Your First Visit
-          </a>
-        </div>
-
-        <div class="hero-reassurance">
-          <span>&#10003; $0 consultation</span>
-          <span>&#10003; Exact pricing upfront</span>
-          <span>&#10003; Same-day treatment always optional</span>
-        </div>
-      </div>
-
-      <!-- Hero Editorial Studio Visual -->
-      <div class="hero-visual-card reveal is-visible">
-        <img
-          src="images/os-hero.jpg"
-          alt="Warm, sunlit aesthetic treatment sanctuary at Original Skin Medspa in Broomfield"
-          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1100&q=80';"
-        />
-        <div class="hero-visual-overlay">
-          <div class="hero-quote-chip">
-            <p>&ldquo;The environment is so welcoming and comfortable, it honestly feels like a second home every time I walk in.&rdquo;</p>
-            <span>&mdash; Shannon Foley &bull; 2-Year Broomfield Client</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Smooth Atmospheric Gradient Dissolve + Interactive Walkthrough Showcase -->
-  <div id="walkthrough" class="atmosphere-dissolve-to-light">
-    <div class="container">
-      <div class="walkthrough-shell reveal">
-        <div class="walkthrough-header">
+    <!-- 1. Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
           <div>
-            <span class="walkthrough-tag">Interactive Studio Preview &bull; Zero Unknowns</span>
-            <h2>What happens inside your first 15 minutes</h2>
-          </div>
-          <p style="font-size: 0.85rem; color: var(--ink-light-muted); max-width: 340px;">
-            Tap each moment below to preview how Shiloh removes the guesswork before you ever decide on a treatment.
-          </p>
-        </div>
-
-        <div class="video-stage-grid">
-          <!-- Cinema Video / Visual Frame -->
-          <div class="video-frame">
-            <!-- Drop your 45s on-site walkthrough file at images/os-walkthrough.mp4 to auto-play live -->
-            <video id="studioVideo" autoplay muted loop playsinline poster="images/os-studio.jpg" style="display:none;">
-              <source src="images/os-walkthrough.mp4" type="video/mp4" />
-            </video>
-            <img
-              id="walkthroughVisual"
-              src="images/os-studio.jpg"
-              alt="Inside Original Skin Medspa consultation room"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=80';"
-            />
-            <div class="video-frame-hud">
-              <div class="hud-top">
-                <span class="rec-pill"><span class="rec-dot"></span> <span id="hudStepBadge">Step 01 of 04</span></span>
-                <span class="rec-pill">Broomfield Studio Tour</span>
-              </div>
-              <div class="hud-bottom">
-                <div class="hud-caption" id="hudCaption">
-                  Walk into a quiet, sunlit studio where you&rsquo;re greeted by name&mdash;never rushed through a sterile waiting room.
-                </div>
-                <div class="hud-progress-track">
-                  <div class="hud-progress-fill" id="hudProgress"></div>
-                </div>
-              </div>
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot"></span>
+              Under New Ownership &bull; Remodeled Broomfield Studio
             </div>
-          </div>
 
-          <!-- Interactive 4-Step Chapter Switcher -->
-          <div class="chapter-list" id="chapterList">
-            <button type="button" class="chapter-btn active" data-step="0">
-              <div class="chapter-top">
-                <span class="chapter-title">01. A Calm, Second-Home Welcome</span>
-                <span class="chapter-time">0:00 &ndash; 0:03</span>
-              </div>
-              <div class="chapter-desc">Settle in with zero pressure. No crowded lobby, no rushed intake forms.</div>
-            </button>
+            <h1 class="hero-title">
+              Look rested, balanced, and unmistakably like you—<em>never frozen or pressured.</em>
+            </h1>
 
-            <button type="button" class="chapter-btn" data-step="1">
-              <div class="chapter-top">
-                <span class="chapter-title">02. Whole-Face Mapping With Shiloh</span>
-                <span class="chapter-time">0:03 &ndash; 0:08</span>
-              </div>
-              <div class="chapter-desc">We study your natural expressions together&mdash;and tell you &ldquo;no&rdquo; if something won&rsquo;t look like you.</div>
-            </button>
-
-            <button type="button" class="chapter-btn" data-step="2">
-              <div class="chapter-top">
-                <span class="chapter-title">03. Upfront Plan &amp; 72-Hour Prep Guide</span>
-                <span class="chapter-time">0:08 &ndash; 0:12</span>
-              </div>
-              <div class="chapter-desc">Know exact unit pricing, comfort numbing options, and recovery steps before committing to anything.</div>
-            </button>
-
-            <button type="button" class="chapter-btn" data-step="3">
-              <div class="chapter-top">
-                <span class="chapter-title">04. Leave Informed&mdash;Zero Same-Day Pressure</span>
-                <span class="chapter-time">0:12 &ndash; 0:15</span>
-              </div>
-              <div class="chapter-desc">Take your custom plan home or schedule when you feel 100% ready.</div>
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- 3. SILK ALABASTER BAND: INTERACTIVE TREATMENT EXPLORER + BEFORE/AFTER SLIDER -->
-  <section id="treatments" class="silk-band">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-pill">Tailored To What You Notice</span>
-        <h2>What would you like to refresh?</h2>
-        <p>Select a focus area to explore our conservative approach, comfort protocol, and realistic recovery timeline.</p>
-      </div>
-
-      <!-- Interactive Category Tabs -->
-      <div class="treatment-tabs reveal" role="tablist" aria-label="Treatment Categories">
-        <button type="button" class="t-tab active" data-treatment="botox">Forehead &amp; Lines</button>
-        <button type="button" class="t-tab" data-treatment="lips">Lip &amp; Cheek Balance</button>
-        <button type="button" class="t-tab" data-treatment="brows">Custom Brows</button>
-        <button type="button" class="t-tab" data-treatment="lashes">UV Lashes &amp; Lifts</button>
-        <button type="button" class="t-tab" data-treatment="skin">HydraFacial &amp; Laser</button>
-      </div>
-
-      <!-- Dynamic Visual Treatment Showcase -->
-      <div class="treatment-showcase reveal" id="treatmentShowcase">
-        <div class="treatment-media">
-          <img
-            id="tImage"
-            src="images/os-botox.jpg"
-            alt="Natural Botox and wrinkle relaxer consultation"
-            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80';"
-          />
-          <span class="specialist-badge" id="tSpecialist">BOTOX&reg; Cosmetic &bull; Shiloh Brown</span>
-        </div>
-
-        <div class="treatment-body">
-          <div>
-            <h3 id="tTitle">Forehead, crow&rsquo;s feet &amp; frown lines</h3>
-            <p id="tDesc">
-              Ideal when you look tired, tense, or stressed in photos even after a full night&rsquo;s sleep. We map your exact facial movement, start conservatively so your expressions stay soft and natural, and never push unnecessary units.
+            <p class="hero-lead">
+              Putting off Botox, lip filler, or permanent brows because you don’t want to look “overdone” or get talked into treatments you don’t need? Start with a relaxed, $0 15-minute conversation with owner Shiloh Brown.
             </p>
 
-            <div class="protocol-grid">
-              <div class="protocol-item">
-                <span>Visit Length</span>
-                <strong id="tTime">30 Minutes Total</strong>
-              </div>
-              <div class="protocol-item">
-                <span>Comfort Protocol</span>
-                <strong id="tComfort">Ultra-Fine Micro-Needle + Ice</strong>
-              </div>
-              <div class="protocol-item">
-                <span>Downtime</span>
-                <strong id="tDowntime">Zero Social Downtime</strong>
-              </div>
-              <div class="protocol-item">
-                <span>Peak Natural Result</span>
-                <strong id="tResult">7&ndash;14 Days (Lasts 3&ndash;4 Mos)</strong>
-              </div>
+            <div class="cta-stack">
+              <button type="button" class="btn-primary" onclick="openBookingModal('Free 15-Min Consultation')">
+                Schedule Your Free 15-Min Chat
+              </button>
+              <a href="#first-15" class="btn-secondary">
+                &#9654; See Inside Your First Visit
+              </a>
+            </div>
+
+            <div class="hero-checks">
+              <span><span class="check-icon">&#10003;</span> $0 consultation</span>
+              <span><span class="check-icon">&#10003;</span> Exact pricing upfront</span>
+              <span><span class="check-icon">&#10003;</span> Same-day treatment always optional</span>
             </div>
           </div>
 
-          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding-top:8px;">
-            <button type="button" class="btn-primary-gold" id="tCtaBtn" data-open-modal="Forehead & Lines Consultation">
-              Ask Shiloh About This (Free Chat)
-            </button>
-            <span style="font-size:0.78rem; color:var(--ink-muted);">Upfront per-unit pricing before we begin</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4. INTERACTIVE BEFORE / AFTER COMPARISON SLIDER -->
-      <div id="natural-results" class="ba-section reveal">
-        <div>
-          <span class="section-pill">Interactive Comparison</span>
-          <h2 style="font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.12; margin-bottom: 12px;">
-            Rested &amp; luminous&mdash;never &ldquo;done&rdquo;
-          </h2>
-          <p style="color: var(--ink-muted); font-size: 0.94rem; margin-bottom: 18px;">
-            Drag the golden slider across to see our signature conservative standard: softening fatigue while keeping your authentic expression lines and natural movement intact.
-          </p>
-          <ul style="list-style:none; display:flex; flex-direction:column; gap:8px; font-size:0.86rem; color:var(--ink-dark);">
-            <li><strong>&#10022; Conservative Dosing First:</strong> Easy to add a touch at your 2-week check, impossible to overdo.</li>
-            <li><strong>&#10022; Whole-Face Harmony:</strong> Balanced proportions so friends say &ldquo;you look well-rested,&rdquo; not &ldquo;where did you go?&rdquo;</li>
-          </ul>
-        </div>
-
-        <div class="ba-slider" id="baSlider">
-          <img
-            src="images/os-before.jpg"
-            class="ba-before-tone"
-            alt="Before subtle aesthetic refresh"
-            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80';"
-          />
-          <img
-            src="images/os-after.jpg"
-            class="ba-after"
-            alt="After subtle aesthetic refresh"
-            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80';"
-          />
-          <span class="ba-badge ba-badge-after">Rested &amp; Balanced</span>
-          <span class="ba-badge ba-badge-before">Tired &amp; Tense</span>
-          <div class="ba-divider"></div>
-          <div class="ba-knob">&#8596;</div>
-          <input type="range" min="5" max="95" value="50" aria-label="Slide to compare before and after aesthetic refresh" />
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Smooth Atmospheric Dissolve Back to Velvet Obsidian -->
-  <div class="atmosphere-dissolve-to-dark"></div>
-
-  <!-- 5. MEET SHILOH BROWN & SPECIALISTS -->
-  <section id="shiloh" class="owner-sanctuary">
-    <div class="container">
-      <div class="owner-grid reveal">
-        <div class="owner-portrait-stack">
-          <img
-            src="images/os-shiloh.jpg"
-            alt="Shiloh Brown, Owner of Original Skin Medspa in Broomfield, Colorado"
-            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=950&q=80';"
-          />
-          <div class="owner-crest-float">
+          <div class="hero-visual-card">
             <img
-              src="images/os-logo-stacked.png"
-              alt="Original Skin Medspa Gold Emblem"
-              onerror="this.style.display='none';"
+              src="images/studio-hero.jpg"
+              alt="Warm sunlit aesthetic treatment sanctuary at Original Skin Medspa in Broomfield, Colorado"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80';"
             />
-          </div>
-          <div class="owner-portrait-caption">
-            <strong>Shiloh Brown</strong>
-            <span>Owner &bull; Aesthetic Injector &amp; 5x Certified Permanent Cosmetics Artist</span>
-          </div>
-        </div>
-
-        <div>
-          <span class="eyebrow-pill">
-            <span class="eyebrow-dot"></span>
-            Meet Your Provider
-          </span>
-          <h2 style="font-size: clamp(2.1rem, 4.5vw, 3.1rem); color:#fffaf2; line-height:1.1; margin-bottom:16px;">
-            A studio built so you feel at home&mdash;and heard before anyone touches a syringe.
-          </h2>
-          <p style="color: var(--ink-light-muted); font-size: 0.98rem; line-height: 1.72;">
-            Since taking ownership and remodeling our Broomfield studio, Shiloh Brown has built Original Skin Medspa around one simple rule: <strong style="color:#fffaf2;">never treat a patient like a conveyor belt.</strong> Whether it&rsquo;s your very first time considering Botox or you want a subtle refresh, we start with an honest conversation, explain every step clearly, and say &ldquo;no&rdquo; to anything that won&rsquo;t look natural on your face.
-          </p>
-
-          <div class="promise-cards">
-            <div class="promise-card">
-              <div class="promise-num">01 &bull; ANTI-UPSELL</div>
-              <h4>We Say &ldquo;No&rdquo; When Needed</h4>
-              <p>If extra units or filler won&rsquo;t flatter your features, Shiloh will tell you honestly.</p>
-            </div>
-            <div class="promise-card">
-              <div class="promise-num">02 &bull; FULL TRANSPARENCY</div>
-              <h4>Exact Pricing Before You Start</h4>
-              <p>No surprise add-ons at checkout&mdash;every option is mapped out clearly upfront.</p>
-            </div>
-            <div class="promise-card">
-              <div class="promise-num">03 &bull; 72-HOUR CARE</div>
-              <h4>Step-by-Step Recovery Guide</h4>
-              <p>Leave knowing exactly how to prep and care for your skin so you never feel guessed-at.</p>
-            </div>
-            <div class="promise-card">
-              <div class="promise-num">04 &bull; ZERO PRESSURE</div>
-              <h4>15-Minute Needle-Free Chat</h4>
-              <p>Meet Shiloh, tour the studio, and ask every question with zero obligation to book.</p>
+            <div class="visual-caption-badge">
+              <div>
+                <div class="visual-caption-title">Private 1-on-1 Facial Mapping</div>
+                <div class="visual-caption-sub">6821 W 120th Ave, Suite A &bull; Broomfield</div>
+              </div>
+              <span class="badge-tag">$0 Chat</span>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Broomfield Specialists Strip -->
-      <div class="team-strip reveal">
-        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:12px;">
+    <!-- 2. Real Broomfield Client Reviews -->
+    <section class="reviews-section" aria-label="Client Reviews">
+      <div class="container">
+        <div class="reviews-header">
           <div>
-            <span class="walkthrough-tag">Your Broomfield Care Team</span>
-            <h3 style="font-size:1.95rem; color:#fffaf2;">Dedicated specialists&mdash;never rushed handoffs</h3>
+            <div class="eyebrow-pill">
+              <span class="eyebrow-dot"></span>
+              Verified Broomfield Reviews
+            </div>
+            <h2 class="section-heading">Why first-timers trust Shiloh</h2>
           </div>
-          <span style="font-size:0.82rem; color:var(--ink-light-muted);">6821 W 120th Ave, Suite A &bull; Broomfield, CO</span>
+          <p class="section-sub">Real feedback from local clients who wanted natural, unhurried care.</p>
         </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-tag">Studio Experience</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;The environment is so welcoming and comfortable, it honestly feels like a second home every time I walk in.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Shannon Foley &bull; 2-Year Broomfield Client</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-tag">First-Time BOTOX&reg;</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;She did my Botox for the first time and explained how to prepare, what to expect, and what to do after. The results were perfect, natural, and smooth—without any pressure.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Rikki Weis &bull; Broomfield Client</div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-top">
+                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="review-tag">Custom Skincare</span>
+              </div>
+              <p class="review-quote">
+                &ldquo;The team is professional, experienced, and customizes treatments based on your skin’s needs. Every step is explained clearly so you feel comfortable and confident.&rdquo;
+              </p>
+            </div>
+            <div class="review-author">&mdash; Lynnette Martinez &bull; Broomfield Client</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive First 15 Minutes Studio Preview -->
+    <section id="first-15">
+      <div class="container">
+        <div class="studio-preview-section">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            Interactive Studio Preview &bull; Zero Unknowns
+          </div>
+          <h2 class="section-heading">What happens inside your first 15 minutes</h2>
+          <p class="section-sub">
+            Tap each step below to preview how Shiloh removes the guesswork before you ever decide on a treatment.
+          </p>
+
+          <div class="preview-layout">
+            <div class="preview-stage">
+              <img
+                id="stepPreviewImg"
+                src="images/step-1.jpg"
+                alt="Calm sunlit welcome at Original Skin Medspa in Broomfield"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1000&q=80';"
+              />
+              <div class="preview-stage-overlay">
+                <span class="preview-counter" id="stepPreviewCounter">STEP 01 OF 04</span>
+                <h3 class="preview-stage-title" id="stepPreviewTitle">A Calm, Second-Home Welcome</h3>
+                <p class="preview-stage-desc" id="stepPreviewDesc">
+                  Private suite arrival with herbal tea or water—no crowded waiting room or rushed clipboard intake.
+                </p>
+              </div>
+            </div>
+
+            <div class="steps-list" role="tablist" aria-label="First 15 Minutes Steps">
+              <button type="button" class="step-btn active" onclick="selectStep(0, this)">
+                <div class="step-btn-top">
+                  <span class="step-title">01. A Calm, Second-Home Welcome</span>
+                  <span class="step-badge">Step 01</span>
+                </div>
+                <p class="step-desc">Settle in with zero pressure. No crowded lobby, no rushed intake forms.</p>
+              </button>
+
+              <button type="button" class="step-btn" onclick="selectStep(1, this)">
+                <div class="step-btn-top">
+                  <span class="step-title">02. Whole-Face Mapping With Shiloh</span>
+                  <span class="step-badge">Step 02</span>
+                </div>
+                <p class="step-desc">We study your natural expressions together—and tell you &ldquo;no&rdquo; if something won’t look like you.</p>
+              </button>
+
+              <button type="button" class="step-btn" onclick="selectStep(2, this)">
+                <div class="step-btn-top">
+                  <span class="step-title">03. Upfront Plan &amp; 72-Hour Prep Guide</span>
+                  <span class="step-badge">Step 03</span>
+                </div>
+                <p class="step-desc">Know exact unit pricing, comfort numbing options, and recovery steps before committing to anything.</p>
+              </button>
+
+              <button type="button" class="step-btn" onclick="selectStep(3, this)">
+                <div class="step-btn-top">
+                  <span class="step-title">04. Leave Informed—Zero Same-Day Pressure</span>
+                  <span class="step-badge">Step 04</span>
+                </div>
+                <p class="step-desc">Take your custom plan home to think it over, or treat same-day only if you feel 100% ready.</p>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Focus Area Explorer -->
+    <section id="treatments">
+      <div class="container">
+        <div class="focus-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            Tailored to What You Notice
+          </div>
+          <h2 class="section-heading">What would you like to refresh?</h2>
+          <p class="section-sub" style="margin: 0 auto;">
+            Select a focus area to explore our conservative approach, comfort protocol, and realistic recovery timeline.
+          </p>
+        </div>
+
+        <div class="focus-tabs" role="tablist" aria-label="Treatment Focus Areas">
+          <button type="button" class="focus-tab active" onclick="selectFocus('forehead', this)">Forehead &amp; Lines</button>
+          <button type="button" class="focus-tab" onclick="selectFocus('lips', this)">Lip &amp; Cheek Balance</button>
+          <button type="button" class="focus-tab" onclick="selectFocus('brows', this)">Brows &amp; PMU</button>
+          <button type="button" class="focus-tab" onclick="selectFocus('skin', this)">HydraFacial &amp; Laser</button>
+        </div>
+
+        <div class="focus-card">
+          <div class="focus-media">
+            <img
+              id="focusImg"
+              src="images/tab-botox.jpg"
+              alt="Conservative BOTOX Cosmetic facial mapping with Shiloh Brown"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80';"
+            />
+            <span class="focus-provider-pill" id="focusBadge">BOTOX&reg; Cosmetic &bull; Shiloh Brown</span>
+          </div>
+
+          <div class="focus-body">
+            <div>
+              <h3 class="focus-title" id="focusTitle">Forehead, crow’s feet &amp; frown lines</h3>
+              <p class="focus-desc" id="focusDesc">
+                Ideal when you look tired, tense, or stressed in photos even after a full night’s sleep. We map your exact facial movement, start conservatively so your expressions stay soft and natural, and never push extra units.
+              </p>
+
+              <ul class="focus-bullets" id="focusBullets">
+                <li><span class="sparkle">&#10022;</span> <span><strong>Soft Movement Preserved:</strong> Your eyebrows still lift and smile naturally—zero &ldquo;heavy&rdquo; or frozen look.</span></li>
+                <li><span class="sparkle">&#10022;</span> <span><strong>2-Week Follow-Up Check:</strong> We verify symmetry once results settle so everything looks balanced.</span></li>
+                <li><span class="sparkle">&#10022;</span> <span><strong>Allergan&reg; Diamond Partner:</strong> Authentic, fresh product dosed precisely to your muscle strength.</span></li>
+              </ul>
+
+              <div class="specs-grid">
+                <div class="spec-tile">
+                  <span class="spec-label">Visit Length</span>
+                  <span class="spec-value" id="specLength">30 Minutes Total</span>
+                </div>
+                <div class="spec-tile">
+                  <span class="spec-label">Comfort Protocol</span>
+                  <span class="spec-value" id="specComfort">Ultra-Fine Micro-Needle + Ice</span>
+                </div>
+                <div class="spec-tile">
+                  <span class="spec-label">Downtime</span>
+                  <span class="spec-value" id="specDowntime">Zero Social Downtime</span>
+                </div>
+                <div class="spec-tile">
+                  <span class="spec-label">Peak Natural Result</span>
+                  <span class="spec-value" id="specPeak">7–14 Days (Lasts 3–4 Mos)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="focus-cta-wrap">
+              <button type="button" class="btn-primary" id="focusCtaBtn" onclick="openBookingModal('Forehead & Lines (BOTOX)')">
+                Ask Shiloh About Forehead &amp; Lines (Free Chat)
+              </button>
+              <span class="focus-subnote" id="focusSubnote">Upfront per-unit pricing before we begin</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Whole-Face Harmony Interactive Comparison Card -->
+        <div class="harmony-card">
+          <div class="harmony-top">
+            <div>
+              <div class="harmony-title">&#10022; Whole-Face Harmony</div>
+              <p class="harmony-sub">
+                Balanced proportions so friends say &ldquo;you look well-rested,&rdquo; not &ldquo;where did you go?&rdquo;
+              </p>
+            </div>
+
+            <div class="compare-toggle" role="group" aria-label="Compare clinic approaches">
+              <button type="button" class="compare-pill active" id="pillOriginal" onclick="toggleCompare('original')">Original Skin Approach</button>
+              <button type="button" class="compare-pill" id="pillChain" onclick="toggleCompare('chain')">Typical Chain Clinic</button>
+            </div>
+          </div>
+
+          <div class="compare-grid">
+            <div class="compare-box highlighted" id="boxOriginal">
+              <span class="compare-badge good">Original Skin Medspa &bull; Broomfield</span>
+              <ul class="compare-list">
+                <li><strong>1-on-1 Owner Mapping:</strong> Shiloh studies your bone structure at rest and in motion before touching a syringe.</li>
+                <li><strong>Conservative Micro-Dosing:</strong> Start light, let it settle, and refine only if needed.</li>
+                <li><strong>Honest &ldquo;No&rdquo; Policy:</strong> We turn down requests that would throw off your natural balance.</li>
+              </ul>
+            </div>
+
+            <div class="compare-box" id="boxChain">
+              <span class="compare-badge bad">High-Volume Chain Medspas</span>
+              <ul class="compare-list">
+                <li><strong>10-Minute Rushed Handoffs:</strong> Rotating injectors who don’t know your face or history.</li>
+                <li><strong>Cookie-Cutter Syringe Quotas:</strong> Upselling full syringes or extra areas you never asked for.</li>
+                <li><strong>Overfilled &ldquo;Done&rdquo; Look:</strong> Ignoring facial proportions in favor of aggressive volume.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Care Team Section -->
+    <section id="team">
+      <div class="container">
+        <div class="eyebrow-pill">
+          <span class="eyebrow-dot"></span>
+          Your Broomfield Care Team
+        </div>
+        <h2 class="section-heading">Dedicated specialists—never rushed handoffs</h2>
+        <p class="section-sub">6821 W 120th Ave, Suite A &bull; Broomfield, CO 80020</p>
 
         <div class="team-grid">
-          <div class="team-card">
-            <div class="team-role">Owner &bull; Injectables &amp; Brows</div>
-            <h3>Shiloh Brown</h3>
-            <p>BOTOX&reg; Cosmetic, natural lip &amp; facial balancing, and 5x Certified Permanent Makeup artistry tailored to your bone structure.</p>
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">
+              <img
+                src="images/shiloh-brown.jpg"
+                alt="Shiloh Brown, Owner of Original Skin Medspa"
+                onerror="this.style.display='none'; this.parentElement.textContent='SB';"
+              />
+            </div>
+            <div>
+              <span class="team-role">Owner &bull; Injectables &amp; Brows</span>
+              <h3 class="team-name">Shiloh Brown</h3>
+              <p class="team-bio">
+                BOTOX&reg; Cosmetic, natural lip &amp; facial balancing, and 5&times; Certified Permanent Makeup artistry tailored to your bone structure and natural expressions.
+              </p>
+            </div>
+          </article>
+
+          <article class="team-card">
+            <div class="team-avatar" aria-hidden="true">
+              <img
+                src="images/emily-higgins.jpg"
+                alt="Emily Higgins, Lash Specialist at Original Skin Medspa"
+                onerror="this.style.display='none'; this.parentElement.textContent='EH';"
+              />
+            </div>
+            <div>
+              <span class="team-role">Lash Specialist</span>
+              <h3 class="team-name">Emily Higgins</h3>
+              <p class="team-bio">
+                Elleebana&reg; Certified Lash Lift &amp; Tint specialist focused on healthy, natural lash integrity and effortless, low-maintenance eye-opening curl.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Objection-Crusher FAQ Accordion -->
+    <section id="faq">
+      <div class="container">
+        <div class="focus-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot"></span>
+            Honest Answers Before You Visit
           </div>
-          <div class="team-card">
-            <div class="team-role">Lash Specialist</div>
-            <h3>Emily Higgins</h3>
-            <p>Elleebana&reg; certified lash lift &amp; tint and UV-cured lash extensions designed to protect natural lash health with effortless wear.</p>
+          <h2 class="section-heading">Common first-timer questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>Do I have to get injected the same day as my 15-minute chat?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Never. Your free 15-minute chat is strictly a conversation and facial mapping session. You’ll leave with honest answers and exact written pricing—and you’re welcome to take your plan home or book for a future date.
+            </div>
           </div>
-          <div class="team-card">
-            <div class="team-role">Skin &amp; Laser Specialist</div>
-            <h3>Emily E.</h3>
-            <p>HydraFacial MD&reg;, IPL photofacials, RF microneedling, and laser hair removal customized for brighter, clearer, calmer skin.</p>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>How much does BOTOX&reg; or filler actually cost here?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              We give you exact per-unit and per-syringe pricing upfront before any treatment begins—never surprise add-ons at checkout. Because we dose conservatively to your muscle movement, most first-timers are pleasantly surprised by how approachable their plan is.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>What if I’ve never done injectables and don’t know what I need?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              That’s exactly who our 15-minute chat is built for. Tell Shiloh what you notice in photos or the mirror (like looking tired or wanting subtle lip symmetry), and she’ll walk you through your options in plain English—including what you don’t need.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" onclick="toggleFaq(this)">
+              <span>Will I bruise or look &ldquo;done&rdquo; at work the next day?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              BOTOX&reg; has zero social downtime and settles gradually over 7–14 days so nobody sees a sudden overnight change. For lip or cheek filler, we share a simple 72-hour prep guide (like pausing fish oil or ibuprofen beforehand) and use ultra-fine cannulas/needles to minimize swelling.
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 6. FILTERABLE PATIENT STORIES & FINAL INVITATION -->
-  <section id="stories" class="reviews-champagne">
-    <div class="container">
-      <div class="section-head reveal">
-        <span class="section-pill" style="background: rgba(255,255,255,0.85);">Verified Broomfield Reviews</span>
-        <h2 style="color: #fffaf2; text-shadow: 0 2px 18px rgba(0,0,0,0.35);">Why first-timers finally felt safe here</h2>
-      </div>
-
-      <div class="review-filters reveal">
-        <button type="button" class="r-filter active" data-filter="all">All Stories</button>
-        <button type="button" class="r-filter" data-filter="botox">First-Time Botox</button>
-        <button type="button" class="r-filter" data-filter="filler">Lip Filler</button>
-        <button type="button" class="r-filter" data-filter="brows">Brows &amp; Lashes</button>
-      </div>
-
-      <div class="reviews-grid reveal" id="reviewsGrid">
-        <div class="review-card" data-category="botox">
-          <div>
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <blockquote style="margin-top:10px;">
-              &ldquo;She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after. The results were perfect, natural, smooth, and without any pressure.&rdquo;
-            </blockquote>
+    <!-- 7. Final Conversion Card & Footer -->
+    <section id="book">
+      <div class="container">
+        <div class="final-cta-card">
+          <div class="eyebrow-pill" style="background: rgba(255,255,255,0.07); border-color: var(--border-dark); color: var(--gold);">
+            <span class="eyebrow-dot"></span>
+            Zero Pressure &bull; $0 Consultation
           </div>
-          <div class="review-author">Carlee Hoover &bull; First-Time Botox Patient</div>
-        </div>
+          <h2 class="final-cta-title">Start with a 15-minute conversation</h2>
+          <p class="final-cta-desc">
+            No pressure to book a procedure. Just 15 relaxed minutes to talk through your goals, get honest answers, and see exact pricing upfront.
+          </p>
 
-        <div class="review-card" data-category="filler">
-          <div>
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <blockquote style="margin-top:10px;">
-              &ldquo;I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for. I&rsquo;m so happy with my results, I will definitely be back!&rdquo;
-            </blockquote>
+          <div class="final-cta-buttons">
+            <button type="button" class="btn-primary" onclick="openBookingModal('Free 15-Min Consultation')">
+              Schedule Your Free 15-Min Chat
+            </button>
+            <a href="tel:+13034388555" class="btn-dark-outline">
+              Call (303) 438-8555
+            </a>
           </div>
-          <div class="review-author">Rikki Weis &bull; Lip Filler Patient</div>
-        </div>
 
-        <div class="review-card" data-category="brows">
-          <div>
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <blockquote style="margin-top:10px;">
-              &ldquo;The environment is so welcoming and comfortable, it honestly feels like a second home every time I walk in. She really took the time to listen to what I wanted.&rdquo;
-            </blockquote>
+          <div class="final-meta">
+            <div>Original Skin Medspa &bull; 6821 W 120th Ave, Suite A, Broomfield, CO 80020</div>
+            <div>
+              <a href="tel:+13034388555">(303) 438-8555</a> &bull;
+              <a href="mailto:info@originalskinclinic.com">info@originalskinclinic.com</a> &bull;
+              <a href="https://originalskinclinic.com" target="_blank" rel="noopener noreferrer">originalskinclinic.com</a>
+            </div>
           </div>
-          <div class="review-author">Shannon Foley &amp; Whitney Tyson &bull; Broomfield Clients</div>
         </div>
       </div>
+    </section>
 
-      <!-- Final Invitation Card -->
-      <div id="finalCta" class="final-invite reveal">
-        <span class="eyebrow-pill">
-          <span class="eyebrow-dot"></span>
-          Zero-Commitment First Step
-        </span>
-        <h2>Come see the studio and meet Shiloh first.</h2>
-        <p>
-          No needles, no obligation, and no pressure to book a procedure. Just 15 relaxed minutes to talk through your goals, get honest answers, and see exact pricing upfront.
-        </p>
-        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
-          <button type="button" class="btn-primary-gold" data-open-modal="Free 15-Min Studio Consultation">
-            Schedule Your Free 15-Min Chat
-          </button>
-          <a href="tel:+13034388555" class="btn-glass">
-            Call (303) 438-8555
-          </a>
-        </div>
+  </main>
 
-        <div class="footer-meta">
-          <span>Original Skin Medspa &bull; 6821 W 120th Ave, Suite A, Broomfield, CO 80020</span>
-          <a href="tel:+13034388555">(303) 438-8555</a>
-          <a href="https://originalskinclinic.com" target="_blank" rel="noopener noreferrer">originalskinclinic.com</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Smart Floating Concierge Bar -->
-  <div class="floating-bar" id="floatingBar">
-    <a href="tel:+13034388555" class="icon-circle" aria-label="Call Original Skin Medspa">&#9742;</a>
-    <a href="sms:+13034388555" class="icon-circle" aria-label="Text Original Skin Medspa">&#9993;</a>
-    <button type="button" class="bar-main-btn" data-open-modal="Free 15-Min Chat">
-      Schedule Free 15-Min Chat
-    </button>
-  </div>
-
-  <!-- Consultation Modal -->
-  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <!-- On-Page Free 15-Min Chat Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
     <div class="modal-card">
-      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
-      <span class="walkthrough-tag">$0 Consultation &bull; Zero Needles</span>
-      <h3 id="modalTitle">Reserve Your Free 15-Min Chat</h3>
-      <p>Tell us what you&rsquo;d like to ask Shiloh and her team. We&rsquo;ll text or call to confirm a relaxed time that fits your schedule.</p>
+      <button type="button" class="modal-close" onclick="closeBookingModal()" aria-label="Close booking window">&times;</button>
 
-      <form id="consultForm" action="https://formspree.io/f/mkodbawg" method="POST">
-        <input type="hidden" name="lead_source" value="Original Skin Medspa Landing Page" />
-        <div class="field-group">
-          <label for="interestSelect">What would you like to chat about?</label>
-          <select id="interestSelect" name="interest">
-            <option value="Free 15-Min Consultation">General First-Time Chat (Not Sure Yet)</option>
-            <option value="Forehead & Lines Consultation">BOTOX&reg; / Forehead &amp; Expression Lines</option>
-            <option value="Lip & Cheek Balance Consultation">Subtle Lip Filler / Facial Balance</option>
-            <option value="Custom Brows Consultation">Permanent Brows / Microblading</option>
-            <option value="UV Lashes & Lifts Consultation">UV-Cured Lashes / Elleebana&reg; Lift</option>
-            <option value="HydraFacial & Laser Consultation">HydraFacial MD&reg; / IPL / Laser</option>
-          </select>
-        </div>
-        <div class="field-group">
-          <label for="patientName">Your Name</label>
-          <input type="text" id="patientName" name="name" placeholder="First &amp; last name" required />
-        </div>
-        <div class="field-group">
-          <label for="patientPhone">Best Mobile Number (for quick confirmation)</label>
-          <input type="tel" id="patientPhone" name="phone" placeholder="(303) 555-0199" required />
-        </div>
-        <button type="submit" class="btn-primary-gold" style="width:100%; margin-top:6px;">
-          Request My Free 15-Min Chat
-        </button>
-      </form>
-
-      <div id="formSuccess" style="display:none; text-align:center; padding:18px 6px;">
-        <div style="font-size:2rem; color:var(--gold-bright); margin-bottom:8px;">&#10022;</div>
-        <h4 style="font-family:'Cormorant Garamond',serif; font-size:1.7rem; color:#fffaf2; margin-bottom:8px;">
-          We&rsquo;ve got your request!
-        </h4>
-        <p style="margin-bottom:16px;">
-          Thank you&mdash;our Broomfield front desk will reach out shortly to confirm your needle-free 15-minute chat with Shiloh.
+      <div id="modalFormWrap">
+        <h3 class="modal-title" id="modalHeading">Schedule Your Free 15-Min Chat</h3>
+        <p class="modal-sub">
+          Reserve a relaxed, $0 consultation with Shiloh at our Broomfield studio. We’ll text or call to confirm your preferred time.
         </p>
-        <a href="tel:+13034388555" class="btn-glass" style="width:100%;">Prefer to call now? (303) 438-8555</a>
+
+        <form id="consultForm" action="https://formspree.io/f/mkodbawg" method="POST" onsubmit="handleBookingSubmit(event)">
+          <input type="hidden" name="lead_source" value="Original Skin Medspa Broomfield Landing Page" />
+
+          <div class="form-field">
+            <label for="clientName">Your First &amp; Last Name</label>
+            <input type="text" id="clientName" name="name" placeholder="Sarah Miller" required />
+          </div>
+
+          <div class="form-field">
+            <label for="clientPhone">Mobile Number (For Text Confirmation)</label>
+            <input type="tel" id="clientPhone" name="phone" placeholder="(303) 555-0148" required />
+          </div>
+
+          <div class="form-field">
+            <label for="focusSelect">What Would You Like to Chat About?</label>
+            <select id="focusSelect" name="focus_area">
+              <option value="Free 15-Min Consultation">Not sure yet—just want a 15-min chat</option>
+              <option value="Forehead & Lines (BOTOX)">Forehead, Crow’s Feet &amp; Frown Lines (BOTOX&reg;)</option>
+              <option value="Lip & Cheek Balance">Subtle Lip &amp; Cheek Balance</option>
+              <option value="Brows & Permanent Makeup">Brows &amp; 5&times; Certified Permanent Makeup</option>
+              <option value="HydraFacial & Laser">HydraFacial, Laser &amp; Custom Skincare</option>
+              <option value="Lash Lift & Tint">Elleebana&reg; Lash Lift &amp; Tint (Emily)</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="preferredTime">Preferred Day / Time Window (Optional)</label>
+            <input type="text" id="preferredTime" name="preferred_time" placeholder="e.g., Thursday afternoon or Saturday morning" />
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; margin-top: 4px;">
+            Request My Free 15-Min Chat
+          </button>
+        </form>
+      </div>
+
+      <div class="modal-success" id="modalSuccess">
+        <div style="font-size: 2rem; color: var(--gold-hover); margin-bottom: 8px;">&#10022;</div>
+        <h3 style="font-size: 1.75rem; margin-bottom: 8px;">Request Received</h3>
+        <p style="font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 18px;">
+          Thank you! Our Broomfield desk will reach out shortly to lock in your free 15-minute chat with Shiloh. Need an immediate time? Call us directly below.
+        </p>
+        <a href="tel:+13034388555" class="btn-primary" style="width: 100%; margin-bottom: 10px;">
+          Call (303) 438-8555 Now
+        </a>
+        <button type="button" class="btn-secondary" style="width: 100%;" onclick="closeBookingModal()">
+          Back to Page
+        </button>
       </div>
     </div>
   </div>
 
   <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      /* 1. Scroll Reveal Choreography */
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.12 });
-
-      document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-
-      /* 2. Check if real walkthrough video file exists */
-      const studioVideo = document.getElementById('studioVideo');
-      if (studioVideo) {
-        studioVideo.addEventListener('loadeddata', () => {
-          studioVideo.style.display = 'block';
-          const fallbackImg = document.getElementById('walkthroughVisual');
-          if (fallbackImg) fallbackImg.style.display = 'none';
-        });
+    // 1. First 15 Minutes Studio Preview Data
+    const studioSteps = [
+      {
+        counter: "STEP 01 OF 04",
+        title: "A Calm, Second-Home Welcome",
+        desc: "Private suite arrival with herbal tea or water—no crowded waiting room or rushed clipboard intake.",
+        img: "images/step-1.jpg",
+        fallback: "https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1000&q=80"
+      },
+      {
+        counter: "STEP 02 OF 04",
+        title: "Whole-Face Mapping With Shiloh",
+        desc: "We study your natural expressions in a sunlit mirror together—and tell you “no” if a treatment won’t look like you.",
+        img: "images/step-2.jpg",
+        fallback: "https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80"
+      },
+      {
+        counter: "STEP 03 OF 04",
+        title: "Upfront Plan & 72-Hour Prep Guide",
+        desc: "Review exact per-unit pricing, topical numbing options, and simple recovery steps before deciding anything.",
+        img: "images/step-3.jpg",
+        fallback: "https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=1000&q=80"
+      },
+      {
+        counter: "STEP 04 OF 04",
+        title: "Leave Informed—Zero Same-Day Pressure",
+        desc: "Walk out with your custom written plan in hand—book later when ready or treat same-day only if you choose.",
+        img: "images/step-4.jpg",
+        fallback: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80"
       }
+    ];
 
-      /* 3. Interactive 4-Step Studio Walkthrough Switcher */
-      const chapters = [
-        {
-          badge: 'Step 01 of 04',
-          progress: '25%',
-          caption: 'Walk into a quiet, sunlit studio where you’re greeted by name—never rushed through a sterile waiting room.',
-          localImg: 'images/os-studio.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=80'
-        },
-        {
-          badge: 'Step 02 of 04',
-          progress: '50%',
-          caption: 'Shiloh studies your expressions at rest and in motion—and honestly tells you "no" if an area won’t flatter you.',
-          localImg: 'images/os-consult.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1100&q=80'
-        },
-        {
-          badge: 'Step 03 of 04',
-          progress: '75%',
-          caption: 'You receive exact upfront pricing and our 72-hour prep & recovery guide so you never guess about swelling.',
-          localImg: 'images/os-care.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1100&q=80'
-        },
-        {
-          badge: 'Step 04 of 04',
-          progress: '100%',
-          caption: 'Leave with a clear, personalized roadmap—same-day treatment is 100% optional, never expected.',
-          localImg: 'images/os-hero.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=80'
-        }
-      ];
+    function selectStep(index, btnEl) {
+      document.querySelectorAll(".step-btn").forEach((b) => b.classList.remove("active"));
+      btnEl.classList.add("active");
 
-      const chapterBtns = document.querySelectorAll('.chapter-btn');
-      const hudStepBadge = document.getElementById('hudStepBadge');
-      const hudCaption = document.getElementById('hudCaption');
-      const hudProgress = document.getElementById('hudProgress');
-      const walkthroughVisual = document.getElementById('walkthroughVisual');
-
-      chapterBtns.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.getAttribute('data-step'));
-          const item = chapters[idx];
-          if (!item) return;
-
-          chapterBtns.forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
-
-          hudStepBadge.textContent = item.badge;
-          hudCaption.textContent = item.caption;
-          hudProgress.style.width = item.progress;
-
-          walkthroughVisual.onerror = () => {
-            walkthroughVisual.onerror = null;
-            walkthroughVisual.src = item.fallbackImg;
-          };
-          walkthroughVisual.src = item.localImg;
-        });
-      });
-
-      /* 4. Interactive Treatment Visual Showcase */
-      const treatmentsData = {
-        botox: {
-          specialist: 'BOTOX® Cosmetic • Shiloh Brown',
-          title: 'Forehead, crow’s feet & frown lines',
-          desc: 'Ideal when you look tired, tense, or stressed in photos even after a full night’s sleep. We map your exact facial movement, start conservatively so your expressions stay soft and natural, and never push unnecessary units.',
-          time: '30 Minutes Total',
-          comfort: 'Ultra-Fine Micro-Needle + Ice',
-          downtime: 'Zero Social Downtime',
-          result: '7–14 Days (Lasts 3–4 Mos)',
-          cta: 'Ask Shiloh About This (Free Chat)',
-          modalValue: 'Forehead & Lines Consultation',
-          localImg: 'images/os-botox.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80'
-        },
-        lips: {
-          specialist: 'Dermal Fillers • Shiloh Brown',
-          title: 'Soft lip hydration & facial balance',
-          desc: 'Designed for women who want restored softness, symmetry, and hydration—never stiff or overfilled lips. Shiloh builds gradual, balanced shape tailored to your natural profile.',
-          time: '45 Minutes (Includes Numbing)',
-          comfort: 'Medical-Grade Topical Numbing',
-          downtime: '24–48 Hrs Mild Swelling',
-          result: 'Immediate Soft Volume',
-          cta: 'Ask Shiloh About Lip Balance',
-          modalValue: 'Lip & Cheek Balance Consultation',
-          localImg: 'images/os-lips.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=1000&q=80'
-        },
-        brows: {
-          specialist: '5x Certified Permanent Makeup • Shiloh Brown',
-          title: 'Natural, hair-stroke & powder brows',
-          desc: 'Wake up with balanced, face-framing brows mapped carefully to your bone structure and skin undertone before a single stroke begins.',
-          time: '2 Hours (Custom Mapping First)',
-          comfort: 'Dual-Stage Comfort Numbing',
-          downtime: '5–7 Days Gentle Healing',
-          result: 'Lasts 1–3 Years',
-          cta: 'Book a Free Brow Mapping Chat',
-          modalValue: 'Custom Brows Consultation',
-          localImg: 'images/os-brows.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1000&q=80'
-        },
-        lashes: {
-          specialist: 'Elleebana® & UV Lashes • Emily Higgins',
-          title: 'Vacation-ready, long-wear lashes',
-          desc: 'Wake up ready with healthy, featherlight UV-cured lash extensions or a natural Elleebana® lash lift and tint customized to your eye shape.',
-          time: '60–90 Minutes Relaxing',
-          comfort: 'Zero-Fume UV Cure Option',
-          downtime: 'Water-Ready Immediately',
-          result: '3–6 Weeks of Effortless Wear',
-          cta: 'Ask Emily About Lashes',
-          modalValue: 'UV Lashes & Lifts Consultation',
-          localImg: 'images/os-lashes.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80'
-        },
-        skin: {
-          specialist: 'HydraFacial MD® & Laser • Emily E.',
-          title: 'Sun spots, redness, texture & unwanted hair',
-          desc: 'Medical-grade HydraFacial MD®, IPL photofacials, RF microneedling, and laser hair removal tailored step-by-step to calm redness and restore glass-skin clarity.',
-          time: '45–60 Minutes',
-          comfort: 'Cooling Tip & Soothing Serum',
-          downtime: '0–24 Hours (Treatment Dependent)',
-          result: 'Immediate Post-Facial Glow',
-          cta: 'Ask Emily About Skin & Laser',
-          modalValue: 'HydraFacial & Laser Consultation',
-          localImg: 'images/os-skin.jpg',
-          fallbackImg: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80'
-        }
+      const data = studioSteps[index];
+      const imgEl = document.getElementById("stepPreviewImg");
+      imgEl.onerror = function () {
+        this.onerror = null;
+        this.src = data.fallback;
       };
+      imgEl.src = data.img;
 
-      const tTabs = document.querySelectorAll('.t-tab');
-      const tImage = document.getElementById('tImage');
-      const tSpecialist = document.getElementById('tSpecialist');
-      const tTitle = document.getElementById('tTitle');
-      const tDesc = document.getElementById('tDesc');
-      const tTime = document.getElementById('tTime');
-      const tComfort = document.getElementById('tComfort');
-      const tDowntime = document.getElementById('tDowntime');
-      const tResult = document.getElementById('tResult');
-      const tCtaBtn = document.getElementById('tCtaBtn');
+      document.getElementById("stepPreviewCounter").textContent = data.counter;
+      document.getElementById("stepPreviewTitle").textContent = data.title;
+      document.getElementById("stepPreviewDesc").textContent = data.desc;
+    }
 
-      tTabs.forEach((tab) => {
-        tab.addEventListener('click', () => {
-          const key = tab.getAttribute('data-treatment');
-          const d = treatmentsData[key];
-          if (!d) return;
-
-          tTabs.forEach((t) => t.classList.remove('active'));
-          tab.classList.add('active');
-
-          tSpecialist.textContent = d.specialist;
-          tTitle.textContent = d.title;
-          tDesc.textContent = d.desc;
-          tTime.textContent = d.time;
-          tComfort.textContent = d.comfort;
-          tDowntime.textContent = d.downtime;
-          tResult.textContent = d.result;
-          tCtaBtn.textContent = d.cta;
-          tCtaBtn.setAttribute('data-open-modal', d.modalValue);
-
-          tImage.onerror = () => {
-            tImage.onerror = null;
-            tImage.src = d.fallbackImg;
-          };
-          tImage.src = d.localImg;
-        });
-      });
-
-      /* 5. Interactive Before/After Comparison Slider */
-      const baSlider = document.getElementById('baSlider');
-      if (baSlider) {
-        const range = baSlider.querySelector('input[type="range"]');
-        const afterImg = baSlider.querySelector('.ba-after');
-        const divider = baSlider.querySelector('.ba-divider');
-        const knob = baSlider.querySelector('.ba-knob');
-
-        const updateSlider = (val) => {
-          afterImg.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
-          divider.style.left = val + '%';
-          knob.style.left = val + '%';
-        };
-        range.addEventListener('input', (e) => updateSlider(e.target.value));
-        updateSlider(range.value);
+    // 2. Dynamic Focus Area Explorer Data
+    const focusData = {
+      forehead: {
+        img: "images/tab-botox.jpg",
+        fallback: "https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80",
+        badge: "BOTOX® Cosmetic • Shiloh Brown",
+        title: "Forehead, crow’s feet & frown lines",
+        desc: "Ideal when you look tired, tense, or stressed in photos even after a full night’s sleep. We map your exact facial movement, start conservatively so your expressions stay soft and natural, and never push extra units.",
+        bullets: [
+          "<strong>Soft Movement Preserved:</strong> Your eyebrows still lift and smile naturally—zero “heavy” or frozen look.",
+          "<strong>2-Week Follow-Up Check:</strong> We verify symmetry once results settle so everything looks balanced.",
+          "<strong>Allergan® Diamond Partner:</strong> Authentic, fresh product dosed precisely to your muscle strength."
+        ],
+        length: "30 Minutes Total",
+        comfort: "Ultra-Fine Micro-Needle + Ice",
+        downtime: "Zero Social Downtime",
+        peak: "7–14 Days (Lasts 3–4 Mos)",
+        cta: "Ask Shiloh About Forehead & Lines (Free Chat)",
+        focusOption: "Forehead & Lines (BOTOX)",
+        subnote: "Upfront per-unit pricing before we begin"
+      },
+      lips: {
+        img: "images/tab-lips.jpg",
+        fallback: "https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=1000&q=80",
+        badge: "Volbella® & Voluma® • Shiloh Brown",
+        title: "Subtle lip hydration & cheek balance",
+        desc: "Designed for soft definition, restored mid-face support, and natural symmetry—never ducky lips or overfilled cheeks. We build gradually around your natural lip border and bone structure.",
+        bullets: [
+          "<strong>Proportion-First Mapping:</strong> Balanced to your chin, nose, and smile line so it looks effortlessly yours.",
+          "<strong>Medical-Grade Numbing Protocol:</strong> Prescription topical numbing + gentle micro-cannula option for calm comfort.",
+          "<strong>Flexible Half or Full Plans:</strong> Only use what enhances your natural shape—never forced to buy extra."
+        ],
+        length: "45 Minutes Total",
+        comfort: "Prescription Numbing + Gentle Cannula",
+        downtime: "24–48 Hrs Mild Swelling",
+        peak: "2 Weeks (Lasts 9–18 Mos)",
+        cta: "Ask Shiloh About Lip & Cheek Balance (Free Chat)",
+        focusOption: "Lip & Cheek Balance",
+        subnote: "Transparent syringe options reviewed before treatment"
+      },
+      brows: {
+        img: "images/tab-brows.jpg",
+        fallback: "https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80",
+        badge: "5× Certified PMU • Shiloh Brown",
+        title: "Custom permanent brows & lip blush",
+        desc: "Wake up with soft, symmetrical brows or natural rose-toned lip color tailored to your undertone and facial geometry—so you spend less time filling in sparse spots every morning.",
+        bullets: [
+          "<strong>5× Certified Permanent Cosmetics Artist:</strong> Custom pigment blending matched to your hair and skin undertone.",
+          "<strong>Pre-Draw Approval First:</strong> You approve the exact brow shape and symmetry in the mirror before we begin.",
+          "<strong>Soft Healed Finish:</strong> Heals into a powdery, natural makeup look—never harsh or blocky."
+        ],
+        length: "90–120 Minutes",
+        comfort: "Dual-Stage Topical Anesthetic",
+        downtime: "5–7 Days Light Flaking",
+        peak: "4–6 Weeks (Lasts 1–3 Years)",
+        cta: "Ask Shiloh About Brows & PMU (Free Chat)",
+        focusOption: "Brows & Permanent Makeup",
+        subnote: "Includes custom color-match & shape preview"
+      },
+      skin: {
+        img: "images/tab-skin.jpg",
+        fallback: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80",
+        badge: "Clinical Skin & Laser • Care Team",
+        title: "HydraFacial, photofacial & custom skin",
+        desc: "Target dullness, sun spots, uneven texture, and congestion with clinical-grade facials and targeted light therapy customized to Colorado’s dry climate.",
+        bullets: [
+          "<strong>No Cookie-Cutter Facials:</strong> Every serum, peel, or light setting is adjusted to your skin barrier that day.",
+          "<strong>Event-Ready Radiance:</strong> Walk out dewy, hydrated, and calm—ideal before photos, weddings, or travel.",
+          "<strong>Honest Home-Care Guidance:</strong> Straightforward routine advice without pushing a 10-step bag of products."
+        ],
+        length: "45–60 Minutes",
+        comfort: "Soothing, Zero-Discomfort Protocol",
+        downtime: "Zero Downtime (Instant Glow)",
+        peak: "Immediate + Builds Over Series",
+        cta: "Ask About HydraFacial & Laser (Free Chat)",
+        focusOption: "HydraFacial & Laser",
+        subnote: "Custom skin assessment included at $0"
       }
+    };
 
-      /* 6. Filterable Patient Stories */
-      const rFilters = document.querySelectorAll('.r-filter');
-      const reviewCards = document.querySelectorAll('.review-card');
+    function selectFocus(key, tabEl) {
+      document.querySelectorAll(".focus-tab").forEach((t) => t.classList.remove("active"));
+      tabEl.classList.add("active");
 
-      rFilters.forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const filter = btn.getAttribute('data-filter');
-          rFilters.forEach((b) => b.classList.remove('active'));
-          btn.classList.add('active');
+      const item = focusData[key];
+      const imgEl = document.getElementById("focusImg");
+      imgEl.onerror = function () {
+        this.onerror = null;
+        this.src = item.fallback;
+      };
+      imgEl.src = item.img;
 
-          reviewCards.forEach((card) => {
-            const cat = card.getAttribute('data-category');
-            if (filter === 'all' || cat === filter) {
-              card.classList.remove('hidden');
-            } else {
-              card.classList.add('hidden');
-            }
-          });
-        });
-      });
+      document.getElementById("focusBadge").innerHTML = item.badge;
+      document.getElementById("focusTitle").textContent = item.title;
+      document.getElementById("focusDesc").textContent = item.desc;
 
-      /* 7. Smart Floating Bar Hide When Bottom CTA Is Visible */
-      const floatingBar = document.getElementById('floatingBar');
-      const finalCta = document.getElementById('finalCta');
-      if (floatingBar && finalCta) {
-        const barObserver = new IntersectionObserver((entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              floatingBar.classList.add('is-hidden');
-            } else {
-              floatingBar.classList.remove('is-hidden');
-            }
-          });
-        }, { threshold: 0.25 });
-        barObserver.observe(finalCta);
+      const bulletsEl = document.getElementById("focusBullets");
+      bulletsEl.innerHTML = item.bullets
+        .map((b) => `<li><span class="sparkle">&#10022;</span> <span>${b}</span></li>`)
+        .join("");
+
+      document.getElementById("specLength").textContent = item.length;
+      document.getElementById("specComfort").textContent = item.comfort;
+      document.getElementById("specDowntime").textContent = item.downtime;
+      document.getElementById("specPeak").textContent = item.peak;
+
+      const ctaBtn = document.getElementById("focusCtaBtn");
+      ctaBtn.textContent = item.cta;
+      ctaBtn.setAttribute("onclick", `openBookingModal('${item.focusOption}')`);
+      document.getElementById("focusSubnote").textContent = item.subnote;
+    }
+
+    // 3. Whole-Face Harmony Comparison Toggle
+    function toggleCompare(mode) {
+      const pillOriginal = document.getElementById("pillOriginal");
+      const pillChain = document.getElementById("pillChain");
+      const boxOriginal = document.getElementById("boxOriginal");
+      const boxChain = document.getElementById("boxChain");
+
+      if (mode === "original") {
+        pillOriginal.classList.add("active");
+        pillChain.classList.remove("active");
+        boxOriginal.classList.add("highlighted");
+        boxOriginal.classList.remove("dimmed");
+        boxChain.classList.remove("highlighted");
+        boxChain.classList.remove("dimmed");
+      } else {
+        pillChain.classList.add("active");
+        pillOriginal.classList.remove("active");
+        boxChain.classList.add("highlighted");
+        boxChain.classList.remove("dimmed");
+        boxOriginal.classList.add("dimmed");
+        boxOriginal.classList.remove("highlighted");
       }
+    }
 
-      /* 8. Consultation Modal & Form Submission */
-      const modal = document.getElementById('bookingModal');
-      const closeModalBtn = document.getElementById('closeModalBtn');
-      const interestSelect = document.getElementById('interestSelect');
-      const consultForm = document.getElementById('consultForm');
-      const formSuccess = document.getElementById('formSuccess');
+    // 4. FAQ Accordion
+    function toggleFaq(btnEl) {
+      const item = btnEl.closest(".faq-item");
+      const isOpen = item.classList.contains("open");
+      document.querySelectorAll(".faq-item").forEach((i) => i.classList.remove("open"));
+      if (!isOpen) item.classList.add("open");
+    }
 
-      document.querySelectorAll('[data-open-modal]').forEach((trigger) => {
-        trigger.addEventListener('click', () => {
-          const val = trigger.getAttribute('data-open-modal');
-          if (val && interestSelect) {
-            for (const opt of interestSelect.options) {
-              if (opt.value === val) {
-                interestSelect.value = val;
-                break;
-              }
-            }
+    // 5. Interactive On-Page Booking Modal
+    const modal = document.getElementById("bookingModal");
+    const focusSelect = document.getElementById("focusSelect");
+    const modalFormWrap = document.getElementById("modalFormWrap");
+    const modalSuccess = document.getElementById("modalSuccess");
+
+    function openBookingModal(selectedTopic) {
+      modalFormWrap.style.display = "block";
+      modalSuccess.classList.remove("visible");
+
+      if (selectedTopic) {
+        for (let i = 0; i < focusSelect.options.length; i++) {
+          if (focusSelect.options[i].value === selectedTopic) {
+            focusSelect.selectedIndex = i;
+            break;
           }
-          modal.classList.add('open');
-        });
-      });
-
-      if (closeModalBtn) {
-        closeModalBtn.addEventListener('click', () => modal.classList.remove('open'));
+        }
       }
-      modal.addEventListener('click', (e) => {
-        if (e.target === modal) modal.classList.remove('open');
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') modal.classList.remove('open');
-      });
+      modal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
 
-      if (consultForm) {
-        consultForm.addEventListener('submit', async (e) => {
-          e.preventDefault();
-          try {
-            await fetch(consultForm.action, {
-              method: 'POST',
-              body: new FormData(consultForm),
-              headers: { 'Accept': 'application/json' }
-            });
-          } catch (_) {}
-          consultForm.style.display = 'none';
-          formSuccess.style.display = 'block';
-        });
+    function closeBookingModal() {
+      modal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeBookingModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modal.classList.contains("open")) {
+        closeBookingModal();
       }
     });
+
+    async function handleBookingSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const originalText = submitBtn.textContent;
+      submitBtn.textContent = "Sending Request...";
+      submitBtn.disabled = true;
+
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" }
+        });
+        if (response.ok) {
+          form.reset();
+          modalFormWrap.style.display = "none";
+          modalSuccess.classList.add("visible");
+        } else {
+          alert("Please call (303) 438-8555 or try submitting again.");
+        }
+      } catch (err) {
+        alert("Connection issue—please call (303) 438-8555 directly to reserve your free 15-minute chat.");
+      } finally {
+        submitBtn.textContent = originalText;
+        submitBtn.disabled = false;
+      }
+    }
   </script>
 </body>
 </html>
