@@ -3,115 +3,303 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms & Conditions | Mx Market Media</title>
+  <title>Terms & Conditions | Mx Market Media (MxMarket Media LLC)</title>
   <link rel="canonical" href="https://mxmarketmedia.com/terms.html" />
   <meta name="robots" content="noindex, follow" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <meta name="description" content="Terms and Conditions for Mx Market Media (MxMarket Media LLC) in Northglenn, Colorado. Covers booking, payments, licensing, deliverables, drone/location shoots, marketing disclaimers, and governing law." />
+
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --surface: #13151c;
+      --surface-2: #1a1d27;
+      --text: #f3f4f6;
+      --muted: #b4bac8;
+      --gold: #f5c451;
+      --gold-bright: #ffd978;
+      --gold-haze: rgba(245, 196, 81, 0.34);
+      --gold-haze-strong: rgba(255, 217, 120, 0.52);
+      --border: rgba(245, 196, 81, 0.22);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(245, 196, 81, 0.28);
+    }
+
+    /* Golden haze highlight on any focused/active clickable element instead of blue */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible,
+    summary:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 2px;
+      box-shadow: 0 0 0 6px var(--gold-haze), 0 0 22px var(--gold-haze-strong);
+      border-radius: 6px;
+    }
+
+    a:active,
+    button:active,
+    summary:active,
+    .card:active {
+      box-shadow: 0 0 0 6px var(--gold-haze), 0 0 24px var(--gold-haze-strong);
+      transition: box-shadow 0.12s ease;
+    }
+
+    ::selection {
+      background: rgba(245, 196, 81, 0.35);
+      color: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, rgba(245, 196, 81, 0.08), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 72px;
+    }
+
+    header.top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: 0.02em;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: var(--gold-bright);
+    }
+
+    h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 0 0 10px;
+      color: #ffffff;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+      color: var(--gold);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .note-box {
+      background: var(--surface-2);
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    footer a {
+      color: var(--gold);
+      text-decoration: none;
+    }
+  </style>
 </head>
 <body>
-  <header>
-    <a href="index.html">
-      <img src="images/logo.png" alt="Mx Market Media" class="site-logo" onerror="this.onerror=null; this.src='images/logo.webp';" />
-    </a>
-    <nav>
-      <a href="index.html">Home</a>
-      
-      <div class="dropdown" id="servicesDropdown">
-        <span class="dropbtn">Services ▾</span>
-        <div class="dropdown-content">
-          <a href="real-estate.html">Real Estate</a>
-          <a href="automotive.html">Automotive</a>
-          <a href="events.html">Events</a>
-          <a href="marketing.html">Marketing</a>
+  <div class="container">
+    <header class="top-bar">
+      <a class="brand" href="/">Mx Market Media</a>
+      <nav aria-label="Primary Navigation">
+        <a href="/">Home</a>
+        <a href="/marketing.html">Marketing</a>
+        <a href="/real-estate.html">Real Estate</a>
+        <a href="/automotive.html">Automotive</a>
+        <a href="/events.html">Events</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Terms & Conditions</h1>
+      <p class="meta">
+        <strong>Entity:</strong> MxMarket Media LLC (operating in Colorado under Trade Name <strong>Mx Market Media</strong>) •
+        <strong>Location:</strong> Northglenn, Colorado •
+        <strong>Last Updated:</strong> December 10, 2026
+      </p>
+
+      <section class="card">
+        <h2>1. Acceptance of Terms & Scope of Services</h2>
+        <p>
+          By accessing <strong>https://mxmarketmedia.com</strong> or booking services with <strong>MxMarket Media LLC</strong>
+          (doing business as <strong>Mx Market Media</strong>, “Company,” “we,” or “us”),
+          you (“Client” or “User”) agree to these Terms & Conditions.
+        </p>
+        <p>
+          Services include commercial videography, photography, aerial/drone capture, video editing and color grading,
+          social media content creation, landing page/funnel builds, and marketing consulting across Colorado. Specific
+          deliverables, pricing, and timelines are governed by the applicable invoice, proposal, or statement of work (SOW).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Booking, Deposits, Rescheduling & Cancellations</h2>
+        <ul>
+          <li><strong>Deposits & Scheduling:</strong> Shoot dates and project slots are reserved upon receipt of the required deposit or signed agreement.</li>
+          <li><strong>Rescheduling:</strong> Please notify us at least 48 hours before a scheduled shoot to reschedule without penalty. Late rescheduling or weather/site-access delays may incur travel or rescheduling fees.</li>
+          <li><strong>Cancellations:</strong> Cancellations made after pre-production or shoot preparation begins may forfeit deposits or incur fees for work already completed.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Payment Terms, Late Fees & Deliverable Holdback</h2>
+        <ul>
+          <li><strong>Due Dates:</strong> Invoices are due on the date stated on the invoice or agreement.</li>
+          <li><strong>Late Balances:</strong> Overdue balances may accrue late fees and interest up to the maximum rate permitted under Colorado law, plus reasonable collection costs if applicable.</li>
+          <li><strong>Deliverable Holdback:</strong> All final deliverables, full-resolution files, and usage licenses remain withheld until 100% of invoiced fees and applicable charges are paid in full.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Intellectual Property, Usage License & Raw Files</h2>
+        <ul>
+          <li><strong>Ownership:</strong> Unless otherwise agreed in writing, MxMarket Media LLC retains copyright and ownership of all raw footage, unedited camera files, project timelines, and proprietary templates/workflows.</li>
+          <li><strong>Client License:</strong> Upon full payment, Client receives a non-exclusive license to use the delivered final assets for the agreed business or promotional purpose.</li>
+          <li><strong>Portfolio Rights:</strong> We may display completed work on our website, social channels, and portfolio unless restricted by a written non-disclosure agreement (NDA) or prior written request.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Revisions & Scope Changes</h2>
+        <p>
+          Each package or SOW includes the stated number of revision rounds. Requests that change creative direction,
+          add new scenes/deliverables, or exceed included revision rounds are billed separately at agreed hourly or project rates.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Property Access, Location Releases & Third-Party Clearances</h2>
+        <p>
+          Client is responsible for securing legal permission, property access, HOA/building approvals, and necessary
+          model, talent, or third-party releases for any location or subject provided by Client. Client agrees to indemnify
+          and hold harmless MxMarket Media LLC from claims arising out of unauthorized access or missing clearances at Client-designated sites.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Aerial / Drone Operations & Safety</h2>
+        <p>
+          All aerial/drone flights are subject to weather conditions, airspace restrictions, safety rules, and applicable
+          FAA and local regulations. Flights will not proceed if conditions are unsafe or legally restricted.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Marketing & Funnel Disclaimer</h2>
+        <p>
+          While we build creative assets, landing pages, and campaigns using conversion best practices, we do not
+          guarantee specific ad approval, click-through rates, lead volume, search rankings, or revenue outcomes, as
+          platform algorithms, market demand, and client follow-up affect results.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Limitation of Liability & Governing Law</h2>
+        <p>
+          To the fullest extent permitted by law, services are provided “as is” and “as available,”
+          and MxMarket Media LLC’s total aggregate liability for any claim arising out of our services or website
+          shall not exceed the total fees actually paid by Client for the specific service giving rise to the claim.
+        </p>
+        <p>
+          These Terms are governed by the laws of the State of Colorado, with exclusive venue in Adams County, Colorado.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>10. Contact Information</h2>
+        <p>
+          <strong>MxMarket Media LLC</strong> (d/b/a <strong>Mx Market Media</strong>)<br />
+          Northglenn, Colorado<br />
+          Phone: <a href="tel:+17207459644">+1 (720) 745-9644</a><br />
+          Email: <a href="mailto:MatthewFudala10623@gmail.com">MatthewFudala10623@gmail.com</a><br />
+          Website: <a href="https://mxmarketmedia.com">https://mxmarketmedia.com</a>
+        </p>
+        <div class="note-box">
+          Note: This template is structured for commercial media and marketing operations and is not formal legal counsel.
         </div>
-      </div>
+      </section>
+    </main>
 
-      <div class="dropdown" id="companyDropdown">
-        <span class="dropbtn">Company ▾</span>
-        <div class="dropdown-content">
-          <a href="about.html">About</a>
-          <a href="gear.html">Gear</a>
-          <a href="terms.html">Terms & Conditions</a>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <main style="padding: 100px 20px 60px; max-width: 800px; margin: 0 auto; color: #FFF;">
-    <h1 style="margin-top: 20px; font-size: 2.5rem;">Terms & Conditions</h1>
-    <p style="color: var(--text-muted);">Last Updated: July 2026</p>
-
-    <h2 style="margin-top: 40px; color: var(--accent-gold);">1. Booking & Payment</h2>
-    <p>To secure a production date, a non-refundable retainer may be required. Full payment is due upon final delivery of the media assets. Delivered media will contain a watermark until the final invoice is cleared.</p>
-
-    <h2 style="margin-top: 30px; color: var(--accent-gold);">2. Turnaround Times</h2>
-    <p>Standard real estate photography is typically delivered within 24–48 hours. Automotive and commercial video edits require 3–5 business days depending on project scope.</p>
-
-    <h2 style="margin-top: 30px; color: var(--accent-gold);">3. Weather & Cancellations</h2>
-    <p>Mx Market Media reserves the right to reschedule outdoor shoots (especially drone operations) in the event of rain, high winds, or unsafe weather conditions at no additional penalty to the client.</p>
-
-    <h2 style="margin-top: 30px; color: var(--accent-gold);">4. Licensing & Usage</h2>
-    <p>Upon full payment, the client is granted a commercial license to use the media for their marketing purposes. Mx Market Media retains the right to use the footage for portfolio and promotional use.</p>
-  </main>
-
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-col">
-        <h4>MxMarket Media LLC</h4>
-        <p>High-end commercial media and direct-response production agency based in Northglenn, CO.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Services</h4>
-        <a href="real-estate.html">Real Estate</a>
-        <a href="automotive.html">Automotive</a>
-        <a href="events.html">Events</a>
-        <a href="marketing.html">Marketing</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact & Booking</h4>
-        <a href="mailto:matthew@mxmarketmedia.com">Email: matthew@mxmarketmedia.com</a>
-        <a href="tel:+17207459644">Phone: +1 (720) 745-9644</a>
-        <a href="index.html#booking" style="color: var(--accent-gold) !important; font-weight: 600; margin-top: 5px;">Book A Shoot ➔</a>
-      </div>
-    </div>
-    <div class="footer-bottom">© 2026 MxMarket Media LLC • Northglenn, CO. All rights reserved.</div>
-  </footer>
-
-  <!-- Floating Booking Icon -->
-  <div class="floating-booking-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matthewfudala10623/booking'}); return false;">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-      <line x1="16" y1="2" x2="16" y2="6"></line>
-      <line x1="8" y1="2" x2="8" y2="6"></line>
-      <line x1="3" y1="10" x2="21" y2="10"></line>
-    </svg>
+    <footer>
+      <span>© 2026 MxMarket Media LLC (Mx Market Media). All rights reserved.</span>
+      <span><a href="/privacy.html">Privacy Policy</a></span>
+    </footer>
   </div>
-
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
-  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // Mobile & desktop dropdown toggle for Services and Company menus
-      document.querySelectorAll('.dropdown').forEach(dropdown => {
-        dropdown.addEventListener('click', (e) => {
-          document.querySelectorAll('.dropdown').forEach(other => {
-            if (other !== dropdown) other.classList.remove('active');
-          });
-          dropdown.classList.toggle('active');
-          e.stopPropagation();
-        });
-      });
-      document.addEventListener('click', () => {
-        document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
-      });
-
-      // Highlight Active Tab
-      const currentPath = window.location.pathname.split("/").pop() || 'index.html';
-      document.querySelectorAll('nav a').forEach(link => {
-        if (link.getAttribute('href') === currentPath) link.classList.add('active-link');
-      });
-    });
-  </script>
 </body>
 </html>
