@@ -1,685 +1,900 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Original Skin Medspa | Top 7% Allergan® Partner • Broomfield, CO</title>
-  <meta name="description" content="4.9-star boutique medical spa in Broomfield, CO under new ownership. Top 7% Allergan® Diamond Partner for natural Botox, Juvéderm fillers, microblading, UV lashes, and laser skincare." />
-  <meta name="robots" content="noindex, nofollow" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Original Skin Medspa | Natural Botox, Fillers, Brows &amp; UV Lashes in Broomfield, CO</title>
+<meta name="description" content="4.9-star boutique medspa in Broomfield, CO under new ownership. Start a free, no-pressure 15-minute conversation with Shiloh Brown and our aesthetic specialists.">
+<!-- Preview only: remove this tag when the page goes live -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FAF7F2;
+  --surface:#F1ECE3;
+  --surface-white:#FFFFFF;
+  --ink:#1E1B18;
+  --muted:#5E5852;
+  --forest:#1B3B36;
+  --forest-deep:#122925;
+  --rose:#B86B52;
+  --rose-hover:#A35A42;
+  --gold:#B08D57;
+  --gold-soft:rgba(176,141,87,.24);
+  --border:rgba(30,27,24,.11);
+  --shadow:0 14px 36px rgba(27,59,54,.08);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto;scroll-padding-top:76px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.6 "Plus Jakarta Sans",system-ui,-apple-system,sans-serif;
+  padding-bottom:calc(82px + env(safe-area-inset-bottom,0px));
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;color:var(--ink)}
+h1{font-size:clamp(2.35rem,6.5vw,3.85rem);letter-spacing:-.01em}
+h1 em{font-style:italic;color:var(--rose);font-weight:500}
+h2{font-size:clamp(1.95rem,4.5vw,2.9rem)}
+h3{font-size:1.55rem}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+::selection{background:rgba(184,107,82,.2)}
 
-  <!-- Editorial Gallery Typography -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:54px 0;border-bottom:1px solid var(--border)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--forest);background:rgba(27,59,54,.08);
+  padding:6px 13px;border-radius:99px;
+}
+.lead{max-width:620px;margin-top:12px;color:var(--muted);font-size:16px}
+.sm{font-size:13.5px}
+.muted{color:var(--muted)}
+.mt{margin-top:26px}
 
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            alabaster: '#F7F3EC',
-            linen: '#EFE9DF',
-            walnut: '#231D1A',
-            walnutDeep: '#191412',
-            peacock: '#123C4E',
-            peacockHover: '#0D2D3B',
-            brass: '#C59E4E',
-            brassDark: '#9A742C',
-            brassLight: '#E2C686',
-            ink: '#231D1A',
-            muted: '#665E57'
-          },
-          fontFamily: {
-            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
-          }
-        }
-      }
-    };
-  </script>
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:var(--rose);color:#FFFFFF;
+  font:600 15px/1.2 "Plus Jakarta Sans",sans-serif;
+  border:0;border-radius:99px;padding:15px 26px;
+  text-decoration:none;text-align:center;cursor:pointer;
+  box-shadow:0 8px 20px rgba(184,107,82,.26);
+  transition:background .15s ease,transform .15s ease;
+}
+.btn:hover{background:var(--rose-hover);transform:translateY(-1px)}
+.btn:disabled{opacity:.65;cursor:wait;transform:none}
+.btn.forest{background:var(--forest);box-shadow:0 8px 20px rgba(27,59,54,.2)}
+.btn.forest:hover{background:var(--forest-deep)}
+.btn.outline{
+  background:var(--surface-white);color:var(--ink);
+  border:1px solid var(--border);box-shadow:none;
+}
+.btn.outline:hover{border-color:var(--rose);color:var(--rose)}
 
-  <style>
-    ::selection {
-      background: rgba(18, 60, 78, 0.18);
-      color: #231D1A;
-    }
-    .hairline-warm {
-      border-color: rgba(35, 29, 26, 0.12);
-    }
-    .hairline-gold {
-      border-color: rgba(197, 158, 78, 0.28);
-    }
-    .glass-alabaster {
-      background: rgba(247, 243, 236, 0.94);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-    }
-  </style>
+/* Top Proof Strip */
+.top-strip{
+  background:var(--forest);color:#F7F3EC;
+  font-size:12.5px;text-align:center;padding:8px 16px;
+  letter-spacing:.02em;
+}
+.top-strip b{color:#E7C88B}
+
+/* Sticky Header + Dropdown Nav */
+.hd{
+  position:sticky;top:0;z-index:30;
+  background:rgba(250,247,242,.95);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+  padding-top:env(safe-area-inset-top,0px);
+}
+.hd .w{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:11px;padding-bottom:11px}
+.brand{text-decoration:none;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.25rem;letter-spacing:.12em;line-height:1.05;color:var(--forest)}
+.brand small{display:block;font:600 10px/1.4 "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;color:var(--rose);text-transform:uppercase}
+
+.hd-actions{display:flex;align-items:center;gap:8px;position:relative}
+.nav-drop-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--surface);color:var(--ink);
+  border:1px solid var(--border);border-radius:99px;
+  padding:9px 14px;font:600 13.5px/1.2 "Plus Jakarta Sans",sans-serif;cursor:pointer;
+}
+.nav-drop-btn:hover{border-color:var(--forest)}
+.nav-menu{
+  position:absolute;top:calc(100% + 8px);right:0;width:230px;
+  background:var(--surface-white);border:1px solid var(--border);
+  border-radius:18px;padding:8px;box-shadow:var(--shadow);
+  display:none;flex-direction:column;gap:2px;z-index:40;
+}
+.nav-menu.open{display:flex}
+.nav-menu a,.nav-menu button{
+  display:flex;align-items:center;justify-content:space-between;
+  width:100%;text-align:left;background:none;border:0;
+  padding:11px 14px;border-radius:12px;
+  font:500 14px/1.3 "Plus Jakarta Sans",sans-serif;color:var(--ink);
+  text-decoration:none;cursor:pointer;
+}
+.nav-menu a:hover,.nav-menu button:hover{background:var(--surface);color:var(--rose)}
+.hd .btn{padding:10px 16px;font-size:13.5px;white-space:nowrap}
+
+/* Hero */
+.hero{padding-top:34px;background:radial-gradient(circle at 85% 15%,rgba(184,107,82,.09),transparent 52%)}
+.hero-grid{display:grid;gap:26px;align-items:start}
+.hero h1{margin:14px 0 16px}
+.cta-row{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.micro-trust{margin-top:10px;font-size:13px;color:var(--muted)}
+
+.promise-card{
+  background:var(--surface);border:1px solid var(--gold-soft);
+  border-radius:22px;padding:22px;
+}
+.promise-card h3{color:var(--forest);margin-bottom:12px}
+.quote-box{
+  background:var(--surface-white);border:1px solid var(--border);
+  border-radius:16px;padding:16px;margin-bottom:14px;
+}
+.quote-box p{font-style:italic;font-size:14.5px;color:var(--ink)}
+.quote-box cite{display:block;margin-top:8px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--rose)}
+
+/* Universal Tactile Dropdowns / Accordions */
+details.acc{
+  background:var(--surface-white);
+  border:1px solid var(--border);
+  border-radius:18px;
+  overflow:hidden;
+  transition:border-color .15s ease,box-shadow .15s ease;
+}
+details.acc[open]{
+  border-color:var(--rose);
+  box-shadow:var(--shadow);
+}
+details.acc summary{
+  list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:18px 20px;cursor:pointer;
+  font-weight:600;font-size:15.5px;color:var(--ink);
+  user-select:none;
+}
+details.acc summary::-webkit-details-marker{display:none}
+.acc-left{display:flex;flex-direction:column;gap:2px}
+.acc-sub{font-size:12.5px;font-weight:500;color:var(--rose)}
+.acc-chev{
+  flex-shrink:0;width:30px;height:30px;border-radius:50%;
+  background:var(--surface);color:var(--forest);
+  display:grid;place-items:center;font-size:13px;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+details.acc[open] summary .acc-chev{
+  transform:rotate(180deg);background:var(--rose);color:#FFFFFF;
+}
+.acc-body{
+  padding:0 20px 20px;
+  border-top:1px solid var(--border);
+  padding-top:16px;
+}
+
+/* Soft inline dropdown inside cards */
+details.mini-acc{
+  margin-top:14px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:14px;
+}
+details.mini-acc summary{
+  list-style:none;padding:11px 14px;cursor:pointer;
+  font-size:13.5px;font-weight:600;color:var(--forest);
+  display:flex;align-items:center;justify-content:space-between;
+}
+details.mini-acc summary::-webkit-details-marker{display:none}
+details.mini-acc[open] summary span:last-child{transform:rotate(180deg)}
+details.mini-acc .mini-body{padding:0 14px 14px;font-size:14px;color:var(--muted)}
+
+/* Treatment Specs Grid inside Accordion */
+.acc-stack{display:grid;gap:12px;margin-top:24px}
+.specs-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  margin:16px 0 18px;
+}
+.spec-item{
+  background:var(--bg);border:1px solid var(--border);
+  border-radius:12px;padding:11px 13px;
+}
+.spec-item span{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.spec-item strong{display:block;font-size:13.5px;color:var(--ink);margin-top:3px}
+
+/* Team Cards */
+.grid{display:grid;gap:18px}
+.card{
+  background:var(--surface-white);border:1px solid var(--border);
+  border-radius:22px;padding:22px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.role-tag{
+  display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--forest);background:rgba(27,59,54,.09);
+  border-radius:99px;padding:4px 11px;margin-bottom:10px;
+}
+.card .sub{font-size:13.5px;color:var(--rose);font-weight:600;margin-top:3px}
+.card .short-line{margin-top:10px;font-size:14.5px;color:var(--muted)}
+.card-cta{
+  margin-top:16px;padding-top:14px;border-top:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.link-cta{
+  background:none;border:0;padding:0;
+  font:700 14px/1.2 "Plus Jakarta Sans",sans-serif;
+  color:var(--rose);cursor:pointer;display:inline-flex;align-items:center;gap:5px;
+}
+.link-cta:hover{text-decoration:underline}
+
+/* Reviews */
+.rev-card{background:var(--surface);border:1px solid var(--gold-soft);border-radius:20px;padding:20px}
+.stars{display:flex;justify-content:space-between;font-size:13px;margin-bottom:10px}
+.stars span:first-child{color:var(--gold);letter-spacing:1.5px}
+.stars span:last-child{color:var(--forest);font-weight:600}
+.rev-card p{font-size:14.5px;color:var(--ink)}
+.rev-by{margin-top:14px;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+
+/* Bottom Studio Invitation Banner */
+.forest-box{
+  background:var(--forest);color:#FAF7F2;
+  border-radius:26px;padding:30px 24px;
+}
+.forest-box h2{color:#FFFFFF}
+.forest-box .lead{color:rgba(250,247,242,.82)}
+.forest-box details.acc{
+  margin-top:20px;background:rgba(255,255,255,.07);
+  border-color:rgba(255,255,255,.16);
+}
+.forest-box details.acc summary{color:#FFFFFF}
+.forest-box details.acc .acc-chev{background:rgba(255,255,255,.14);color:#E7C88B}
+.forest-box details.acc .acc-body{border-top-color:rgba(255,255,255,.14);color:rgba(250,247,242,.88);font-size:14.5px}
+.info-list{display:grid;gap:12px}
+.info-list b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#E7C88B}
+
+footer{padding:26px 0;font-size:13px;color:var(--muted)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* Mobile Fixed Bottom Bar (Clean, Non-Overlapping) */
+.mobile-dock{
+  position:fixed;bottom:0;left:0;right:0;z-index:25;
+  display:flex;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));
+  background:rgba(250,247,242,.96);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--border);
+  box-shadow:0 -6px 24px rgba(30,27,24,.06);
+}
+.mobile-dock a{flex:1;padding:12px 10px;font-size:14px}
+.mobile-dock button{flex:1.7;padding:12px 14px;font-size:14px}
+
+/* INSTANT TELEPORT MODAL */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(18,41,37,.68);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;
+  padding:16px;overflow-y:auto;
+}
+.modal-backdrop.open{display:flex}
+.modal-card{
+  position:relative;width:100%;max-width:520px;
+  background:var(--surface-white);color:var(--ink);
+  border:1px solid var(--gold-soft);border-radius:26px;
+  padding:26px 22px;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  margin:auto;
+}
+.modal-close{
+  position:absolute;top:16px;right:16px;
+  width:36px;height:36px;border-radius:50%;
+  border:1px solid var(--border);background:var(--surface);
+  color:var(--ink);font-size:18px;line-height:1;
+  display:grid;place-items:center;cursor:pointer;
+}
+.modal-close:hover{background:var(--rose);color:#FFFFFF;border-color:var(--rose)}
+
+/* Form inside Modal */
+form{display:grid;gap:14px;margin-top:16px}
+.f2{display:grid;gap:14px}
+label{display:block;font-size:12.5px;font-weight:700;color:var(--forest);margin-bottom:5px}
+input,select,textarea{
+  width:100%;font:16px/1.4 "Plus Jakarta Sans",sans-serif;
+  color:var(--ink);background:var(--bg);
+  border:1px solid var(--border);border-radius:12px;padding:12px 13px;
+}
+input::placeholder,textarea::placeholder{color:#8E8780}
+input:focus,select:focus,textarea:focus{
+  border-color:var(--rose);background:#FFFFFF;outline:none;
+  box-shadow:0 0 0 3px rgba(184,107,82,.18);
+}
+.hp{position:absolute;left:-9999px}
+.err{color:#C83E37;font-size:13.5px;font-weight:600;text-align:center}
+.fine{font-size:11.5px;color:var(--muted);text-align:center;line-height:1.45}
+.ok{text-align:center;padding:18px 0;display:grid;gap:12px;justify-items:center}
+.ok .tick{
+  width:54px;height:54px;border-radius:50%;
+  background:rgba(27,59,54,.12);color:var(--forest);
+  display:grid;place-items:center;font-size:26px;font-weight:700;
+}
+.hidden{display:none!important}
+
+@media(min-width:780px){
+  body{padding-bottom:0}
+  .mobile-dock{display:none}
+  .hero-grid{grid-template-columns:1.28fr 1fr;gap:44px;align-items:center}
+  .cta-row{flex-direction:row;align-items:center}
+  .g2{grid-template-columns:1fr 1fr}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .f2{grid-template-columns:1fr 1fr}
+  section{padding:76px 0}
+  .hero{padding-top:52px}
+  .forest-box{padding:44px}
+}
+</style>
 </head>
-<body class="bg-alabaster text-ink font-sans antialiased pb-24 md:pb-0">
+<body>
 
-  <!-- Minimal Top Authority Strip -->
-  <div class="bg-walnut text-alabaster/90 text-[11px] sm:text-xs py-2 px-4 border-b hairline-gold">
-    <div class="max-w-6xl mx-auto flex items-center justify-between gap-3">
-      <p class="truncate">
-        <span class="text-brassLight font-semibold">★ 4.9</span>
-        <span class="mx-1.5 text-white/30">•</span>
-        <span>Allergan® Diamond Partner (Top 7% in USA)</span>
-      </p>
-      <p class="hidden sm:flex items-center gap-1.5 text-brassLight whitespace-nowrap">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-        <span>Instant SMS Booking Confirmation</span>
-      </p>
+<div class="top-strip">
+  <b>★ 4.9</b> · 89 Google Reviews · Broomfield, CO · Under New Ownership
+</div>
+
+<header class="hd">
+  <div class="w">
+    <a class="brand" href="#top">ORIGINAL SKIN<small>Medspa · Broomfield</small></a>
+    <div class="hd-actions">
+      <button class="nav-drop-btn" type="button" id="navDropBtn" aria-expanded="false" aria-controls="navMenu">
+        Explore <span>▾</span>
+      </button>
+      <div class="nav-menu" id="navMenu" role="menu">
+        <a href="#concerns" role="menuitem">Concerns &amp; Treatments <span>→</span></a>
+        <a href="#team" role="menuitem">Meet Your Specialists <span>→</span></a>
+        <a href="#reviews" role="menuitem">First-Timer Stories <span>→</span></a>
+        <a href="#faq" role="menuitem">First Visit &amp; FAQs <span>→</span></a>
+        <button type="button" role="menuitem" data-open-modal data-svc="Not sure: free 15-minute consult">Start Free 15-Min Chat <span>✦</span></button>
+      </div>
+      <button class="btn" type="button" data-open-modal data-svc="Not sure: free 15-minute consult">Free 15-Min Chat</button>
     </div>
   </div>
+</header>
 
-  <!-- Zero-Overlap Architectural Header (Tested for Narrow 344px Screens) -->
-  <header class="sticky top-0 z-40 glass-alabaster border-b hairline-warm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3">
-      <a href="#" class="block min-w-0">
-        <span class="block font-serif text-lg sm:text-2xl tracking-[0.1em] text-walnut font-semibold leading-none">
-          ORIGINAL SKIN
-        </span>
-        <span class="block text-[9px] sm:text-[10px] tracking-[0.24em] text-brassDark uppercase mt-1">
-          Medspa • Broomfield
-        </span>
-      </a>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="w hero-grid">
+      <div>
+        <span class="eyebrow">New Ownership · Zero-Upsell Studio</span>
+        <h1>Look rested, balanced, and unmistakably like you—<em>never frozen or pressured.</em></h1>
+        <p class="lead">Putting off Botox, lip filler, or permanent brows because you don’t want to look “overdone” or get pushed into extra units? Start with a free, needle-free 15-minute conversation with Shiloh Brown and our Broomfield specialists.</p>
+        <div class="cta-row">
+          <button class="btn" type="button" data-open-modal data-svc="Not sure: free 15-minute consult">Start Your Free 15-Min Conversation</button>
+          <a class="btn outline" href="#concerns">Explore Treatments ▾</a>
+        </div>
+        <p class="micro-trust">$0 chat · Exact pricing upfront · Same-day treatment is always optional</p>
+      </div>
 
-      <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-[0.15em] text-muted font-medium">
-        <a href="#concerns" class="hover:text-peacock transition">Treatments</a>
-        <a href="#specialists" class="hover:text-peacock transition">Specialists</a>
-        <a href="#reviews" class="hover:text-peacock transition">Patient Words</a>
-        <a href="#pricing" class="hover:text-peacock transition">Transparent Pricing</a>
-      </nav>
-
-      <a href="#concierge" class="bg-peacock hover:bg-peacockHover text-alabaster font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full whitespace-nowrap flex-shrink-0 transition shadow-sm">
-        Free Consult
-      </a>
-    </div>
-  </header>
-
-  <!-- HERO: Warm Alabaster Gallery Aesthetic + Real Authority -->
-  <section class="bg-alabaster border-b hairline-warm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-14 sm:py-20 lg:py-24">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-
-        <!-- Left Column: Generous Editorial Pacing -->
-        <div class="lg:col-span-7 space-y-6">
-          <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-brassDark">
-            New Ownership • Remodeled Broomfield Studio
-          </p>
-
-          <h1 class="font-serif text-[2.35rem] sm:text-5xl lg:text-[3.85rem] font-medium leading-[1.07] tracking-tight text-walnut">
-            Look rested, balanced, and unmistakably like you—<span class="italic text-peacock">never frozen or pressured.</span>
-          </h1>
-
-          <p class="text-muted text-base sm:text-lg leading-relaxed max-w-xl">
-            Ranked among the <strong class="text-walnut font-semibold">top 7% of Botox® and Juvéderm® providers nationwide</strong>, our Broomfield studio pairs conservative whole-face artistry with a calm, zero-upsell consultation—confirmed by text in seconds.
-          </p>
-
-          <!-- Primary & Secondary Actions -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
-            <a href="#concierge" class="bg-peacock hover:bg-peacockHover text-alabaster font-semibold text-center px-7 py-4 rounded-full text-sm sm:text-base shadow-md transition">
-              Reserve Free 15-Min Consultation →
-            </a>
-            <button type="button" onclick="openWalkthroughModal()" class="px-6 py-4 rounded-full border hairline-warm bg-linen/70 hover:bg-linen text-walnut text-sm font-medium transition">
-              ▶ Watch 45s Studio Walkthrough
-            </button>
-          </div>
-
-          <!-- Architectural Hairline Ledger (Replaces Squished 3-Column Mobile Grid) -->
-          <div class="pt-6 border-t hairline-warm divide-y hairline-warm max-w-xl text-xs sm:text-sm">
-            <div class="py-3 flex items-center justify-between gap-4">
-              <span class="uppercase tracking-[0.14em] text-[11px] text-muted font-semibold">Consultation</span>
-              <span class="text-walnut font-medium text-right">$0 Complimentary • Zero Same-Day Pressure</span>
-            </div>
-            <div class="py-3 flex items-center justify-between gap-4">
-              <span class="uppercase tracking-[0.14em] text-[11px] text-muted font-semibold">Clinical Rank</span>
-              <span class="text-walnut font-medium text-right">Allergan® Diamond Partner • Top 7% USA</span>
-            </div>
-            <div class="py-3 flex items-center justify-between gap-4">
-              <span class="uppercase tracking-[0.14em] text-[11px] text-muted font-semibold">Response Time</span>
-              <span class="text-peacock font-semibold text-right">Instant Online + Automated SMS Reply</span>
-            </div>
-          </div>
+      <div class="promise-card">
+        <h3>Our no-pressure promise</h3>
+        <div class="quote-box">
+          <p>“She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after. The results were perfect, natural, smooth, and without any pressure.”</p>
+          <cite>Carlee Hoover · First-Time Botox Patient · Google Review</cite>
         </div>
 
-        <!-- Right Column: Framed Editorial Lookbook Card (Clean, Uncluttered, Zero Text Over Faces) -->
-        <div class="lg:col-span-5">
-          <div class="rounded-3xl bg-linen border hairline-warm p-5 sm:p-7 space-y-6">
-            <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-walnut relative">
-              <img
-                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=85"
-                alt="Calm boutique aesthetic consultation suite"
-                class="w-full h-full object-cover object-center"
-              />
-            </div>
-
-            <div class="space-y-3">
-              <div class="flex items-center justify-between text-xs">
-                <span class="text-brassDark font-semibold tracking-wider">★★★★★ 4.9 (89 Google Reviews)</span>
-                <span class="text-muted">First-Time Botox</span>
-              </div>
-              <blockquote class="font-serif text-xl sm:text-2xl text-walnut leading-snug italic">
-                “She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after. The results were perfect, natural, smooth, and without any pressure.”
-              </blockquote>
-              <p class="text-xs uppercase tracking-[0.16em] text-muted font-semibold pt-1">
-                — Carlee Hoover • Verified Broomfield Patient
-              </p>
-            </div>
+        <details class="mini-acc">
+          <summary><span>How we protect your natural look</span><span>▾</span></summary>
+          <div class="mini-body">
+            <p style="margin-bottom:8px"><strong style="color:var(--ink)">1. Whole-face mapping:</strong> We study your natural expression first and gladly say “no” to anything that would look heavy or artificial.</p>
+            <p style="margin-bottom:8px"><strong style="color:var(--ink)">2. Zero price surprises:</strong> You get exact numbers and prep/aftercare instructions before anything begins.</p>
+            <p><strong style="color:var(--ink)">3. Text-first scheduling:</strong> Request a chat in 20 seconds and our studio texts you back—no phone tag.</p>
           </div>
-        </div>
-
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 2: CONCERN-FIRST MATCHER (Smooth Tonal Shift to Soft Linen #EFE9DF) -->
-  <section id="concerns" class="scroll-mt-20 py-16 sm:py-24 bg-linen border-b hairline-warm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="max-w-2xl">
-        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-brassDark">
-          01 • Tailored Aesthetic Planning
-        </p>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-walnut mt-2">
-          Start With What You See in the Mirror
-        </h2>
-        <p class="text-muted text-sm sm:text-base mt-3 leading-relaxed">
-          Select your primary goal below to review our conservative approach, comfort protocol, and realistic recovery timeline before you ever step into the chair.
-        </p>
-      </div>
+  <!-- CONCERNS & TREATMENTS (IN-PLACE DROPDOWNS) -->
+  <section id="concerns">
+    <div class="w">
+      <span class="eyebrow">Tailored To What You Notice</span>
+      <h2 style="margin-top:10px">What would you like to refresh?</h2>
+      <p class="lead">Tap a concern below to open our conservative approach, comfort protocol, and recovery timeline right in place.</p>
 
-      <!-- Clean Concern Tabs -->
-      <div class="flex flex-wrap gap-2.5 mt-8" id="concernTabs">
-        <button type="button" onclick="selectConcern('lines', this)" class="concern-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-peacock text-alabaster transition">
-          Forehead &amp; Frown Lines
-        </button>
-        <button type="button" onclick="selectConcern('lips', this)" class="concern-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-walnut border hairline-warm hover:border-peacock transition">
-          Subtle Lip &amp; Cheek Balance
-        </button>
-        <button type="button" onclick="selectConcern('brows', this)" class="concern-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-walnut border hairline-warm hover:border-peacock transition">
-          Natural Microbladed Brows
-        </button>
-        <button type="button" onclick="selectConcern('lashes', this)" class="concern-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-walnut border hairline-warm hover:border-peacock transition">
-          3+ Week UV Lashes
-        </button>
-        <button type="button" onclick="selectConcern('sun', this)" class="concern-pill px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-alabaster text-walnut border hairline-warm hover:border-peacock transition">
-          Sun Spots, Redness &amp; Glow
-        </button>
-      </div>
+      <div class="acc-stack" id="concernAccordions">
+        <!-- 1. Lines -->
+        <details class="acc" open>
+          <summary>
+            <span class="acc-left">
+              <span>Forehead &amp; frown lines</span>
+              <span class="acc-sub">Natural Botox &amp; Wrinkle Relaxers · Shiloh Brown</span>
+            </span>
+            <span class="acc-chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="acc-body">
+            <p class="muted">Ideal when you look tired, stressed, or tense in photos even after a full night’s sleep. We map your exact muscle movement, start conservatively so you keep natural expression, and walk you through prep and aftercare step by step.</p>
+            <div class="specs-grid">
+              <div class="spec-item"><span>Visit Time</span><strong>20–30 minutes</strong></div>
+              <div class="spec-item"><span>Comfort</span><strong>Ultra-fine needle, quick pinch</strong></div>
+              <div class="spec-item"><span>Downtime</span><strong>Minimal; back to work same day</strong></div>
+              <div class="spec-item"><span>Results</span><strong>Full in 7–14 days · Lasts 3–4 mos</strong></div>
+            </div>
+            <button class="btn" type="button" data-open-modal data-svc="Botox & wrinkle relaxers" data-prov="Shiloh Brown">Plan My Natural Refresh (Free Chat)</button>
+          </div>
+        </details>
 
-      <!-- Editorial Concern Dossier -->
-      <div class="mt-8 rounded-3xl bg-alabaster border hairline-warm p-6 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-7 space-y-4">
-          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-peacock" id="concernTag">
-            Botox® Cosmetic • Top 7% Allergan® Partner
-          </p>
-          <h3 class="font-serif text-2xl sm:text-4xl text-walnut font-medium leading-tight" id="concernTitle">
-            Soften expression lines while keeping full, natural movement.
-          </h3>
-          <p class="text-muted text-sm sm:text-base leading-relaxed" id="concernDesc">
-            Designed for first-timers who feel they look tense or tired in photos. We evaluate your facial anatomy, use authentic Allergan® USA Botox with conservative dosing, and walk you through prep and aftercare step by step.
-          </p>
+        <!-- 2. Lips & Cheeks -->
+        <details class="acc">
+          <summary>
+            <span class="acc-left">
+              <span>Lip &amp; cheek balance</span>
+              <span class="acc-sub">Subtle Volbella &amp; Voluma Fillers · Shiloh Brown</span>
+            </span>
+            <span class="acc-chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="acc-body">
+            <p class="muted">Designed for soft lip hydration and balanced cheek structure without looking “filled.” Shiloh listens closely to your comfort zone, uses two-stage numbing, and builds subtle harmony.</p>
+            <div class="specs-grid">
+              <div class="spec-item"><span>Visit Time</span><strong>45–60 minutes</strong></div>
+              <div class="spec-item"><span>Comfort</span><strong>Topical + lidocaine numbing</strong></div>
+              <div class="spec-item"><span>Downtime</span><strong>Mild swelling 24–48 hours</strong></div>
+              <div class="spec-item"><span>Results</span><strong>Immediate · Settles in 2 weeks</strong></div>
+            </div>
+            <button class="btn" type="button" data-open-modal data-svc="Lip & cheek fillers" data-prov="Shiloh Brown">Explore Subtle Lip &amp; Cheek Balance (Free)</button>
+          </div>
+        </details>
 
-          <div class="pt-2 flex flex-wrap items-center gap-4">
-            <a href="#concierge" id="concernCta" onclick="lockConcernToForm('Botox & Wrinkle Relaxers')" class="bg-peacock hover:bg-peacockHover text-alabaster font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full transition">
-              Book Free Botox Consultation →
-            </a>
-            <span class="text-xs text-muted">Cherry &amp; CareCredit financing available</span>
+        <!-- 3. Brows -->
+        <details class="acc">
+          <summary>
+            <span class="acc-left">
+              <span>Sparse or uneven brows</span>
+              <span class="acc-sub">Custom Microblading &amp; Permanent Brows · Shiloh Brown</span>
+            </span>
+            <span class="acc-chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="acc-body">
+            <p class="muted">Wake up with soft, natural fullness that fits your bone structure. Shiloh maps your exact brow shape and custom-blends your pigment with your approval before a single stroke begins.</p>
+            <div class="specs-grid">
+              <div class="spec-item"><span>Visit Time</span><strong>15-min consult, then ~2 hours</strong></div>
+              <div class="spec-item"><span>Comfort</span><strong>Two-stage medical numbing</strong></div>
+              <div class="spec-item"><span>Downtime</span><strong>5–7 days gentle healing care</strong></div>
+              <div class="spec-item"><span>Results</span><strong>Soft natural finish in ~4 weeks</strong></div>
+            </div>
+            <button class="btn" type="button" data-open-modal data-svc="Microblading & permanent brows" data-prov="Shiloh Brown">Design My Custom Brows (Free Chat)</button>
           </div>
-        </div>
+        </details>
 
-        <!-- Clean Specification Ledger -->
-        <div class="lg:col-span-5 rounded-2xl bg-linen border hairline-warm p-6 divide-y hairline-warm text-xs sm:text-sm">
-          <div class="pb-3.5 flex justify-between gap-4">
-            <span class="text-muted uppercase tracking-wider text-[11px] font-semibold">Appointment</span>
-            <span class="text-walnut font-semibold text-right" id="specTime">15 – 30 Minutes</span>
+        <!-- 4. Lashes -->
+        <details class="acc">
+          <summary>
+            <span class="acc-left">
+              <span>Long-wear lashes</span>
+              <span class="acc-sub">UV-Cured Lash Extensions &amp; Elleebana Lift · Emily Higgins</span>
+            </span>
+            <span class="acc-chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="acc-body">
+            <p class="muted">Clients plan vacations around Emily H. UV-light curing bonds lightweight extensions without harsh fumes, protecting your natural lashes while staying full for 3+ weeks.</p>
+            <div class="specs-grid">
+              <div class="spec-item"><span>Visit Time</span><strong>60–90 minutes</strong></div>
+              <div class="spec-item"><span>Comfort</span><strong>Relaxing spa bed, zero fumes</strong></div>
+              <div class="spec-item"><span>Downtime</span><strong>None; get them wet right away</strong></div>
+              <div class="spec-item"><span>Results</span><strong>Instant · Fills every 3–4 weeks</strong></div>
+            </div>
+            <button class="btn" type="button" data-open-modal data-svc="UV lash extensions / lift & tint" data-prov="Emily Higgins">Reserve My Lash Session with Emily H.</button>
           </div>
-          <div class="py-3.5 flex justify-between gap-4">
-            <span class="text-muted uppercase tracking-wider text-[11px] font-semibold">Comfort</span>
-            <span class="text-walnut font-semibold text-right" id="specComfort">Ultra-fine needle • Optional ice/numbing</span>
+        </details>
+
+        <!-- 5. Sun & Skin -->
+        <details class="acc">
+          <summary>
+            <span class="acc-left">
+              <span>Sun spots, redness &amp; uneven texture</span>
+              <span class="acc-sub">HydraFacial, IPL &amp; Laser Resurfacing · Emily E.</span>
+            </span>
+            <span class="acc-chev" aria-hidden="true">▾</span>
+          </summary>
+          <div class="acc-body">
+            <p class="muted">Tailored specifically for Colorado sun exposure and sensitive skin—combining HydraFacial hydration, dermaplaning, RF microneedling, and IPL photofacials at your comfort level.</p>
+            <div class="specs-grid">
+              <div class="spec-item"><span>Visit Time</span><strong>30–60 minutes</strong></div>
+              <div class="spec-item"><span>Comfort</span><strong>Cooling tip, gentle protocol</strong></div>
+              <div class="spec-item"><span>Downtime</span><strong>0–48 hours based on depth</strong></div>
+              <div class="spec-item"><span>Results</span><strong>Immediate glow · Best in a series</strong></div>
+            </div>
+            <button class="btn" type="button" data-open-modal data-svc="IPL photofacial & laser resurfacing" data-prov="Emily E.">Get My Custom Skin Plan (Free)</button>
           </div>
-          <div class="py-3.5 flex justify-between gap-4">
-            <span class="text-muted uppercase tracking-wider text-[11px] font-semibold">Downtime</span>
-            <span class="text-peacock font-semibold text-right" id="specDowntime">Zero social downtime</span>
-          </div>
-          <div class="pt-3.5 flex justify-between gap-4">
-            <span class="text-muted uppercase tracking-wider text-[11px] font-semibold">Full Results</span>
-            <span class="text-brassDark font-semibold text-right" id="specPeak">7 – 14 Days • Lasts 3–4 Months</span>
-          </div>
-        </div>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 3: ESPRESSO WALNUT ARCHITECTURAL FEATURE (Matches Lobby Wood-Slat Feature Wall) -->
-  <section id="specialists" class="scroll-mt-20 py-16 sm:py-24 bg-walnut text-alabaster">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="max-w-2xl">
-        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-brassLight">
-          02 • Master-Trained Broomfield Specialists
-        </p>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-alabaster mt-2">
-          Personal Artistry, Never a Corporate Conveyor Belt
-        </h2>
-        <p class="text-alabaster/70 text-sm sm:text-base mt-3 leading-relaxed">
-          Trained under internationally recognized facial-anatomy expert Dr. Mauricio de Maio, MD, our team listens first and says “no” to anything that won’t look natural on your face.
-        </p>
-      </div>
+  <!-- SPECIALISTS (COMPACT CARDS + BIO DROPDOWNS) -->
+  <section id="team">
+    <div class="w">
+      <span class="eyebrow">Consistent 1-on-1 Care</span>
+      <h2 style="margin-top:10px">Meet your specialists</h2>
+      <p class="lead">You see the same familiar faces every visit. Clients ask for them by name because they listen first and never rush.</p>
 
-      <div class="grid md:grid-cols-3 gap-6 mt-12">
-        <!-- Specialist 1 -->
-        <article class="rounded-3xl bg-walnutDeep border hairline-gold p-7 flex flex-col justify-between">
+      <div class="grid g3 mt">
+        <article class="card">
           <div>
-            <p class="text-[10px] uppercase tracking-[0.22em] text-brassLight font-semibold">Owner &amp; Lead Specialist</p>
-            <h3 class="font-serif text-3xl text-alabaster mt-2">Shiloh Brown</h3>
-            <p class="text-xs text-alabaster/60 mt-1">Master Injector • 5x Certified PMU Artist</p>
-            <p class="text-sm text-alabaster/80 mt-4 leading-relaxed">
-              Praised across Broomfield for putting nervous first-timers completely at ease, Shiloh specializes in natural Botox, Volbella/Voluma lip and cheek balance, custom microblading, and honest skincare routines with zero upsells.
-            </p>
+            <span class="role-tag">Owner &amp; Lead</span>
+            <h3>Shiloh Brown</h3>
+            <p class="sub">Aesthetic Injector · 5x Certified Permanent Cosmetics</p>
+            <p class="short-line">Known for calming nervous first-timers with conservative Botox, subtle lip/cheek balance, and natural microblading.</p>
+            <details class="mini-acc">
+              <summary><span>Read approach &amp; specialties</span><span>▾</span></summary>
+              <div class="mini-body">
+                Shiloh maps your facial movement before recommending a single unit, refuses to overfill, and builds honest at-home skincare plans with zero upsell pressure.
+              </div>
+            </details>
           </div>
-          <div class="mt-6 pt-4 border-t hairline-gold flex items-center justify-between text-xs">
-            <span class="text-alabaster/60">Injectables • Brows • Skincare</span>
-            <a href="#concierge" onclick="lockProviderToForm('Shiloh Brown')" class="text-brassLight font-semibold hover:underline">Book With Shiloh →</a>
-          </div>
-        </article>
-
-        <!-- Specialist 2 -->
-        <article class="rounded-3xl bg-walnutDeep border hairline-gold p-7 flex flex-col justify-between">
-          <div>
-            <p class="text-[10px] uppercase tracking-[0.22em] text-brassLight font-semibold">Lash Specialist</p>
-            <h3 class="font-serif text-3xl text-alabaster mt-2">Emily Higgins</h3>
-            <p class="text-xs text-alabaster/60 mt-1">UV Lash &amp; Elleebana Certified Artist</p>
-            <p class="text-sm text-alabaster/80 mt-4 leading-relaxed">
-              Patients schedule vacations around Emily H. Using advanced UV-light lash bonding and Elleebana lift protocols, she protects natural lash health while delivering 3+ week retention with zero water-wait time.
-            </p>
-          </div>
-          <div class="mt-6 pt-4 border-t hairline-gold flex items-center justify-between text-xs">
-            <span class="text-alabaster/60">UV Lashes • Lift &amp; Tint</span>
-            <a href="#concierge" onclick="lockProviderToForm('Emily Higgins (UV Lashes)')" class="text-brassLight font-semibold hover:underline">Book With Emily H. →</a>
+          <div class="card-cta">
+            <span class="sm muted">Injectables · Brows</span>
+            <button class="link-cta" type="button" data-open-modal data-prov="Shiloh Brown">Chat with Shiloh →</button>
           </div>
         </article>
 
-        <!-- Specialist 3 -->
-        <article class="rounded-3xl bg-walnutDeep border hairline-gold p-7 flex flex-col justify-between">
+        <article class="card">
           <div>
-            <p class="text-[10px] uppercase tracking-[0.22em] text-brassLight font-semibold">Medical Aesthetician</p>
-            <h3 class="font-serif text-3xl text-alabaster mt-2">Emily E.</h3>
-            <p class="text-xs text-alabaster/60 mt-1">HydraFacial, IPL &amp; Laser Resurfacing</p>
-            <p class="text-sm text-alabaster/80 mt-4 leading-relaxed">
-              Known for explaining every single step during treatment, Emily E. tailors HydraFacials, dermaplaning, IPL photofacials, and INTRAcel RF microneedling safely to your skin type and sensitivity.
-            </p>
+            <span class="role-tag">Lash Artist</span>
+            <h3>Emily Higgins</h3>
+            <p class="sub">UV Lash Extension &amp; Elleebana Certified Specialist</p>
+            <p class="short-line">Creates lightweight, fume-free UV-cured lashes and lifts that protect natural lashes through 3+ week trips.</p>
+            <details class="mini-acc">
+              <summary><span>Read approach &amp; specialties</span><span>▾</span></summary>
+              <div class="mini-body">
+                Clients plan vacations around Emily H. Her precision UV bonding gives instant water-safe retention without irritation or heavy glue clumps.
+              </div>
+            </details>
           </div>
-          <div class="mt-6 pt-4 border-t hairline-gold flex items-center justify-between text-xs">
-            <span class="text-alabaster/60">HydraFacial • IPL • Laser</span>
-            <a href="#concierge" onclick="lockProviderToForm('Emily E. (Facials & Laser)')" class="text-brassLight font-semibold hover:underline">Book With Emily E. →</a>
+          <div class="card-cta">
+            <span class="sm muted">UV Lashes · Lift &amp; Tint</span>
+            <button class="link-cta" type="button" data-open-modal data-prov="Emily Higgins">Chat with Emily H. →</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="role-tag">Skin &amp; Laser</span>
+            <h3>Emily E.</h3>
+            <p class="sub">Medical Aesthetician · HydraFacial &amp; Resurfacing</p>
+            <p class="short-line">Walks you calmly through every step of HydraFacials, dermaplaning, IPL photofacials, and laser treatments.</p>
+            <details class="mini-acc">
+              <summary><span>Read approach &amp; specialties</span><span>▾</span></summary>
+              <div class="mini-body">
+                Patients love how Emily E. customizes settings and soothing recovery for every skin sensitivity so you leave glowing rather than irritated.
+              </div>
+            </details>
+          </div>
+          <div class="card-cta">
+            <span class="sm muted">HydraFacial · IPL · Laser</span>
+            <button class="link-cta" type="button" data-open-modal data-prov="Emily E.">Chat with Emily E. →</button>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 4: VERIFIED PATIENT WORDS + TRANSPARENT PRICING (Returns Smoothly to Linen #EFE9DF) -->
-  <section id="reviews" class="scroll-mt-20 py-16 sm:py-24 bg-linen border-b hairline-warm">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="max-w-2xl">
-        <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-brassDark">
-          03 • 4.9 ★ Across 89 Verified Google Reviews
-        </p>
-        <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-walnut mt-2">
-          In Our Patients’ Own Words
-        </h2>
-      </div>
+  <!-- FIRST-TIMER STORIES (2 FEATURED + DROPDOWN FOR MORE) -->
+  <section id="reviews">
+    <div class="w">
+      <span class="eyebrow">4.9 ★ Across 89 Google Reviews</span>
+      <h2 style="margin-top:10px">What nervous first-timers say after visit one</h2>
 
-      <div class="grid md:grid-cols-2 gap-6 mt-10">
-        <article class="rounded-3xl bg-alabaster border hairline-warm p-7 flex flex-col justify-between">
-          <p class="text-walnut/90 text-sm sm:text-base leading-relaxed">
-            “Wow! I was pretty anxious about getting my eyebrows micro bladed. Then I had my consultation with Shiloh and felt really at ease with her. I just had them done and I am in love! Shiloh is so talented, knowledgeable and easy to talk to. I highly recommend her! And btw, did not hurt at all!”
-          </p>
-          <div class="mt-6 pt-4 border-t hairline-warm flex items-center justify-between text-xs">
-            <span class="font-semibold text-walnut">Dee Ellis • Microblading</span>
-            <span class="text-brassDark font-semibold">★★★★★ Google</span>
-          </div>
+      <div class="grid g2 mt">
+        <article class="rev-card">
+          <div class="stars"><span>★★★★★</span><span>Microblading</span></div>
+          <p>“Wow! I was pretty anxious about getting my eyebrows micro bladed. Then I had my consultation with Shiloh and felt really at ease with her… Shiloh is so talented, knowledgeable and easy to talk to. And btw, did not hurt at all!”</p>
+          <div class="rev-by"><b>Dee Ellis</b><span>Google Review</span></div>
         </article>
 
-        <article class="rounded-3xl bg-alabaster border hairline-warm p-7 flex flex-col justify-between">
-          <p class="text-walnut/90 text-sm sm:text-base leading-relaxed">
-            “I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for. I’m so happy with my results, I will definitely be back!!!!”
-          </p>
-          <div class="mt-6 pt-4 border-t hairline-warm flex items-center justify-between text-xs">
-            <span class="font-semibold text-walnut">Rikki Weis • Volbella Lip Filler</span>
-            <span class="text-brassDark font-semibold">★★★★★ Google</span>
-          </div>
-        </article>
-
-        <article class="rounded-3xl bg-alabaster border hairline-warm p-7 flex flex-col justify-between">
-          <p class="text-walnut/90 text-sm sm:text-base leading-relaxed">
-            “I own a Hair Salon and have been in the business for over 40 years... going to Emilie has made such a difference in my time with her doing the ultraviolet light on my eyelashes make them stay better, healthier and they are absolutely wonderful. I just went on a trip for three weeks and still came back with a great set of Lashes.!!”
-          </p>
-          <div class="mt-6 pt-4 border-t hairline-warm flex items-center justify-between text-xs">
-            <span class="font-semibold text-walnut">Hether Florman • Salon Owner (40+ Yrs)</span>
-            <span class="text-brassDark font-semibold">★★★★★ Google</span>
-          </div>
-        </article>
-
-        <article class="rounded-3xl bg-alabaster border hairline-warm p-7 flex flex-col justify-between">
-          <p class="text-walnut/90 text-sm sm:text-base leading-relaxed">
-            “I love this med spa!! Shiloh is amazing! So knowledgeable and always understands exactly what I want and need. I also had a hydra facial with Emily E. and I was GLOWING when I left.”
-          </p>
-          <div class="mt-6 pt-4 border-t hairline-warm flex items-center justify-between text-xs">
-            <span class="font-semibold text-walnut">Shannon Foley • Skincare &amp; HydraFacial</span>
-            <span class="text-brassDark font-semibold">★★★★★ Google</span>
-          </div>
+        <article class="rev-card">
+          <div class="stars"><span>★★★★★</span><span>Lip Filler</span></div>
+          <p>“I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for. I’m so happy with my results, I will definitely be back!!!!”</p>
+          <div class="rev-by"><b>Rikki Weis</b><span>Google Review</span></div>
         </article>
       </div>
 
-      <!-- Peachy-Style Upfront Pricing Ledger -->
-      <div id="pricing" class="scroll-mt-24 mt-16 rounded-3xl bg-alabaster border hairline-warm p-6 sm:p-10">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b hairline-warm">
-          <div>
-            <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-brassDark">04 • No Hidden Fees</p>
-            <h3 class="font-serif text-2xl sm:text-4xl text-walnut font-medium mt-1">Transparent Starting Menu</h3>
-          </div>
-          <p class="text-xs text-muted">Flexible monthly plans available via <strong class="text-walnut">Cherry</strong> &amp; <strong class="text-walnut">CareCredit</strong></p>
-        </div>
-
-        <div class="divide-y hairline-warm text-sm">
-          <div class="py-4 flex items-center justify-between gap-4">
-            <div>
-              <p class="font-semibold text-walnut">1-on-1 Aesthetic &amp; PMU Consultation</p>
-              <p class="text-xs text-muted">Full facial/skin evaluation with upfront quote &amp; zero obligation</p>
-            </div>
-            <span class="font-serif text-xl sm:text-2xl font-semibold text-peacock whitespace-nowrap">$0 Complimentary</span>
-          </div>
-
-          <div class="py-4 flex items-center justify-between gap-4">
-            <div>
-              <p class="font-semibold text-walnut">Medical Dermaplaning Exfoliation</p>
-              <p class="text-xs text-muted">Removes surface dullness &amp; peach fuzz • Zero downtime</p>
-            </div>
-            <span class="font-serif text-xl sm:text-2xl font-semibold text-walnut whitespace-nowrap">$125</span>
-          </div>
-
-          <div class="py-4 flex items-center justify-between gap-4">
-            <div>
-              <p class="font-semibold text-walnut">IPL Photofacial (Sun Damage &amp; Redness)</p>
-              <p class="text-xs text-muted">Full Face ($425) • Neck ($250) • Chest ($350) • Hands ($175)</p>
-            </div>
-            <span class="font-serif text-xl sm:text-2xl font-semibold text-walnut whitespace-nowrap">From $175</span>
-          </div>
-
-          <div class="py-4 flex items-center justify-between gap-4">
-            <div>
-              <p class="font-semibold text-walnut">Allergan® Botox &amp; Juvéderm® Fillers</p>
-              <p class="text-xs text-muted">Custom-mapped by unit/syringe with exact pricing before treatment</p>
-            </div>
-            <span class="font-serif text-xl sm:text-2xl font-semibold text-walnut whitespace-nowrap">Custom Plan</span>
+      <details class="acc mt">
+        <summary>
+          <span>Read 4 more patient stories (Botox, UV Lashes &amp; HydraFacial)</span>
+          <span class="acc-chev" aria-hidden="true">▾</span>
+        </summary>
+        <div class="acc-body">
+          <div class="grid g2">
+            <article class="rev-card" style="background:var(--bg)">
+              <div class="stars"><span>★★★★★</span><span>Botox &amp; UV Lashes</span></div>
+              <p>“Absolutely love the people here! Shiloh is so amazing when getting any injections done, very nice! Emily E did great work on my uv lashes and was so nice too! 10/10 recommended this place!”</p>
+              <div class="rev-by"><b>Aubrey Mask</b><span>Local Guide</span></div>
+            </article>
+            <article class="rev-card" style="background:var(--bg)">
+              <div class="stars"><span>★★★★★</span><span>UV Lashes</span></div>
+              <p>“I own a Hair Salon and have been in the business for over 40 years… going to Emilie has made such a difference with her doing the ultraviolet light on my eyelashes. I just went on a trip for three weeks and still came back with a great set of Lashes.!!”</p>
+              <div class="rev-by"><b>Hether Florman</b><span>Google Review</span></div>
+            </article>
+            <article class="rev-card" style="background:var(--bg)">
+              <div class="stars"><span>★★★★★</span><span>HydraFacial</span></div>
+              <p>“I love this med spa!! Shiloh is amazing! So knowledgeable and always understands exactly what I want and need. I also had a hydra facial with Emily E. and I was GLOWING when I left.”</p>
+              <div class="rev-by"><b>Shannon Foley</b><span>Google Review</span></div>
+            </article>
+            <article class="rev-card" style="background:var(--bg)">
+              <div class="stars"><span>★★★★★</span><span>Microblading</span></div>
+              <p>“Shiloh, both Emily’s and Jess are truly an amazing group of women! Shiloh made my day probably my whole year giving me the perfect microbladed tattoo eyebrows. She is so good she makes them look natural!”</p>
+              <div class="rev-by"><b>Crystal Stanfield</b><span>Google Review</span></div>
+            </article>
           </div>
         </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- FIRST VISIT & FAQS (DROPDOWNS) -->
+  <section id="faq">
+    <div class="w">
+      <span class="eyebrow">Zero Surprises</span>
+      <h2 style="margin-top:10px">Your first visit &amp; common questions</h2>
+      <p class="lead">Whether it’s your first aesthetic visit ever or you’re leaving a rushed clinic, tap any question below.</p>
+
+      <div class="acc-stack">
+        <details class="acc">
+          <summary><span>Step 1 (15 mins): A calm conversation—zero needles</span><span class="acc-chev">▾</span></summary>
+          <div class="acc-body muted">Tell us what bothers you when you look in the mirror and what you want to avoid. There is zero pressure or obligation to get treated that day.</div>
+        </details>
+        <details class="acc">
+          <summary><span>Step 2: Whole-face mapping &amp; exact pricing upfront</span><span class="acc-chev">▾</span></summary>
+          <div class="acc-body muted">We assess your skin and natural facial movement, quote the exact total before anything begins, and use medical-grade numbing for maximum comfort.</div>
+        </details>
+        <details class="acc">
+          <summary><span>Step 3: Written aftercare &amp; a direct text line</span><span class="acc-chev">▾</span></summary>
+          <div class="acc-body muted">You leave with step-by-step prep/healing instructions and our direct studio text line so you never feel left on your own afterward.</div>
+        </details>
+        <details class="acc">
+          <summary><span>Will I look frozen, stiff, or “overdone”?</span><span class="acc-chev">▾</span></summary>
+          <div class="acc-body muted">No. Our philosophy is conservative, whole-face balance—softening tired lines while keeping natural expression so friends notice you look rested, not “done.”</div>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 5: INSTANT SMS CONCIERGE (Alabaster #F7F3EC + Peacock Teal #123C4E) -->
-  <section id="concierge" class="scroll-mt-20 py-16 sm:py-24 bg-alabaster">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6">
-      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-
-        <!-- Left Studio Info -->
-        <div class="lg:col-span-5 space-y-6">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.22em] text-brassDark">
-            Broomfield • Westminster • Thornton
-          </p>
-          <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-walnut">
-            Reserve Your Free Consultation
-          </h2>
-          <p class="text-sm sm:text-base text-muted leading-relaxed">
-            Pick your treatment goal and preferred specialist. Our booking concierge sends an immediate confirmation and direct text check-in so you never wait on a callback.
-          </p>
-
-          <div class="rounded-3xl bg-linen border hairline-warm p-6 space-y-4 text-sm">
-            <div>
-              <p class="text-[11px] uppercase tracking-wider text-brassDark font-semibold">Studio Location</p>
-              <p class="text-walnut font-semibold mt-0.5">6821 W 120th Ave, Ste A, Broomfield, CO 80020</p>
-              <p class="text-xs text-muted">Free private parking &amp; guest Wi-Fi</p>
-            </div>
-            <div>
-              <p class="text-[11px] uppercase tracking-wider text-brassDark font-semibold">Direct Studio Line</p>
-              <p class="mt-0.5">
-                <a href="tel:+13034388555" class="text-peacock font-bold hover:underline">303-438-8555</a>
-                <span class="text-muted mx-2">•</span>
-                <a href="mailto:info@originalskinclinic.com" class="text-muted hover:text-walnut">info@originalskinclinic.com</a>
-              </p>
-            </div>
-            <div>
-              <p class="text-[11px] uppercase tracking-wider text-brassDark font-semibold">Hours</p>
-              <p class="text-walnut mt-0.5">Tuesday – Friday &amp; Every Other Saturday</p>
-            </div>
-          </div>
+  <!-- CLOSING INVITATION + STUDIO INFO DROPDOWN -->
+  <section style="border-bottom:0">
+    <div class="w">
+      <div class="forest-box">
+        <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#E7C88B">Broomfield · Westminster · Thornton</span>
+        <h2 style="margin-top:12px">Ready for honest answers—without the sales pitch?</h2>
+        <p class="lead">Tap below to start a free 15-minute conversation. Our studio will text you back to find a relaxed time that fits your week.</p>
+        <div style="margin-top:22px">
+          <button class="btn" type="button" data-open-modal data-svc="Not sure: free 15-minute consult">Start Your Free 15-Min Conversation</button>
         </div>
 
-        <!-- Right Peacock-Teal Architectural Booking Card -->
-        <div class="lg:col-span-7">
-          <div class="rounded-3xl bg-peacock text-alabaster p-6 sm:p-10 shadow-xl">
-            <form id="consultForm" onsubmit="handleBookingSubmit(event)" class="space-y-5">
-              <div class="border-b border-white/15 pb-4">
-                <p class="text-[11px] uppercase tracking-[0.2em] text-brassLight font-semibold">Instant SMS Confirmation</p>
-                <h3 class="font-serif text-2xl sm:text-3xl font-medium mt-1">Request Your $0 Consultation</h3>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="treatmentSelect" class="block text-[11px] font-semibold uppercase tracking-wider text-alabaster/80 mb-1.5">Treatment Goal</label>
-                  <select id="treatmentSelect" required class="w-full rounded-xl bg-walnutDeep/70 border border-white/20 px-4 py-3 text-sm text-alabaster focus:border-brassLight focus:outline-none">
-                    <option value="Complimentary 15-Min Consultation">Not Sure — Free 15-Min Consult</option>
-                    <option value="Botox & Wrinkle Relaxers">Botox® &amp; Wrinkle Relaxers</option>
-                    <option value="Lip & Cheek Fillers (Volbella/Voluma)">Lip &amp; Cheek Fillers (Volbella/Voluma)</option>
-                    <option value="Microblading & Permanent Brows">Microblading &amp; Permanent Brows</option>
-                    <option value="UV Lash Extensions / Lift & Tint">UV Lash Extensions / Lift &amp; Tint</option>
-                    <option value="IPL Photofacial & Laser">IPL Photofacial &amp; Laser</option>
-                    <option value="HydraFacial, Dermaplaning & RF Microneedling">HydraFacial, Dermaplaning &amp; RF Microneedling</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label for="providerSelect" class="block text-[11px] font-semibold uppercase tracking-wider text-alabaster/80 mb-1.5">Preferred Specialist</label>
-                  <select id="providerSelect" class="w-full rounded-xl bg-walnutDeep/70 border border-white/20 px-4 py-3 text-sm text-alabaster focus:border-brassLight focus:outline-none">
-                    <option value="First Available Specialist">First Available Specialist</option>
-                    <option value="Shiloh Brown">Shiloh Brown (Injectables &amp; Brows)</option>
-                    <option value="Emily Higgins (UV Lashes)">Emily Higgins (UV Lashes)</option>
-                    <option value="Emily E. (Facials & Laser)">Emily E. (HydraFacial &amp; Laser)</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="grid sm:grid-cols-2 gap-4">
-                <div>
-                  <label for="fullName" class="block text-[11px] font-semibold uppercase tracking-wider text-alabaster/80 mb-1.5">Your Name</label>
-                  <input type="text" id="fullName" required placeholder="Full name" class="w-full rounded-xl bg-walnutDeep/70 border border-white/20 px-4 py-3 text-sm text-alabaster placeholder-white/40 focus:border-brassLight focus:outline-none" />
-                </div>
-                <div>
-                  <label for="mobilePhone" class="block text-[11px] font-semibold uppercase tracking-wider text-alabaster/80 mb-1.5">Mobile Number (For Instant Text)</label>
-                  <input type="tel" id="mobilePhone" required placeholder="(303) 555-0199" class="w-full rounded-xl bg-walnutDeep/70 border border-white/20 px-4 py-3 text-sm text-alabaster placeholder-white/40 focus:border-brassLight focus:outline-none" />
-                </div>
-              </div>
-
-              <div>
-                <label for="notes" class="block text-[11px] font-semibold uppercase tracking-wider text-alabaster/80 mb-1.5">Notes or Preferred Days (Optional)</label>
-                <textarea id="notes" rows="2" placeholder="First-time Botox/brows, preferred days (Tue–Sat), or questions..." class="w-full rounded-xl bg-walnutDeep/70 border border-white/20 px-4 py-3 text-sm text-alabaster placeholder-white/40 focus:border-brassLight focus:outline-none"></textarea>
-              </div>
-
-              <button type="submit" class="w-full bg-brass hover:bg-brassLight text-walnut font-bold py-4 rounded-full text-sm sm:text-base shadow-lg transition">
-                Confirm My Free Consultation →
-              </button>
-            </form>
-
-            <!-- Instant Confirmation Screen -->
-            <div id="bookingConfirmation" class="hidden text-center py-8 space-y-4">
-              <div class="w-12 h-12 rounded-full bg-brass/20 border border-brassLight text-brassLight flex items-center justify-center mx-auto text-xl">✓</div>
-              <h3 class="font-serif text-3xl font-medium">Consultation Confirmed</h3>
-              <p class="text-sm text-alabaster/85 max-w-md mx-auto leading-relaxed" id="confirmSummary"></p>
-              <button type="button" onclick="resetBookingForm()" class="text-xs text-brassLight underline pt-2">Book another service</button>
+        <details class="acc">
+          <summary><span>Studio Location, Hours &amp; Direct Contact</span><span class="acc-chev">▾</span></summary>
+          <div class="acc-body">
+            <div class="info-list">
+              <div><b>Address</b>6821 W 120th Ave, Ste A, Broomfield, CO 80020 (Parking right out front)</div>
+              <div><b>Call or Text</b><a href="tel:+13034388555">303-438-8555</a> · <a href="mailto:info@originalskinclinic.com">info@originalskinclinic.com</a></div>
+              <div><b>Studio Hours</b>Tuesday–Friday &amp; every other Saturday</div>
             </div>
           </div>
-        </div>
-
+        </details>
       </div>
     </div>
   </section>
+</main>
 
-  <!-- Clean Espresso Footer -->
-  <footer class="bg-walnut text-alabaster/70 py-10 border-t hairline-gold text-xs">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p><span class="text-alabaster font-semibold tracking-[0.14em]">ORIGINAL SKIN MEDSPA</span> • 6821 W 120th Ave, Ste A, Broomfield, CO 80020</p>
-      <p>Digital Architecture by <span class="text-brassLight">Mx Market Media</span></p>
-    </div>
-  </footer>
-
-  <!-- Sleek Single-Button Mobile Bar (Zero Clutter) -->
-  <div class="fixed bottom-4 inset-x-4 z-40 md:hidden">
-    <a href="#concierge" class="block w-full text-center py-3.5 rounded-full bg-peacock text-alabaster text-xs font-bold tracking-wide shadow-2xl border border-brass/40">
-      Reserve Free Consultation • Instant SMS Reply
-    </a>
+<footer>
+  <div class="w">
+    <span><b style="color:var(--forest);letter-spacing:.1em">ORIGINAL SKIN MEDSPA</b> · 6821 W 120th Ave, Ste A, Broomfield, CO 80020</span>
+    <span>Website by Mx Market Media</span>
   </div>
+</footer>
 
-  <!-- 45s Walkthrough Video Modal -->
-  <div id="walkthroughModal" class="fixed inset-0 z-50 hidden bg-walnut/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this) closeWalkthroughModal()">
-    <div class="bg-alabaster border hairline-warm rounded-3xl max-w-lg w-full p-6 sm:p-8 text-walnut relative shadow-2xl">
-      <button type="button" onclick="closeWalkthroughModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-linen flex items-center justify-center text-muted hover:text-walnut">✕</button>
-      <p class="text-[10px] uppercase tracking-[0.22em] text-brassDark font-semibold">4K On-Site Studio Walkthrough</p>
-      <h3 class="font-serif text-2xl sm:text-3xl font-medium mt-1">Inside Original Skin Medspa</h3>
-      <p class="text-sm text-muted mt-3 leading-relaxed">
-        This player embeds the 45-second studio walkthrough filmed on-site by <strong class="text-walnut">Mx Market Media</strong>—showcasing the newly remodeled alabaster, walnut, and peacock-velvet lobby and introducing Shiloh Brown and her team.
-      </p>
-      <div class="mt-5 p-4 rounded-2xl bg-linen border hairline-warm text-xs text-muted space-y-1.5">
-        <p class="text-peacock font-semibold uppercase tracking-wider">Opening Hook Built From Real Reviews:</p>
-        <p class="italic text-walnut">“If you’ve been putting off Botox, lip filler, or microblading because you’re worried about looking frozen—or getting pressured into treatments you don’t want—here is what your first 15 minutes inside Original Skin actually look like...”</p>
-      </div>
-      <a href="#concierge" onclick="closeWalkthroughModal()" class="mt-6 block w-full text-center bg-peacock text-alabaster font-semibold py-3.5 rounded-full text-sm">
-        Reserve Your Free Consultation →
-      </a>
+<!-- SLIM MOBILE BOTTOM BAR -->
+<div class="mobile-dock">
+  <a class="btn outline" href="tel:+13034388555">Call Studio</a>
+  <button class="btn" type="button" data-open-modal data-svc="Not sure: free 15-minute consult">Free 15-Min Chat</button>
+</div>
+
+<!-- INSTANT TELEPORT CONSULTATION MODAL -->
+<div class="modal-backdrop" id="consultModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="closeModal" aria-label="Close window">✕</button>
+
+    <div id="formWrap">
+      <span class="eyebrow">$0 · Zero Needles · Zero Pressure</span>
+      <h3 id="modalTitle" style="margin-top:10px;font-size:1.85rem">Start your free 15-minute conversation</h3>
+      <p class="sm muted" style="margin-top:4px">Tell us what you’re curious about and we’ll text you to confirm a calm, unhurried time.</p>
+
+      <form id="f" novalidate>
+        <div class="f2">
+          <div>
+            <label for="treatment">What are you curious about?</label>
+            <select id="treatment" name="treatment">
+              <option>Not sure: free 15-minute consult</option>
+              <option>Botox &amp; wrinkle relaxers</option>
+              <option>Lip &amp; cheek fillers</option>
+              <option>Microblading &amp; permanent brows</option>
+              <option>UV lash extensions / lift &amp; tint</option>
+              <option>IPL photofacial &amp; laser resurfacing</option>
+              <option>HydraFacial, dermaplaning &amp; RF microneedling</option>
+            </select>
+          </div>
+          <div>
+            <label for="provider">Preferred specialist</label>
+            <select id="provider" name="provider">
+              <option>First available</option>
+              <option>Shiloh Brown</option>
+              <option>Emily Higgins</option>
+              <option>Emily E.</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="f2">
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" autocomplete="name" required placeholder="First &amp; last name">
+          </div>
+          <div>
+            <label for="phone">Mobile number (we’ll text you)</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(303) 555-0199">
+          </div>
+        </div>
+
+        <div>
+          <label for="notes">Anything you’d like us to know? (optional)</label>
+          <textarea id="notes" name="notes" rows="2" placeholder="First time? Nervous about looking overdone? Preferred days?"></textarea>
+        </div>
+
+        <input class="hp" id="company" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="err hidden" id="err" role="alert"></p>
+        <button class="btn" id="submit" type="submit" style="width:100%">Send My Free Consult Request</button>
+        <p class="fine">By submitting, you agree to be contacted by Original Skin Medspa via text or call regarding your request. Msg &amp; data rates may apply. Reply STOP to opt out.</p>
+      </form>
+    </div>
+
+    <div class="ok hidden" id="ok" tabindex="-1">
+      <div class="tick" aria-hidden="true">✓</div>
+      <h3>You’re all set</h3>
+      <p class="muted" id="sum" style="max-width:400px"></p>
+      <p class="sm muted">Need anything sooner? Call <a style="color:var(--rose);font-weight:700" href="tel:+13034388555">303-438-8555</a>.</p>
+      <p class="sm hidden" id="preview" style="color:#B45309;font-weight:600">Preview mode: add your webhook to FORM_ENDPOINT in the script to send live leads.</p>
+      <button class="btn outline" type="button" id="again">Send another message</button>
     </div>
   </div>
+</div>
 
-  <script>
-    const concernData = {
-      lines: {
-        tag: 'Botox® Cosmetic • Top 7% Allergan® Partner',
-        title: 'Soften expression lines while keeping full, natural movement.',
-        desc: 'Designed for first-timers who feel they look tense or tired in photos. We evaluate your facial anatomy, use authentic Allergan® USA Botox with conservative dosing, and walk you through prep and aftercare step by step.',
-        cta: 'Book Free Botox Consultation →',
-        service: 'Botox & Wrinkle Relaxers',
-        time: '15 – 30 Minutes',
-        comfort: 'Ultra-fine needle • Optional ice/numbing',
-        downtime: 'Zero social downtime',
-        peak: '7 – 14 Days • Lasts 3–4 Months'
-      },
-      lips: {
-        tag: 'Juvéderm® Volbella & Voluma • Master-Trained Injectors',
-        title: 'Subtle lip hydration and mid-face balance—never overfilled.',
-        desc: 'Trained under Dr. Mauricio de Maio, MD, our injectors tailor Volbella and Voluma conservatively to your facial proportions so you look refreshed, never "done."',
-        cta: 'Book Free Lip & Cheek Consult →',
-        service: 'Lip & Cheek Fillers (Volbella/Voluma)',
-        time: '45 – 60 Minutes',
-        comfort: 'Topical + integrated lidocaine numbing',
-        downtime: '24 – 48 hrs mild swelling',
-        peak: 'Immediate • Settles in 2 Weeks'
-      },
-      brows: {
-        tag: '5x Certified PMU Artistry • Shiloh Brown',
-        title: 'Custom-mapped natural brows tailored to your bone structure.',
-        desc: 'Shiloh maps your exact brow symmetry and pigment shade with you before a single hair-stroke begins—creating soft, effortless fullness with zero rushed appointments.',
-        cta: 'Book Free Brow Consultation →',
-        service: 'Microblading & Permanent Brows',
-        time: '15-Min Consult • 2-Hr Session',
-        comfort: 'Two-stage numbing (patients rate it pain-free)',
-        downtime: '5 – 7 days gentle healing care',
-        peak: 'Heals Natural in 4 Weeks'
-      },
-      lashes: {
-        tag: 'UV Lash & Elleebana Specialist • Emily Higgins',
-        title: 'Vacation-proof lashes with 3+ week retention and zero water wait.',
-        desc: 'Using advanced UV-light curing technology, Emily H. protects natural lash integrity while delivering lightweight fullness that lasts through three-week trips.',
-        cta: 'Reserve UV Lash Appointment →',
-        service: 'UV Lash Extensions / Lift & Tint',
-        time: '60 – 90 Minutes',
-        comfort: 'Relaxing spa bed • Zero fumes',
-        downtime: 'Zero downtime (get wet immediately)',
-        peak: 'Instant • Fills Every 3–4 Weeks'
-      },
-      sun: {
-        tag: 'IPL Photofacial, HydraFacial & INTRAcel RF • Emily E.',
-        title: 'Clear Colorado sun spots, redness, and uneven skin texture.',
-        desc: 'Customized skin rejuvenation combining HydraFacial hydration, $125 medical dermaplaning, IPL photofacials, and RF microneedling safely matched to your skin type.',
-        cta: 'Book Free Skin Evaluation →',
-        service: 'IPL Photofacial & Laser',
-        time: '30 – 60 Minutes',
-        comfort: 'Cooling tip & gentle protocol',
-        downtime: '0 – 48 hrs depending on depth',
-        peak: 'Immediate Glow • Best in Series'
-      }
-    };
+<script>
+// Paste your form webhook here (Make, Zapier, Formspree, GoHighLevel...). While empty, the page runs in preview mode.
+const FORM_ENDPOINT = '';
 
-    function selectConcern(key, btn) {
-      document.querySelectorAll('.concern-pill').forEach(p => {
-        p.classList.remove('bg-peacock', 'text-alabaster', 'font-semibold');
-        p.classList.add('bg-alabaster', 'text-walnut', 'border', 'hairline-warm', 'font-medium');
+const $ = id => document.getElementById(id);
+
+/* Header Dropdown Menu */
+const navBtn = $('navDropBtn');
+const navMenu = $('navMenu');
+navBtn.addEventListener('click', e => {
+  e.stopPropagation();
+  const open = navMenu.classList.toggle('open');
+  navBtn.setAttribute('aria-expanded', open);
+});
+document.addEventListener('click', () => {
+  navMenu.classList.remove('open');
+  navBtn.setAttribute('aria-expanded', 'false');
+});
+
+/* Single-open Accordion Behavior for Concerns so the page stays compact */
+const concernItems = document.querySelectorAll('#concernAccordions details.acc');
+concernItems.forEach(item => {
+  item.addEventListener('toggle', () => {
+    if (item.open) {
+      concernItems.forEach(other => {
+        if (other !== item) other.open = false;
       });
-      btn.classList.remove('bg-alabaster', 'text-walnut', 'border', 'hairline-warm', 'font-medium');
-      btn.classList.add('bg-peacock', 'text-alabaster', 'font-semibold');
-
-      const d = concernData[key];
-      document.getElementById('concernTag').textContent = d.tag;
-      document.getElementById('concernTitle').textContent = d.title;
-      document.getElementById('concernDesc').textContent = d.desc;
-      const cta = document.getElementById('concernCta');
-      cta.textContent = d.cta;
-      cta.setAttribute('onclick', `lockConcernToForm('${d.service}')`);
-      document.getElementById('specTime').textContent = d.time;
-      document.getElementById('specComfort').textContent = d.comfort;
-      document.getElementById('specDowntime').textContent = d.downtime;
-      document.getElementById('specPeak').textContent = d.peak;
     }
+  });
+});
 
-    function lockConcernToForm(serviceName) {
-      const sel = document.getElementById('treatmentSelect');
-      if (sel) sel.value = serviceName;
+/* Instant Teleport Modal (Zero Scrolling) */
+const modal = $('consultModal');
+function openConsultModal(svc, prov) {
+  navMenu.classList.remove('open');
+  if (svc) $('treatment').value = svc;
+  if (prov) $('provider').value = prov;
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(() => $('name').focus(), 20);
+}
+function closeConsultModal() {
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('[data-open-modal]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    openConsultModal(btn.dataset.svc || '', btn.dataset.prov || '');
+  });
+});
+
+$('closeModal').addEventListener('click', closeConsultModal);
+modal.addEventListener('click', e => {
+  if (e.target === modal) closeConsultModal();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && modal.classList.contains('open')) closeConsultModal();
+});
+
+/* Form Submission */
+const LABEL = 'Send My Free Consult Request';
+$('f').addEventListener('submit', async e => {
+  e.preventDefault();
+  const err = $('err'), btn = $('submit');
+  const d = {
+    name: $('name').value.trim(),
+    phone: $('phone').value.trim(),
+    treatment: $('treatment').value,
+    provider: $('provider').value,
+    notes: $('notes').value.trim(),
+    page: location.href
+  };
+  err.classList.add('hidden');
+
+  if (!d.name) {
+    err.textContent = 'Please enter your name.';
+    err.classList.remove('hidden');
+    $('name').focus();
+    return;
+  }
+  if (d.phone.replace(/\D/g, '').length < 10) {
+    err.textContent = 'Please enter a 10-digit mobile number so we can text you.';
+    err.classList.remove('hidden');
+    $('phone').focus();
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+
+  try {
+    if (FORM_ENDPOINT && !$('company').value) {
+      const r = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(d)
+      });
+      if (!r.ok) throw new Error(r.status);
     }
+  } catch (x) {
+    err.textContent = 'That didn’t go through. Please call or text 303-438-8555 and we’ll get you set up.';
+    err.classList.remove('hidden');
+    btn.disabled = false;
+    btn.textContent = LABEL;
+    return;
+  }
 
-    function lockProviderToForm(providerName) {
-      const sel = document.getElementById('providerSelect');
-      if (sel) sel.value = providerName;
-    }
+  $('sum').textContent = `Thanks, ${d.name}. We received your ${d.treatment} request with ${d.provider}. The studio will text ${d.phone} shortly to confirm a relaxed time.`;
+  $('preview').classList.toggle('hidden', !!FORM_ENDPOINT);
+  $('formWrap').classList.add('hidden');
+  $('ok').classList.remove('hidden');
+  $('ok').focus();
+  btn.disabled = false;
+  btn.textContent = LABEL;
+});
 
-    function openWalkthroughModal() {
-      document.getElementById('walkthroughModal').classList.remove('hidden');
-    }
-
-    function closeWalkthroughModal() {
-      document.getElementById('walkthroughModal').classList.add('hidden');
-    }
-
-    function handleBookingSubmit(e) {
-      e.preventDefault();
-      const name = document.getElementById('fullName').value;
-      const service = document.getElementById('treatmentSelect').value;
-      const provider = document.getElementById('providerSelect').value;
-      const phone = document.getElementById('mobilePhone').value;
-
-      document.getElementById('confirmSummary').innerHTML =
-        `Thank you, <strong>${name}</strong>. Your <strong>${service}</strong> request with <strong>${provider}</strong> is confirmed, and an automated SMS check-in has been sent to <strong>${phone}</strong> from 303-438-8555.`;
-
-      document.getElementById('consultForm').classList.add('hidden');
-      document.getElementById('bookingConfirmation').classList.remove('hidden');
-    }
-
-    function resetBookingForm() {
-      document.getElementById('consultForm').reset();
-      document.getElementById('bookingConfirmation').classList.add('hidden');
-      document.getElementById('consultForm').classList.remove('hidden');
-    }
-  </script>
+$('again').addEventListener('click', () => {
+  $('f').reset();
+  $('ok').classList.add('hidden');
+  $('formWrap').classList.remove('hidden');
+  $('name').focus();
+});
+</script>
 </body>
 </html>
