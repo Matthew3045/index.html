@@ -41,25 +41,30 @@
   </script>
 
   <style>
+    /* ============================================================
+       COLOR PALETTE: Botanical Sage, Warm Limestone & Champagne
+       (Edit these variables anytime to shift the entire site)
+       ============================================================ */
     :root {
-      --bg-primary: #FAF7F2;
-      --bg-secondary: #F1ECE3;
-      --bg-card: #FFFFFF;
-      --bg-espresso: #231F1D;
-      --bg-espresso-soft: #2E2926;
-      --text-primary: #1F1B18;
-      --text-secondary: #57504A;
-      --text-muted: #7C736B;
-      --text-on-dark: #F8F5F0;
-      --text-on-dark-muted: #C7BEB5;
-      --gold: #C5A059;
-      --gold-hover: #B38D46;
-      --gold-soft: rgba(197, 160, 89, 0.14);
-      --border-light: rgba(35, 31, 29, 0.09);
-      --border-dark: rgba(255, 255, 255, 0.12);
-      --shadow-sm: 0 6px 20px rgba(31, 27, 24, 0.05);
-      --shadow-md: 0 14px 36px rgba(31, 27, 24, 0.08);
-      --shadow-gold: 0 10px 26px rgba(197, 160, 89, 0.28);
+      --bg-primary: #FAF8F5;        /* Warm Limestone Alabaster (Main Canvas) */
+      --bg-secondary: #F2EDE6;      /* Silk Sand (Soft Feature Bands) */
+      --bg-card: #FFFFFF;           /* Crisp Porcelain (Elevated Cards) */
+      --bg-sage-dark: #24352D;      /* Deep Botanical Sage (Anchor Sections) */
+      --bg-sage-card: #2E4238;      /* Muted Eucalyptus Card on Dark */
+      --text-primary: #1D2622;      /* Deep Charcoal Pine */
+      --text-secondary: #535E58;    /* Warm Botanical Slate */
+      --text-muted: #76827C;        /* Soft Sage Gray */
+      --text-on-dark: #F7F5F0;      /* Warm Ivory on Dark Sage */
+      --text-on-dark-muted: #C8D1CC;/* Soft Mist on Dark Sage */
+      --champagne: #B8955A;         /* Soft Champagne Bronze (Primary Buttons) */
+      --champagne-hover: #A38046;   /* Deeper Bronze Hover */
+      --champagne-soft: rgba(184, 149, 90, 0.14);
+      --sage-soft: rgba(36, 53, 45, 0.08);
+      --border-light: rgba(29, 38, 34, 0.09);
+      --border-dark: rgba(255, 255, 255, 0.13);
+      --shadow-sm: 0 6px 20px rgba(29, 38, 34, 0.05);
+      --shadow-md: 0 14px 36px rgba(29, 38, 34, 0.08);
+      --shadow-gold: 0 10px 26px rgba(184, 149, 90, 0.28);
       --radius-sm: 12px;
       --radius-md: 18px;
       --radius-lg: 24px;
@@ -89,7 +94,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    img {
+    img, video {
       max-width: 100%;
       display: block;
     }
@@ -106,7 +111,7 @@
 
     /* Top Trust Ribbon */
     .trust-ribbon {
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: var(--text-on-dark);
       text-align: center;
       font-size: 0.76rem;
@@ -117,7 +122,7 @@
     }
 
     .trust-ribbon span.gold-star {
-      color: var(--gold);
+      color: #DFC086;
     }
 
     /* Single Slim Sticky Header */
@@ -125,14 +130,14 @@
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(250, 247, 242, 0.92);
+      background: rgba(250, 248, 245, 0.92);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-light);
     }
 
     .header-inner {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 12px 18px;
       display: flex;
@@ -151,14 +156,14 @@
       width: 38px;
       height: 38px;
       border-radius: 50%;
-      background: var(--bg-espresso);
-      color: var(--gold);
+      background: var(--bg-sage-dark);
+      color: #DFC086;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       font-size: 1rem;
       flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(35, 31, 29, 0.14);
+      box-shadow: 0 4px 12px rgba(36, 53, 45, 0.16);
     }
 
     .brand-text {
@@ -169,7 +174,7 @@
 
     .brand-title {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
+      font-size: 1.26rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       color: var(--text-primary);
@@ -180,37 +185,54 @@
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--gold-hover);
+      color: var(--champagne-hover);
       margin-top: 2px;
     }
 
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-phone {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 8px 10px;
+    }
+
+    .header-phone:hover {
+      color: var(--text-primary);
+    }
+
     .btn-header {
-      background: var(--gold);
-      color: #1A1612;
+      background: var(--champagne);
+      color: #FFFFFF;
       border: none;
       border-radius: 999px;
       padding: 10px 18px;
       font-size: 0.84rem;
       font-weight: 700;
       white-space: nowrap;
-      box-shadow: 0 4px 14px rgba(197, 160, 89, 0.25);
+      box-shadow: 0 4px 14px rgba(184, 149, 90, 0.25);
       transition: background 0.18s ease, transform 0.18s ease;
     }
 
     .btn-header:hover {
-      background: var(--gold-hover);
+      background: var(--champagne-hover);
       transform: translateY(-1px);
     }
 
     /* Container & Section Spacing */
     .container {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: 0 auto;
       padding: 0 18px;
     }
 
     section {
-      padding: 48px 0;
+      padding: 52px 0;
       scroll-margin-top: 72px;
     }
 
@@ -234,7 +256,7 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background: var(--gold);
+      background: var(--champagne);
       flex-shrink: 0;
     }
 
@@ -245,20 +267,20 @@
       color: var(--text-primary);
     }
 
-    /* Hero Section */
+    /* 1. Hero Section */
     .hero-section {
-      padding: 32px 0 44px;
+      padding: 34px 0 44px;
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 32px;
       align-items: center;
     }
 
     .hero-title {
-      font-size: clamp(2.35rem, 6.2vw, 3.65rem);
+      font-size: clamp(2.35rem, 6vw, 3.65rem);
       line-height: 1.06;
       letter-spacing: -0.015em;
       margin-bottom: 16px;
@@ -266,7 +288,7 @@
 
     .hero-title em {
       font-style: italic;
-      color: #9E7932;
+      color: var(--champagne-hover);
       font-weight: 600;
     }
 
@@ -289,19 +311,19 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: var(--gold);
-      color: #1A1612;
+      background: var(--champagne);
+      color: #FFFFFF;
       border: none;
       border-radius: 999px;
       padding: 15px 28px;
       font-size: 0.96rem;
       font-weight: 700;
       box-shadow: var(--shadow-gold);
-      transition: background 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+      transition: background 0.18s ease, transform 0.18s ease;
     }
 
     .btn-primary:hover {
-      background: var(--gold-hover);
+      background: var(--champagne-hover);
       transform: translateY(-1px);
     }
 
@@ -322,7 +344,7 @@
     }
 
     .btn-secondary:hover {
-      border-color: var(--gold);
+      border-color: var(--champagne);
       background: #FFFDF9;
     }
 
@@ -342,7 +364,7 @@
     }
 
     .check-icon {
-      color: #8F6D29;
+      color: var(--bg-sage-dark);
       font-weight: 700;
     }
 
@@ -351,7 +373,7 @@
       position: relative;
       border-radius: var(--radius-lg);
       overflow: hidden;
-      background: linear-gradient(135deg, #EAE1D3 0%, #DFD3C1 100%);
+      background: linear-gradient(135deg, #E8E2D9 0%, #DCD4C7 100%);
       aspect-ratio: 4 / 3;
       box-shadow: var(--shadow-md);
       border: 1px solid var(--border-light);
@@ -368,7 +390,7 @@
       left: 14px;
       right: 14px;
       bottom: 14px;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(255, 255, 255, 0.94);
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
       border-radius: var(--radius-sm);
@@ -392,8 +414,8 @@
     }
 
     .badge-tag {
-      background: var(--gold-soft);
-      color: #7E5E20;
+      background: var(--sage-soft);
+      color: var(--bg-sage-dark);
       font-size: 0.7rem;
       font-weight: 700;
       padding: 4px 10px;
@@ -401,23 +423,24 @@
       white-space: nowrap;
     }
 
-    /* Client Reviews Stack */
-    .reviews-section {
-      padding-top: 12px;
-      padding-bottom: 48px;
+    /* 2. Real Clients, Real Worlds (Photos + Video Reels + What They Said) */
+    .client-worlds-section {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
     }
 
-    .reviews-header {
+    .section-header-flex {
       display: flex;
       flex-wrap: wrap;
       align-items: flex-end;
       justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 22px;
+      gap: 14px;
+      margin-bottom: 26px;
     }
 
     .section-heading {
-      font-size: clamp(1.9rem, 4.8vw, 2.65rem);
+      font-size: clamp(1.95rem, 4.8vw, 2.7rem);
       line-height: 1.12;
       margin-bottom: 8px;
     }
@@ -429,25 +452,106 @@
       max-width: 600px;
     }
 
-    .reviews-grid {
+    .worlds-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
     }
 
-    .review-card {
+    .world-card {
       background: var(--bg-card);
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
-      padding: 22px;
+      overflow: hidden;
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
+    }
+
+    .world-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      background: linear-gradient(135deg, #E6DFD5 0%, #D9CFC1 100%);
+      overflow: hidden;
+    }
+
+    .world-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .world-card:hover .world-media img {
+      transform: scale(1.03);
+    }
+
+    .world-top-pills {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      align-items: center;
       justify-content: space-between;
+      gap: 8px;
+      pointer-events: none;
+    }
+
+    .world-context-pill {
+      background: rgba(36, 53, 45, 0.9);
+      color: #FFFFFF;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      backdrop-filter: blur(6px);
+    }
+
+    .world-video-btn {
+      pointer-events: auto;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--text-primary);
+      border: none;
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .world-video-btn:hover {
+      background: #FFFFFF;
+      transform: scale(1.03);
+    }
+
+    .play-triangle {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--champagne);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.6rem;
+    }
+
+    .world-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
       gap: 16px;
     }
 
-    .review-top {
+    .world-stars-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -456,51 +560,69 @@
     }
 
     .review-stars {
-      color: var(--gold);
-      font-size: 0.9rem;
+      color: var(--champagne);
+      font-size: 0.92rem;
       letter-spacing: 0.08em;
     }
 
-    .review-tag {
-      background: var(--bg-secondary);
+    .review-verified {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .world-quote {
+      font-family: var(--font-serif);
+      font-size: 1.22rem;
+      font-style: italic;
+      line-height: 1.44;
+      color: var(--text-primary);
+      margin: 0;
+    }
+
+    .world-footer {
+      border-top: 1px solid var(--border-light);
+      padding-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .world-client-name {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .world-client-meta {
+      font-size: 0.76rem;
       color: var(--text-secondary);
-      font-size: 0.7rem;
+    }
+
+    .world-service-chip {
+      background: var(--champagne-soft);
+      color: #82632F;
+      font-size: 0.71rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
     }
 
-    .review-quote {
-      font-family: var(--font-serif);
-      font-size: 1.18rem;
-      font-style: italic;
-      line-height: 1.45;
-      color: var(--text-primary);
-      margin: 0;
-    }
-
-    .review-author {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--text-secondary);
-      border-top: 1px solid var(--border-light);
-      padding-top: 12px;
-    }
-
-    /* Dark Anchor Contrast Section: First 15 Minutes Interactive Studio Preview */
+    /* 3. Deep Botanical Sage Anchor Section: First 15 Minutes Studio Preview */
     .studio-preview-section {
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: var(--text-on-dark);
       border-radius: var(--radius-lg);
-      padding: 36px 24px;
-      margin: 0 auto;
+      padding: 38px 24px;
       box-shadow: var(--shadow-md);
     }
 
     .studio-preview-section .eyebrow-pill {
-      background: rgba(255, 255, 255, 0.07);
+      background: rgba(255, 255, 255, 0.08);
       border-color: var(--border-dark);
-      color: var(--gold);
+      color: #DFC086;
     }
 
     .studio-preview-section .section-heading {
@@ -523,8 +645,8 @@
       position: relative;
       border-radius: var(--radius-md);
       overflow: hidden;
-      background: linear-gradient(145deg, #352F2B, #1D1917);
-      min-height: 270px;
+      background: linear-gradient(145deg, #32483E, #1D2B24);
+      min-height: 280px;
       border: 1px solid var(--border-dark);
     }
 
@@ -538,25 +660,25 @@
     .preview-stage-overlay {
       position: absolute;
       inset: auto 0 0 0;
-      background: linear-gradient(to top, rgba(22, 19, 17, 0.94) 0%, rgba(22, 19, 17, 0.65) 65%, transparent 100%);
-      padding: 28px 18px 18px;
+      background: linear-gradient(to top, rgba(22, 33, 28, 0.95) 0%, rgba(22, 33, 28, 0.68) 65%, transparent 100%);
+      padding: 30px 18px 18px;
     }
 
     .preview-counter {
       display: inline-block;
-      background: var(--gold);
-      color: #1A1612;
+      background: var(--champagne);
+      color: #FFFFFF;
       font-size: 0.7rem;
       font-weight: 800;
       letter-spacing: 0.08em;
-      padding: 3px 9px;
+      padding: 3px 10px;
       border-radius: 999px;
       margin-bottom: 6px;
     }
 
     .preview-stage-title {
       font-family: var(--font-serif);
-      font-size: 1.4rem;
+      font-size: 1.42rem;
       color: #FFFFFF;
       margin: 0 0 4px;
     }
@@ -576,21 +698,21 @@
     .step-btn {
       width: 100%;
       text-align: left;
-      background: var(--bg-espresso-soft);
+      background: var(--bg-sage-card);
       border: 1px solid var(--border-dark);
       border-radius: var(--radius-sm);
       padding: 16px 18px;
       color: var(--text-on-dark);
-      transition: border-color 0.18s ease, background 0.18s ease, transform 0.15s ease;
+      transition: border-color 0.18s ease, background 0.18s ease;
     }
 
     .step-btn:hover {
-      border-color: rgba(197, 160, 89, 0.55);
+      border-color: rgba(223, 192, 134, 0.55);
     }
 
     .step-btn.active {
-      background: rgba(197, 160, 89, 0.13);
-      border-color: var(--gold);
+      background: rgba(184, 149, 90, 0.16);
+      border-color: #DFC086;
     }
 
     .step-btn-top {
@@ -612,8 +734,8 @@
       font-weight: 700;
       letter-spacing: 0.09em;
       text-transform: uppercase;
-      color: var(--gold);
-      background: rgba(197, 160, 89, 0.14);
+      color: #DFC086;
+      background: rgba(223, 192, 134, 0.15);
       padding: 3px 9px;
       border-radius: 999px;
       white-space: nowrap;
@@ -627,7 +749,7 @@
       line-height: 1.5;
     }
 
-    /* Interactive Focus Area Explorer */
+    /* 4. Interactive Focus Area Explorer */
     .focus-header {
       text-align: center;
       max-width: 640px;
@@ -655,13 +777,13 @@
     }
 
     .focus-tab:hover {
-      border-color: var(--gold);
+      border-color: var(--champagne);
     }
 
     .focus-tab.active {
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: #FFFFFF;
-      border-color: var(--bg-espresso);
+      border-color: var(--bg-sage-dark);
     }
 
     .focus-card {
@@ -676,8 +798,8 @@
 
     .focus-media {
       position: relative;
-      background: linear-gradient(135deg, #EAE1D3 0%, #DFD3C1 100%);
-      min-height: 250px;
+      background: linear-gradient(135deg, #E8E2D9 0%, #DCD4C7 100%);
+      min-height: 260px;
     }
 
     .focus-media img {
@@ -690,7 +812,7 @@
       position: absolute;
       left: 16px;
       bottom: 16px;
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: #FFFFFF;
       font-size: 0.78rem;
       font-weight: 600;
@@ -736,7 +858,7 @@
     }
 
     .focus-bullets li span.sparkle {
-      color: var(--gold-hover);
+      color: var(--champagne-hover);
       font-weight: 700;
       flex-shrink: 0;
     }
@@ -761,7 +883,7 @@
       font-weight: 700;
       letter-spacing: 0.09em;
       text-transform: uppercase;
-      color: var(--gold-hover);
+      color: var(--champagne-hover);
       margin-bottom: 4px;
     }
 
@@ -804,7 +926,7 @@
     }
 
     .harmony-title {
-      font-size: 1.35rem;
+      font-size: 1.32rem;
       font-weight: 700;
       font-family: var(--font-sans);
       margin-bottom: 4px;
@@ -837,7 +959,7 @@
     }
 
     .compare-pill.active {
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: #FFFFFF;
     }
 
@@ -856,8 +978,8 @@
     }
 
     .compare-box.highlighted {
-      border-color: var(--gold);
-      box-shadow: 0 8px 24px rgba(197, 160, 89, 0.16);
+      border-color: var(--champagne);
+      box-shadow: 0 8px 24px rgba(184, 149, 90, 0.16);
     }
 
     .compare-box.dimmed {
@@ -876,12 +998,12 @@
     }
 
     .compare-badge.good {
-      background: var(--gold-soft);
-      color: #7E5E20;
+      background: var(--sage-soft);
+      color: var(--bg-sage-dark);
     }
 
     .compare-badge.bad {
-      background: rgba(35, 31, 29, 0.07);
+      background: rgba(29, 38, 34, 0.06);
       color: var(--text-muted);
     }
 
@@ -896,7 +1018,7 @@
       color: var(--text-secondary);
     }
 
-    /* Care Team Section */
+    /* 5. Care Team Section */
     .team-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -916,19 +1038,19 @@
     }
 
     .team-avatar {
-      width: 68px;
-      height: 68px;
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
       overflow: hidden;
       flex-shrink: 0;
-      background: var(--bg-espresso);
-      color: var(--gold);
-      border: 2px solid var(--gold);
+      background: var(--bg-sage-dark);
+      color: #DFC086;
+      border: 2px solid var(--champagne);
       display: flex;
       align-items: center;
       justify-content: center;
       font-family: var(--font-serif);
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       font-weight: 700;
       letter-spacing: 0.04em;
     }
@@ -945,7 +1067,7 @@
       font-weight: 700;
       letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--gold-hover);
+      color: var(--champagne-hover);
       margin-bottom: 4px;
     }
 
@@ -960,7 +1082,7 @@
       margin: 0;
     }
 
-    /* FAQ Accordion */
+    /* 6. FAQ Accordion */
     .faq-list {
       max-width: 780px;
       margin: 24px auto 0;
@@ -992,7 +1114,7 @@
     }
 
     .faq-icon {
-      color: var(--gold-hover);
+      color: var(--champagne-hover);
       font-size: 1.25rem;
       line-height: 1;
       transition: transform 0.2s ease;
@@ -1015,12 +1137,12 @@
       display: block;
     }
 
-    /* Final Conversion Card & Footer */
+    /* 7. Final Conversion Card & Footer */
     .final-cta-card {
-      background: var(--bg-espresso);
+      background: var(--bg-sage-dark);
       color: var(--text-on-dark);
       border-radius: var(--radius-lg);
-      padding: 40px 24px;
+      padding: 42px 24px;
       text-align: center;
       box-shadow: var(--shadow-md);
     }
@@ -1033,7 +1155,7 @@
     }
 
     .final-cta-desc {
-      max-width: 520px;
+      max-width: 530px;
       margin: 0 auto 26px;
       color: var(--text-on-dark-muted);
       font-size: 0.98rem;
@@ -1058,7 +1180,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      background: rgba(255, 255, 255, 0.06);
+      background: rgba(255, 255, 255, 0.07);
       color: #FFFFFF;
       border: 1px solid var(--border-dark);
       border-radius: 999px;
@@ -1069,8 +1191,8 @@
     }
 
     .btn-dark-outline:hover {
-      border-color: var(--gold);
-      background: rgba(255, 255, 255, 0.1);
+      border-color: #DFC086;
+      background: rgba(255, 255, 255, 0.12);
     }
 
     .final-meta {
@@ -1084,17 +1206,17 @@
     }
 
     .final-meta a {
-      color: var(--gold);
+      color: #DFC086;
       font-weight: 600;
     }
 
-    /* Interactive Booking Modal */
+    /* Modals (Booking + Video Story) */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 300;
-      background: rgba(24, 20, 18, 0.72);
+      background: rgba(20, 29, 25, 0.76);
       backdrop-filter: blur(6px);
       -webkit-backdrop-filter: blur(6px);
       padding: 16px;
@@ -1132,6 +1254,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      z-index: 5;
     }
 
     .modal-title {
@@ -1160,8 +1283,7 @@
     }
 
     .form-field input,
-    .form-field select,
-    .form-field textarea {
+    .form-field select {
       width: 100%;
       background: var(--bg-card);
       border: 1px solid var(--border-light);
@@ -1174,10 +1296,9 @@
     }
 
     .form-field input:focus,
-    .form-field select:focus,
-    .form-field textarea:focus {
-      border-color: var(--gold);
-      box-shadow: 0 0 0 3px var(--gold-soft);
+    .form-field select:focus {
+      border-color: var(--champagne);
+      box-shadow: 0 0 0 3px var(--champagne-soft);
     }
 
     .modal-success {
@@ -1190,12 +1311,25 @@
       display: block;
     }
 
+    .video-frame-box {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--bg-sage-dark);
+      margin-bottom: 14px;
+    }
+
+    .video-frame-box video {
+      width: 100%;
+      max-height: 360px;
+      object-fit: cover;
+    }
+
     /* Responsive Breakpoints */
     @media (max-width: 860px) {
       .hero-grid,
       .preview-layout,
       .focus-card,
-      .reviews-grid,
+      .worlds-grid,
       .team-grid,
       .compare-grid {
         grid-template-columns: 1fr;
@@ -1206,15 +1340,19 @@
       }
 
       .preview-stage {
-        min-height: 230px;
+        min-height: 235px;
       }
 
       .focus-media {
-        min-height: 215px;
+        min-height: 220px;
       }
     }
 
-    @media (max-width: 440px) {
+    @media (max-width: 540px) {
+      .header-phone {
+        display: none;
+      }
+
       .brand-title {
         font-size: 1.1rem;
       }
@@ -1235,22 +1373,25 @@
 
   <!-- Top Trust Ribbon -->
   <div class="trust-ribbon">
-    <span class="gold-star">★</span> <strong>4.9</strong> (85+ Google Reviews) &bull; Allergan® Diamond Partner (Top 7% USA) &bull; Broomfield, CO
+    <span class="gold-star">&#9733;</span> <strong>4.9</strong> (85+ Google Reviews) &bull; Allergan&reg; Diamond Partner (Top 7% USA) &bull; Broomfield, CO
   </div>
 
   <!-- Single Slim Sticky Header -->
   <header class="site-header">
     <div class="header-inner">
       <a href="#top" class="brand-lockup" aria-label="Original Skin Medspa Broomfield Home">
-        <span class="brand-emblem" aria-hidden="true">✦</span>
+        <span class="brand-emblem" aria-hidden="true">&#10022;</span>
         <span class="brand-text">
           <span class="brand-title">ORIGINAL SKIN</span>
           <span class="brand-sub">Medspa &bull; Broomfield</span>
         </span>
       </a>
-      <button type="button" class="btn-header" onclick="openBookingModal('Free 15-Min Consultation')">
-        Free 15-Min Chat
-      </button>
+      <div class="header-actions">
+        <a href="tel:+13034388555" class="header-phone">(303) 438-8555</a>
+        <button type="button" class="btn-header" onclick="openBookingModal('Free 15-Min Consultation')">
+          Free 15-Min Chat
+        </button>
+      </div>
     </div>
   </header>
 
@@ -1286,15 +1427,15 @@
             <div class="hero-checks">
               <span><span class="check-icon">&#10003;</span> $0 consultation</span>
               <span><span class="check-icon">&#10003;</span> Exact pricing upfront</span>
-              <span><span class="check-icon">&#10003;</span> Same-day treatment always optional</span>
+              <span><span class="check-icon">&#10003;</span> Cherry &amp; CareCredit available</span>
             </div>
           </div>
 
           <div class="hero-visual-card">
             <img
               src="images/studio-hero.jpg"
-              alt="Warm sunlit aesthetic treatment sanctuary at Original Skin Medspa in Broomfield, Colorado"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80';"
+              alt="Sunlit aesthetic treatment sanctuary at Original Skin Medspa in Broomfield, Colorado"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1597559925846-a4273af46397?auto=format&fit=crop&w=1000&q=80';"
             />
             <div class="visual-caption-badge">
               <div>
@@ -1308,58 +1449,161 @@
       </div>
     </section>
 
-    <!-- 2. Real Broomfield Client Reviews -->
-    <section class="reviews-section" aria-label="Client Reviews">
+    <!-- 2. Real Clients, Real Worlds (Photos, Video Story Slots & Verbatim Reviews) -->
+    <section class="client-worlds-section" id="reviews" aria-label="Client Worlds and Reviews">
       <div class="container">
-        <div class="reviews-header">
+        <div class="section-header-flex">
           <div>
-            <div class="eyebrow-pill">
+            <div class="eyebrow-pill" style="background: var(--bg-card);">
               <span class="eyebrow-dot"></span>
-              Verified Broomfield Reviews
+              Real Clients &bull; Real Worlds
             </div>
-            <h2 class="section-heading">Why first-timers trust Shiloh</h2>
+            <h2 class="section-heading">Why Broomfield first-timers trust Shiloh</h2>
           </div>
-          <p class="section-sub">Real feedback from local clients who wanted natural, unhurried care.</p>
+          <p class="section-sub">
+            Real photos, video stories, and unedited Google reviews from local clients who wanted natural, unhurried results.
+          </p>
         </div>
 
-        <div class="reviews-grid">
-          <article class="review-card">
-            <div>
-              <div class="review-top">
-                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                <span class="review-tag">Studio Experience</span>
+        <div class="worlds-grid">
+          <!-- Client World 1: Carlee Hoover -->
+          <article class="world-card">
+            <div class="world-media">
+              <img
+                src="images/client-carlee.jpg"
+                alt="First-time BOTOX Cosmetic patient experience at Original Skin Medspa"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80';"
+              />
+              <div class="world-top-pills">
+                <span class="world-context-pill">Her World: First-Time BOTOX&reg;</span>
+                <button type="button" class="world-video-btn" onclick="openStoryModal('carlee')">
+                  <span class="play-triangle">&#9654;</span> Watch Story
+                </button>
               </div>
-              <p class="review-quote">
-                &ldquo;The environment is so welcoming and comfortable, it honestly feels like a second home every time I walk in.&rdquo;
-              </p>
             </div>
-            <div class="review-author">&mdash; Shannon Foley &bull; 2-Year Broomfield Client</div>
+            <div class="world-body">
+              <div>
+                <div class="world-stars-row">
+                  <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  <span class="review-verified">Verified Google Review</span>
+                </div>
+                <p class="world-quote">
+                  &ldquo;She did my Botox for the first time earlier this year, and I couldn’t have asked for a better experience. She thoroughly explained how to prepare beforehand, what to expect during, and exactly what to do after. The results were perfect, natural, and smooth—without any pressure. The spa itself is incredibly clean, welcoming, and so cute.&rdquo;
+                </p>
+              </div>
+              <div class="world-footer">
+                <div>
+                  <div class="world-client-name">Carlee Hoover</div>
+                  <div class="world-client-meta">Broomfield, CO &bull; Provider: Shiloh Brown</div>
+                </div>
+                <span class="world-service-chip">First-Time BOTOX&reg;</span>
+              </div>
+            </div>
           </article>
 
-          <article class="review-card">
-            <div>
-              <div class="review-top">
-                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                <span class="review-tag">First-Time BOTOX&reg;</span>
+          <!-- Client World 2: Rikki Weis -->
+          <article class="world-card">
+            <div class="world-media">
+              <img
+                src="images/client-rikki.jpg"
+                alt="Subtle natural lip filler balancing at Original Skin Medspa"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1604971666408-9dcd56ece0bf?auto=format&fit=crop&w=1000&q=80';"
+              />
+              <div class="world-top-pills">
+                <span class="world-context-pill">Her World: Nervous About Lip Filler</span>
+                <button type="button" class="world-video-btn" onclick="openStoryModal('rikki')">
+                  <span class="play-triangle">&#9654;</span> Watch Story
+                </button>
               </div>
-              <p class="review-quote">
-                &ldquo;She did my Botox for the first time and explained how to prepare, what to expect, and what to do after. The results were perfect, natural, and smooth—without any pressure.&rdquo;
-              </p>
             </div>
-            <div class="review-author">&mdash; Rikki Weis &bull; Broomfield Client</div>
+            <div class="world-body">
+              <div>
+                <div class="world-stars-row">
+                  <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  <span class="review-verified">Verified Google Review</span>
+                </div>
+                <p class="world-quote">
+                  &ldquo;I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for. I’m so happy with my results, I will definitely be back!!!!&rdquo;
+                </p>
+              </div>
+              <div class="world-footer">
+                <div>
+                  <div class="world-client-name">Rikki Weis</div>
+                  <div class="world-client-meta">Broomfield, CO &bull; Provider: Shiloh Brown</div>
+                </div>
+                <span class="world-service-chip">Natural Lip Filler</span>
+              </div>
+            </div>
           </article>
 
-          <article class="review-card">
-            <div>
-              <div class="review-top">
-                <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                <span class="review-tag">Custom Skincare</span>
+          <!-- Client World 3: Shelley Hillesheim -->
+          <article class="world-card">
+            <div class="world-media">
+              <img
+                src="images/client-shelley.jpg"
+                alt="Client experience with Emily Higgins and Shiloh Brown at Original Skin Medspa"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80';"
+              />
+              <div class="world-top-pills">
+                <span class="world-context-pill">Her World: Multi-Year Regular</span>
+                <button type="button" class="world-video-btn" onclick="openStoryModal('shelley')">
+                  <span class="play-triangle">&#9654;</span> Watch Story
+                </button>
               </div>
-              <p class="review-quote">
-                &ldquo;The team is professional, experienced, and customizes treatments based on your skin’s needs. Every step is explained clearly so you feel comfortable and confident.&rdquo;
-              </p>
             </div>
-            <div class="review-author">&mdash; Lynnette Martinez &bull; Broomfield Client</div>
+            <div class="world-body">
+              <div>
+                <div class="world-stars-row">
+                  <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  <span class="review-verified">Verified Google Review</span>
+                </div>
+                <p class="world-quote">
+                  &ldquo;I am a HUGE fan of Original Skin! I’ve been doing lashes with Emily H for a few years. She’s so awesome that I plan my travel scheduling around my lash services with her. And the owner, Shiloh, is a fabulous resource for aesthetic services. It’s such a beautiful vibe and gorgeous space too.&rdquo;
+                </p>
+              </div>
+              <div class="world-footer">
+                <div>
+                  <div class="world-client-name">Shelley Hillesheim</div>
+                  <div class="world-client-meta">Broomfield, CO &bull; Emily H &amp; Shiloh</div>
+                </div>
+                <span class="world-service-chip">Lashes &amp; Aesthetics</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Client World 4: Lynnette Martinez -->
+          <article class="world-card">
+            <div class="world-media">
+              <img
+                src="images/client-lynnette.jpg"
+                alt="Customized clinical facial skincare results at Original Skin Medspa"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1687360441023-286ce1b5da0d?auto=format&fit=crop&w=1000&q=80';"
+              />
+              <div class="world-top-pills">
+                <span class="world-context-pill">Her World: Custom Skin Transformation</span>
+                <button type="button" class="world-video-btn" onclick="openStoryModal('lynnette')">
+                  <span class="play-triangle">&#9654;</span> Watch Story
+                </button>
+              </div>
+            </div>
+            <div class="world-body">
+              <div>
+                <div class="world-stars-row">
+                  <span class="review-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  <span class="review-verified">Verified Google Review</span>
+                </div>
+                <p class="world-quote">
+                  &ldquo;The team is professional, experienced, and takes time to customize treatments based on your skin’s needs. The environment is spotless and relaxing, and every step is explained clearly. Since starting treatments here, my skin has improved significantly—clearer, brighter, and more hydrated.&rdquo;
+                </p>
+              </div>
+              <div class="world-footer">
+                <div>
+                  <div class="world-client-name">Lynnette Martinez</div>
+                  <div class="world-client-meta">Broomfield, CO &bull; Custom Skincare</div>
+                </div>
+                <span class="world-service-chip">Custom Skin Plan</span>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -1384,7 +1628,7 @@
                 id="stepPreviewImg"
                 src="images/step-1.jpg"
                 alt="Calm sunlit welcome at Original Skin Medspa in Broomfield"
-                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1000&q=80';"
+                onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1597559925846-a4273af46397?auto=format&fit=crop&w=1000&q=80';"
               />
               <div class="preview-stage-overlay">
                 <span class="preview-counter" id="stepPreviewCounter">STEP 01 OF 04</span>
@@ -1460,7 +1704,7 @@
               id="focusImg"
               src="images/tab-botox.jpg"
               alt="Conservative BOTOX Cosmetic facial mapping with Shiloh Brown"
-              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80';"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1660646463659-df77c1580723?auto=format&fit=crop&w=1000&q=80';"
             />
             <span class="focus-provider-pill" id="focusBadge">BOTOX&reg; Cosmetic &bull; Shiloh Brown</span>
           </div>
@@ -1569,7 +1813,7 @@
               <span class="team-role">Owner &bull; Injectables &amp; Brows</span>
               <h3 class="team-name">Shiloh Brown</h3>
               <p class="team-bio">
-                BOTOX&reg; Cosmetic, natural lip &amp; facial balancing, and 5&times; Certified Permanent Makeup artistry tailored to your bone structure and natural expressions.
+                Master-level injector for BOTOX&reg; Cosmetic &amp; natural lip/facial balancing, plus 5&times; Certified Permanent Makeup artistry tailored to your bone structure.
               </p>
             </div>
           </article>
@@ -1622,7 +1866,7 @@
               <span class="faq-icon">+</span>
             </button>
             <div class="faq-answer">
-              We give you exact per-unit and per-syringe pricing upfront before any treatment begins—never surprise add-ons at checkout. Because we dose conservatively to your muscle movement, most first-timers are pleasantly surprised by how approachable their plan is.
+              We give you exact per-unit and per-syringe pricing upfront before any treatment begins—never surprise add-ons at checkout. We also offer flexible payment plans through Cherry and CareCredit.
             </div>
           </div>
 
@@ -1653,7 +1897,7 @@
     <section id="book">
       <div class="container">
         <div class="final-cta-card">
-          <div class="eyebrow-pill" style="background: rgba(255,255,255,0.07); border-color: var(--border-dark); color: var(--gold);">
+          <div class="eyebrow-pill" style="background: rgba(255,255,255,0.08); border-color: var(--border-dark); color: #DFC086;">
             <span class="eyebrow-dot"></span>
             Zero Pressure &bull; $0 Consultation
           </div>
@@ -1673,6 +1917,7 @@
 
           <div class="final-meta">
             <div>Original Skin Medspa &bull; 6821 W 120th Ave, Suite A, Broomfield, CO 80020</div>
+            <div>Hours: Tuesday – Friday &bull; Every Other Saturday</div>
             <div>
               <a href="tel:+13034388555">(303) 438-8555</a> &bull;
               <a href="mailto:info@originalskinclinic.com">info@originalskinclinic.com</a> &bull;
@@ -1733,7 +1978,7 @@
       </div>
 
       <div class="modal-success" id="modalSuccess">
-        <div style="font-size: 2rem; color: var(--gold-hover); margin-bottom: 8px;">&#10022;</div>
+        <div style="font-size: 2rem; color: var(--champagne-hover); margin-bottom: 8px;">&#10022;</div>
         <h3 style="font-size: 1.75rem; margin-bottom: 8px;">Request Received</h3>
         <p style="font-size: 0.92rem; color: var(--text-secondary); margin-bottom: 18px;">
           Thank you! Our Broomfield desk will reach out shortly to lock in your free 15-minute chat with Shiloh. Need an immediate time? Call us directly below.
@@ -1748,29 +1993,49 @@
     </div>
   </div>
 
+  <!-- Client Video / Story Modal -->
+  <div class="modal-backdrop" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" onclick="closeStoryModal()" aria-label="Close client story">&times;</button>
+      <span class="badge-tag" id="storyTag" style="margin-bottom: 8px; display: inline-block;">Client Story</span>
+      <h3 class="modal-title" id="storyModalTitle">Carlee Hoover</h3>
+      <p class="modal-sub" id="storyModalMeta">First-Time BOTOX&reg; &bull; Broomfield, CO</p>
+
+      <div class="video-frame-box" id="storyVideoContainer">
+        <!-- Populated dynamically with local .mp4 reel if available, or high-res client world photo -->
+      </div>
+
+      <p id="storyModalQuote" style="font-family: var(--font-serif); font-size: 1.18rem; font-style: italic; color: var(--text-primary); margin: 0 0 18px;"></p>
+
+      <button type="button" class="btn-primary" style="width: 100%;" onclick="closeStoryModal(); openBookingModal('Free 15-Min Consultation');">
+        Book Your Own Free 15-Min Chat
+      </button>
+    </div>
+  </div>
+
   <script>
-    // 1. First 15 Minutes Studio Preview Data
+    // 1. First 15 Minutes Studio Preview Data (Verified Medspa Fallbacks)
     const studioSteps = [
       {
         counter: "STEP 01 OF 04",
         title: "A Calm, Second-Home Welcome",
         desc: "Private suite arrival with herbal tea or water—no crowded waiting room or rushed clipboard intake.",
         img: "images/step-1.jpg",
-        fallback: "https://images.unsplash.com/photo-1530983861141-cbcb97b0a1fc?auto=format&fit=crop&w=1000&q=80"
+        fallback: "https://images.unsplash.com/photo-1597559925846-a4273af46397?auto=format&fit=crop&w=1000&q=80"
       },
       {
         counter: "STEP 02 OF 04",
         title: "Whole-Face Mapping With Shiloh",
         desc: "We study your natural expressions in a sunlit mirror together—and tell you “no” if a treatment won’t look like you.",
         img: "images/step-2.jpg",
-        fallback: "https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80"
+        fallback: "https://images.unsplash.com/photo-1687360441023-286ce1b5da0d?auto=format&fit=crop&w=1000&q=80"
       },
       {
         counter: "STEP 03 OF 04",
         title: "Upfront Plan & 72-Hour Prep Guide",
         desc: "Review exact per-unit pricing, topical numbing options, and simple recovery steps before deciding anything.",
         img: "images/step-3.jpg",
-        fallback: "https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=1000&q=80"
+        fallback: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80"
       },
       {
         counter: "STEP 04 OF 04",
@@ -1798,11 +2063,11 @@
       document.getElementById("stepPreviewDesc").textContent = data.desc;
     }
 
-    // 2. Dynamic Focus Area Explorer Data
+    // 2. Dynamic Focus Area Explorer Data (Verified Medspa Fallbacks)
     const focusData = {
       forehead: {
         img: "images/tab-botox.jpg",
-        fallback: "https://images.unsplash.com/photo-1519014816540-a7f40d7a4aa4?auto=format&fit=crop&w=1000&q=80",
+        fallback: "https://images.unsplash.com/photo-1660646463659-df77c1580723?auto=format&fit=crop&w=1000&q=80",
         badge: "BOTOX® Cosmetic • Shiloh Brown",
         title: "Forehead, crow’s feet & frown lines",
         desc: "Ideal when you look tired, tense, or stressed in photos even after a full night’s sleep. We map your exact facial movement, start conservatively so your expressions stay soft and natural, and never push extra units.",
@@ -1821,7 +2086,7 @@
       },
       lips: {
         img: "images/tab-lips.jpg",
-        fallback: "https://images.unsplash.com/photo-1522335789203-9ed902846671?auto=format&fit=crop&w=1000&q=80",
+        fallback: "https://images.unsplash.com/photo-1604971666408-9dcd56ece0bf?auto=format&fit=crop&w=1000&q=80",
         badge: "Volbella® & Voluma® • Shiloh Brown",
         title: "Subtle lip hydration & cheek balance",
         desc: "Designed for soft definition, restored mid-face support, and natural symmetry—never ducky lips or overfilled cheeks. We build gradually around your natural lip border and bone structure.",
@@ -1840,7 +2105,7 @@
       },
       brows: {
         img: "images/tab-brows.jpg",
-        fallback: "https://images.unsplash.com/photo-1470259078422-826894b933aa?auto=format&fit=crop&w=1000&q=80",
+        fallback: "https://images.unsplash.com/photo-1687360441023-286ce1b5da0d?auto=format&fit=crop&w=1000&q=80",
         badge: "5× Certified PMU • Shiloh Brown",
         title: "Custom permanent brows & lip blush",
         desc: "Wake up with soft, symmetrical brows or natural rose-toned lip color tailored to your undertone and facial geometry—so you spend less time filling in sparse spots every morning.",
@@ -1859,7 +2124,7 @@
       },
       skin: {
         img: "images/tab-skin.jpg",
-        fallback: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80",
+        fallback: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80",
         badge: "Clinical Skin & Laser • Care Team",
         title: "HydraFacial, photofacial & custom skin",
         desc: "Target dullness, sun spots, uneven texture, and congestion with clinical-grade facials and targeted light therapy customized to Colorado’s dry climate.",
@@ -1942,7 +2207,79 @@
       if (!isOpen) item.classList.add("open");
     }
 
-    // 5. Interactive On-Page Booking Modal
+    // 5. Client World Video / Story Modal
+    const clientStories = {
+      carlee: {
+        tag: "Her World: First-Time BOTOX®",
+        name: "Carlee Hoover",
+        meta: "First-Time BOTOX® & At-Home Skincare • Broomfield, CO",
+        video: "images/review-carlee.mp4",
+        img: "images/client-carlee.jpg",
+        fallback: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1000&q=80",
+        quote: "“She did my Botox for the first time earlier this year, and I couldn’t have asked for a better experience. She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after. She made me feel completely calm and comfortable the entire time. The results were perfect, natural, smooth, and exactly what I was hoping for.”"
+      },
+      rikki: {
+        tag: "Her World: Nervous About Lip Filler",
+        name: "Rikki Weis",
+        meta: "Subtle Lip Balancing • Broomfield, CO",
+        video: "images/review-rikki.mp4",
+        img: "images/client-rikki.jpg",
+        fallback: "https://images.unsplash.com/photo-1604971666408-9dcd56ece0bf?auto=format&fit=crop&w=1000&q=80",
+        quote: "“I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for. I’m so happy with my results, I will definitely be back!!!!”"
+      },
+      shelley: {
+        tag: "Her World: Multi-Year Regular",
+        name: "Shelley Hillesheim",
+        meta: "Lashes with Emily H & Aesthetic Care • Broomfield, CO",
+        video: "images/review-shelley.mp4",
+        img: "images/client-shelley.jpg",
+        fallback: "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80",
+        quote: "“I am a HUGE fan of Original Skin! I’ve been doing lashes with Emily H for a few years. She’s so awesome that I plan my travel scheduling around my lash services with her. And the owner, Shiloh, is a fabulous resource for aesthetic services. It’s such a beautiful vibe and gorgeous space too.”"
+      },
+      lynnette: {
+        tag: "Her World: Custom Skin Transformation",
+        name: "Lynnette Martinez",
+        meta: "Customized Clinical Skincare • Broomfield, CO",
+        video: "images/review-lynnette.mp4",
+        img: "images/client-lynnette.jpg",
+        fallback: "https://images.unsplash.com/photo-1687360441023-286ce1b5da0d?auto=format&fit=crop&w=1000&q=80",
+        quote: "“The team is professional, experienced, and takes time to customize treatments based on your skin’s needs. The environment is spotless and relaxing, and every step is explained clearly so you feel comfortable and confident. Since starting treatments here, my skin has improved significantly — clearer, brighter, and more hydrated.”"
+      }
+    };
+
+    const storyModal = document.getElementById("storyModal");
+
+    function openStoryModal(key) {
+      const s = clientStories[key];
+      document.getElementById("storyTag").textContent = s.tag;
+      document.getElementById("storyModalTitle").textContent = s.name;
+      document.getElementById("storyModalMeta").textContent = s.meta;
+      document.getElementById("storyModalQuote").textContent = s.quote;
+
+      const container = document.getElementById("storyVideoContainer");
+      // Tries local .mp4 video first; if not uploaded yet, cleanly displays the client photo
+      container.innerHTML = `
+        <video controls autoplay playsinline poster="${s.img}" onerror="this.outerHTML='<img src=\\'${s.img}\\' onerror=\\'this.onerror=null;this.src=\\\\\\'${s.fallback}\\\\\\'\\' alt=\\'${s.name}\\' style=\\'width:100%;aspect-ratio:16/10;object-fit:cover;\\' />'">
+          <source src="${s.video}" type="video/mp4" />
+        </video>
+      `;
+
+      storyModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeStoryModal() {
+      const container = document.getElementById("storyVideoContainer");
+      container.innerHTML = "";
+      storyModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+
+    storyModal.addEventListener("click", (e) => {
+      if (e.target === storyModal) closeStoryModal();
+    });
+
+    // 6. Interactive On-Page Booking Modal
     const modal = document.getElementById("bookingModal");
     const focusSelect = document.getElementById("focusSelect");
     const modalFormWrap = document.getElementById("modalFormWrap");
@@ -1974,8 +2311,9 @@
     });
 
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && modal.classList.contains("open")) {
-        closeBookingModal();
+      if (e.key === "Escape") {
+        if (modal.classList.contains("open")) closeBookingModal();
+        if (storyModal.classList.contains("open")) closeStoryModal();
       }
     });
 
