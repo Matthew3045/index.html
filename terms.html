@@ -3,155 +3,334 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms & Agreements | MxMarket Media LLC</title>
+  <title>Terms & Agreements | Mx Market Media (MxMarket Media LLC)</title>
+  <meta name="description" content="Terms and Services Agreement for MxMarket Media LLC (d/b/a Mx Market Media) in Northglenn, Colorado." />
+  <link rel="canonical" href="https://mxmarketmedia.com/terms.html" />
+  <meta name="robots" content="noindex, follow" />
   <style>
     :root {
-      --bg: #0b0d12;
-      --surface: #131722;
-      --surface-2: #191f2e;
-      --border: #262e42;
-      --text: #eef2f7;
-      --muted: #9aa6b8;
-      --accent: #4f8cff;
-      --accent-soft: rgba(79, 140, 255, 0.14);
+      --bg: #0b0c10;
+      --surface: #13151c;
+      --surface-2: #191c26;
+      --border: rgba(212, 175, 55, 0.24);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text: #f3f4f6;
+      --muted: #a6adbb;
+      --gold: #d4af37;
+      --gold-bright: #f5c451;
+      --gold-haze: rgba(212, 175, 55, 0.28);
+      --gold-haze-strong: rgba(245, 196, 81, 0.45);
     }
-    * {
+
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
+      -webkit-tap-highlight-color: var(--gold-haze);
     }
+
     html {
       scroll-behavior: smooth;
+      max-width: 100%;
+      overflow-x: hidden;
     }
+
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       font-size: 16px;
       line-height: 1.65;
       color: var(--text);
-      background-color: var(--bg);
+      background: radial-gradient(circle at top, rgba(212, 175, 55, 0.07), transparent 42%), var(--bg);
+      overflow-wrap: break-word;
+      word-wrap: break-word;
     }
-    .top-anchor-bar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(11, 13, 18, 0.94);
-      border-bottom: 1px solid var(--border);
-      padding: 10px 16px;
-    }
-    .top-anchor-inner {
-      max-width: 980px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-    .top-anchor-inner a {
-      color: var(--text);
-      background: var(--surface);
-      border: 1px solid var(--border);
-      text-decoration: none;
-      font-size: 0.85rem;
-      padding: 6px 11px;
-      border-radius: 6px;
-      white-space: nowrap;
-    }
-    .top-anchor-inner a:hover {
-      background: var(--accent-soft);
-      border-color: var(--accent);
+
+    ::selection {
+      background: rgba(212, 175, 55, 0.32);
       color: #ffffff;
     }
-    .page-wrap {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 28px 18px 64px;
+
+    a:focus-visible,
+    button:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 2px;
+      box-shadow: 0 0 0 5px var(--gold-haze), 0 0 18px var(--gold-haze-strong);
+      border-radius: 6px;
     }
-    .doc-header {
+
+    a:active,
+    button:active {
+      box-shadow: 0 0 0 5px var(--gold-haze), 0 0 20px var(--gold-haze-strong);
+    }
+
+    /* Sticky Top Header with Brand + Collapsible Section Jump Menu */
+    .terms-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(11, 12, 16, 0.96);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .terms-topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: relative;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--gold-bright);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-link img {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .section-menu-wrap {
+      position: relative;
+    }
+
+    .section-menu-btn {
+      appearance: none;
+      background: var(--surface-2);
+      color: var(--gold-bright);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .section-menu-btn:hover {
+      background: rgba(212, 175, 55, 0.14);
+      border-color: var(--gold-bright);
+    }
+
+    .section-menu-panel {
+      display: none;
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      width: min(320px, calc(100vw - 32px));
+      max-height: 68vh;
+      overflow-y: auto;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
-      margin-bottom: 20px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.72), 0 0 24px rgba(212, 175, 55, 0.12);
+      padding: 8px;
+      z-index: 200;
     }
+
+    .section-menu-panel.is-open {
+      display: block;
+    }
+
+    .section-menu-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 10px 8px;
+      margin-bottom: 4px;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .section-menu-close {
+      appearance: none;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .section-menu-close:hover {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    .section-menu-panel a {
+      display: block;
+      padding: 9px 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      border-radius: 7px;
+      transition: background 0.12s ease, color 0.12s ease;
+    }
+
+    .section-menu-panel a:hover {
+      background: rgba(212, 175, 55, 0.14);
+      color: var(--gold-bright);
+    }
+
+    /* Main Content */
+    .page-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+
+    .doc-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 20px;
+      margin-bottom: 18px;
+    }
+
     .doc-header h1 {
       margin: 0 0 8px;
-      font-size: 1.75rem;
+      font-size: clamp(1.55rem, 4.5vw, 2.2rem);
+      line-height: 1.25;
       color: #ffffff;
     }
+
     .doc-meta {
       color: var(--muted);
       font-size: 0.92rem;
     }
+
     .doc-meta a {
-      color: var(--accent);
+      color: var(--gold-bright);
       text-decoration: none;
     }
+
     section.term-section {
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 22px 24px;
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
       margin-bottom: 16px;
-      scroll-margin-top: 76px;
+      scroll-margin-top: 72px;
     }
+
     section.term-section h2 {
       margin: 0 0 12px;
-      font-size: 1.25rem;
-      color: #ffffff;
-      border-bottom: 1px solid var(--border);
+      font-size: 1.2rem;
+      color: var(--gold-bright);
+      border-bottom: 1px solid var(--border-subtle);
       padding-bottom: 8px;
     }
+
     section.term-section h3 {
       margin: 14px 0 6px;
-      font-size: 1.02rem;
-      color: #dce5f2;
+      font-size: 1rem;
+      color: #ffffff;
     }
+
     p {
       margin: 0 0 12px;
       color: var(--text);
     }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
     ul {
       margin: 6px 0 14px;
-      padding-left: 22px;
+      padding-left: 20px;
     }
+
     li {
       margin-bottom: 7px;
       color: var(--text);
     }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin: 12px 0 14px;
-      font-size: 0.94rem;
+
+    a {
+      color: var(--gold-bright);
     }
-    th, td {
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      text-align: left;
-    }
-    th {
-      background: var(--surface-2);
-      color: #ffffff;
-    }
-    td {
-      background: rgba(19, 23, 34, 0.7);
-      color: var(--text);
-    }
-    .sig-grid {
+
+    /* Mobile-Safe Cards (Replaces Wide Horizontal-Scroll Tables) */
+    .info-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
+      gap: 14px;
       margin-top: 12px;
     }
-    .sig-card {
+
+    .info-box {
       background: var(--surface-2);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-subtle);
       border-radius: 10px;
-      padding: 16px;
+      padding: 14px 16px;
+      font-size: 0.94rem;
     }
+
+    .info-box-title {
+      display: block;
+      color: var(--gold-bright);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .sig-line {
+      margin-top: 14px;
+      padding-top: 8px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.22);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    footer.terms-footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    footer.terms-footer a {
+      color: var(--gold-bright);
+      text-decoration: none;
+    }
+
     @media (max-width: 680px) {
-      .sig-grid {
+      .info-grid {
         grid-template-columns: 1fr;
       }
+
       section.term-section,
       .doc-header {
         padding: 18px 16px;
@@ -160,72 +339,92 @@
   </style>
 </head>
 <body>
-  <nav class="top-anchor-bar" aria-label="Agreement Sections">
-    <div class="top-anchor-inner">
-      <a href="#parties">1. Parties</a>
-      <a href="#recitals">2. Recitals</a>
-      <a href="#scope">3. Scope of Services</a>
-      <a href="#compensation">4. Compensation & Payment</a>
-      <a href="#timeline">5. Timeline, Delivery & Revisions</a>
-      <a href="#ip">6. IP & Licensing</a>
-      <a href="#client-responsibilities">7. Client Responsibilities</a>
-      <a href="#confidentiality">8. Confidentiality</a>
-      <a href="#liability">9. Liability & Indemnification</a>
-      <a href="#cancellation">10. Cancellation & Termination</a>
-      <a href="#governing-law">11. Governing Law & Misc.</a>
-      <a href="#entire-agreement">12. Entire Agreement & Signatures</a>
+  <header class="terms-topbar">
+    <div class="terms-topbar-inner">
+      <a class="brand-link" href="index.html">
+        <img src="images/logo.png" alt="Mx Market Media" onerror="this.style.display='none';" />
+        <span>Mx Market Media</span>
+      </a>
+
+      <div class="section-menu-wrap" id="sectionMenuWrap">
+        <button
+          type="button"
+          class="section-menu-btn"
+          id="sectionMenuBtn"
+          aria-expanded="false"
+          aria-controls="sectionMenuPanel"
+        >
+          <span>Jump to Section</span>
+          <span aria-hidden="true">▾</span>
+        </button>
+
+        <nav class="section-menu-panel" id="sectionMenuPanel" aria-label="Agreement Sections">
+          <div class="section-menu-header">
+            <span>Agreement Sections</span>
+            <button type="button" class="section-menu-close" id="sectionMenuClose" aria-label="Close section menu">× Close</button>
+          </div>
+          <a href="#parties">1. Parties</a>
+          <a href="#recitals">2. Recitals</a>
+          <a href="#scope">3. Scope of Services</a>
+          <a href="#compensation">4. Compensation & Payment</a>
+          <a href="#timeline">5. Timeline, Delivery & Revisions</a>
+          <a href="#ip">6. IP & Licensing</a>
+          <a href="#client-responsibilities">7. Client Responsibilities</a>
+          <a href="#confidentiality">8. Confidentiality</a>
+          <a href="#liability">9. Liability & Indemnification</a>
+          <a href="#cancellation">10. Cancellation & Termination</a>
+          <a href="#governing-law">11. Governing Law & Misc.</a>
+          <a href="#entire-agreement">12. Entire Agreement & Signatures</a>
+        </nav>
+      </div>
     </div>
-  </nav>
+  </header>
 
   <main class="page-wrap">
-    <header class="doc-header">
+    <div class="doc-header">
       <h1>Terms & Services Agreement</h1>
       <div class="doc-meta">
-        <strong>MxMarket Media LLC</strong> • Northglenn, Colorado •
+        <strong>MxMarket Media LLC</strong> (d/b/a <strong>Mx Market Media</strong>) • Northglenn, Colorado •
         Email: <a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a> •
-        Phone: +1 (720) 745-9644 •
-        Effective Date: [Effective Date]
+        Phone: <a href="tel:+17207459644">+1 (720) 745-9644</a> •
+        Last Updated: December 2026
       </div>
-    </header>
+    </div>
 
     <section id="parties" class="term-section">
       <h2>1. Parties</h2>
       <p>
-        This Agreement is entered into as of the Effective Date between <strong>MxMarket Media LLC</strong>
+        By accessing <strong>mxmarketmedia.com</strong>, booking a project, or signing a Statement of Work (“SOW”),
+        you agree to this Terms & Services Agreement (“Agreement”) between <strong>MxMarket Media LLC</strong>
         (“Photographer” / “Service Provider”) and <strong>[Client Legal Name]</strong> (“Client”).
       </p>
-      <table>
-        <thead>
-          <tr>
-            <th>Party</th>
-            <th>Legal Name</th>
-            <th>Type of Entity</th>
-            <th>Address / Contact</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Service Provider / Photographer</td>
-            <td>MxMarket Media LLC</td>
-            <td>Colorado Limited Liability Company</td>
-            <td>Northglenn, CO • matthew@mxmarketmedia.com • +1 (720) 745-9644</td>
-          </tr>
-          <tr>
-            <td>Client</td>
-            <td>[Client Legal Name]</td>
-            <td>[Client Entity Type]</td>
-            <td>[Client Address] • [Client Email]</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="info-box-title">Service Provider / Photographer</span>
+          <strong>Legal Name:</strong> MxMarket Media LLC<br />
+          <strong>Trade Name:</strong> Mx Market Media<br />
+          <strong>Entity Type:</strong> Colorado Limited Liability Company<br />
+          <strong>Location:</strong> Northglenn, CO<br />
+          <strong>Email:</strong> <a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a><br />
+          <strong>Phone:</strong> <a href="tel:+17207459644">+1 (720) 745-9644</a>
+        </div>
+        <div class="info-box">
+          <span class="info-box-title">Client</span>
+          <strong>Legal Name:</strong> [Client Legal Name]<br />
+          <strong>Entity Type:</strong> [Client Entity Type]<br />
+          <strong>Address:</strong> [Client Address]<br />
+          <strong>Email:</strong> [Client Email]<br />
+          <strong>Effective Date:</strong> [Effective Date]
+        </div>
+      </div>
     </section>
 
     <section id="recitals" class="term-section">
       <h2>2. Recitals</h2>
       <ul>
-        <li>WHEREAS, Photographer is engaged in producing photographic, video, aerial/drone imagery, and commercial media/marketing deliverables;</li>
-        <li>WHEREAS, Client wishes to retain Photographer for [brief description of project, e.g., “marketing and promotional content” or a signed Statement of Work];</li>
-        <li>WHEREAS, the Parties desire to set forth the terms and conditions governing these services.</li>
+        <li>WHEREAS, Service Provider is engaged in producing photographic, video, aerial/drone imagery, and commercial media and marketing deliverables;</li>
+        <li>WHEREAS, Client wishes to retain Service Provider for commercial media, content production, or marketing deliverables as outlined in an invoice, quote, or signed Statement of Work;</li>
+        <li>WHEREAS, the Parties desire to set forth clear terms and conditions governing these services.</li>
       </ul>
       <p>NOW, THEREFORE, in consideration of the mutual covenants contained herein, the Parties agree as follows:</p>
     </section>
@@ -234,67 +433,59 @@
       <h2>3. Scope of Services</h2>
       <h3>3.1 Primary Deliverables</h3>
       <p>
-        Photographer shall capture and deliver the agreed photographic, video, or media deliverables specified in the
-        project agreement or Statement of Work (for example, twenty-five (25) edited HDR photographs or agreed media assets).
+        Service Provider shall capture and deliver the agreed photographic, video, or media deliverables specified in the
+        project agreement, invoice, or Statement of Work (for example, edited HDR real estate photographs, automotive or
+        event edits, or commercial marketing assets).
       </p>
       <h3>3.2 Optional Aerial / Drone Services</h3>
       <p>
-        Upon Client’s written request and safe/lawful operating conditions, Photographer may provide drone-captured media
-        at the agreed rate (such as $40.00 per shot or as specified in the project scope).
+        Upon Client’s written request and subject to safe, lawful FAA and weather operating conditions, Service Provider
+        may provide aerial/drone-captured media at the agreed rate (such as $40.00 per shot or as specified in the project scope).
       </p>
       <h3>3.3 Format & Quality</h3>
       <p>
-        Final deliverables shall be provided in digital format suitable for web and/or print use as specified for the project.
+        Final deliverables shall be provided in high-resolution digital format suitable for web and/or print use as
+        specified for the project.
       </p>
       <h3>3.4 Exclusions</h3>
       <ul>
         <li>Physical prints, framing, or mounting unless expressly included in writing;</li>
-        <li>Travel or mileage outside the agreed service area/radius (such as beyond 30 miles of Northglenn, CO) unless pre-approved in writing;</li>
-        <li>Additional editing or scope changes beyond the included revision limits.</li>
+        <li>Travel or mileage outside the agreed service radius (such as beyond 30 miles of Northglenn, CO) unless pre-approved in writing;</li>
+        <li>Additional editing, raw camera files, or scope changes beyond the included revision limits.</li>
       </ul>
     </section>
 
     <section id="compensation" class="term-section">
       <h2>4. Compensation & Payment Schedule</h2>
       <h3>4.1 Fees</h3>
-      <table>
-        <thead>
-          <tr>
-            <th>Service / Deliverable</th>
-            <th>Quantity</th>
-            <th>Rate / Price</th>
-            <th>Total</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>[Primary Package / Deliverable Scope]</td>
-            <td>[Qty]</td>
-            <td>[Rate]</td>
-            <td>[Total]</td>
-          </tr>
-          <tr>
-            <td>[Optional Add-On / Drone / Retainer Item]</td>
-            <td>[Qty]</td>
-            <td>[Rate]</td>
-            <td>[Total]</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="info-box-title">Primary Package / Deliverable Scope</span>
+          <strong>Deliverable:</strong> [Primary Package / Deliverable Scope]<br />
+          <strong>Quantity:</strong> [Qty]<br />
+          <strong>Rate / Total:</strong> [Rate / Total]
+        </div>
+        <div class="info-box">
+          <span class="info-box-title">Optional Add-On / Retainer Item</span>
+          <strong>Item:</strong> [Optional Add-On / Drone / Retainer]<br />
+          <strong>Quantity:</strong> [Qty]<br />
+          <strong>Rate / Total:</strong> [Rate / Total]
+        </div>
+      </div>
       <h3>4.2 Payment Terms</h3>
       <ul>
-        <li><strong>Deposit:</strong> Client shall remit the agreed non-refundable deposit (such as 30% of the project fee or as stated on the invoice/SOW) within five (5) business days of signing to reserve dates and production time.</li>
-        <li><strong>Balance:</strong> Remaining balances are due upon delivery of final deliverables (or within net terms stated on an approved invoice/SOW) via approved payment method.</li>
+        <li><strong>Deposit:</strong> Client shall remit the agreed non-refundable deposit (such as 30% of the project fee or as stated on the invoice/SOW) within five (5) business days of booking/signing to reserve production dates.</li>
+        <li><strong>Balance & Deliverable Release:</strong> Remaining balances are due upon delivery of final deliverables (or within net terms stated on an approved invoice/SOW). Watermarked previews may be provided prior to final payment; unwatermarked high-resolution deliverables and usage licenses are released once paid in full.</li>
       </ul>
       <h3>4.3 Late Payment</h3>
       <p>
-        Past-due amounts remaining unpaid after ten (10) days past due (or past due under applicable invoice terms) may
+        Past-due balances remaining unpaid after ten (10) days past due (or past due under applicable invoice terms) may
         accrue interest at 1.5% per month or the maximum rate permitted by Colorado law, whichever is lower.
       </p>
       <h3>4.4 Additional Costs</h3>
       <p>
-        Client shall reimburse Photographer for pre-approved out-of-pocket expenses (such as approved travel, permits, or
-        third-party expenses) supported by itemized receipts.
+        Client shall reimburse Service Provider for pre-approved out-of-pocket expenses (such as approved travel, permits,
+        or third-party expenses) supported by itemized receipts.
       </p>
     </section>
 
@@ -307,13 +498,14 @@
       </p>
       <h3>5.2 Delivery Schedule</h3>
       <p>
-        Photographer shall deliver final files via a digital transfer/download link within the agreed turnaround period
-        (such as ten (10) business days after the shoot for primary photos or five (5) business days for drone stills, unless otherwise stated).
+        Service Provider shall deliver final files via a digital transfer/download link within the agreed turnaround period
+        (typically 24–48 hours for standard real estate photography and 3–5 business days for automotive or
+        commercial video edits, or up to ten (10) business days for larger custom productions unless otherwise stated).
       </p>
       <h3>5.3 Revision Rights</h3>
       <p>
         Client is entitled to up to two (2) rounds of minor revisions (such as basic color/exposure adjustments, cropping,
-        or minor edits) at no additional charge when requested in writing within five (5) business days of delivery.
+        or minor trim/text edits) at no additional charge when requested in writing within five (5) business days of delivery.
       </p>
       <h3>5.4 Additional Revisions</h3>
       <p>
@@ -325,17 +517,18 @@
       <h2>6. Intellectual Property & Licensing</h2>
       <h3>6.1 Ownership</h3>
       <p>
-        Each Party retains ownership of its pre-existing materials and brand assets. Photographer retains underlying
-        copyright and creative rights in captured media and work-product until full payment is received.
+        Each Party retains ownership of its pre-existing materials and brand assets. Service Provider retains underlying
+        copyright and creative rights in captured media, raw camera files, and work-product until full payment is received.
       </p>
       <h3>6.2 License to Client</h3>
       <p>
-        Upon full payment of all amounts due, Photographer grants Client a non-exclusive, worldwide, perpetual,
-        royalty-free license to use, reproduce, display, and distribute the delivered work for the agreed project/business purpose.
+        Upon full payment of all amounts due, Service Provider grants Client a non-exclusive, worldwide, perpetual,
+        royalty-free license to use, reproduce, display, and distribute the delivered work for the agreed business and
+        marketing purpose.
       </p>
-      <h3>6.3 Photographer’s Portfolio Rights</h3>
+      <h3>6.3 Service Provider’s Portfolio Rights</h3>
       <p>
-        Photographer may display completed work in portfolios, websites, social media, and promotional materials,
+        Service Provider may display completed work in portfolios, websites, social media, and promotional materials,
         provided Client’s confidential or non-public business information is not disclosed.
       </p>
       <h3>6.4 Third-Party Materials</h3>
@@ -349,7 +542,7 @@
       <h2>7. Client Responsibilities</h2>
       <ul>
         <li>Provide clear creative direction, brand guidelines, schedules, and required materials in advance (ideally at least 48 hours prior to a shoot);</li>
-        <li>Secure and provide necessary property access, permits, permissions, or model/talent releases for the shoot location and subjects;</li>
+        <li>Secure and provide necessary property access, HOA/venue permits, permissions, or model/talent releases for the shoot location and subjects;</li>
         <li>Designate a point of contact available to approve framing/direction and provide timely feedback.</li>
       </ul>
     </section>
@@ -380,11 +573,12 @@
       <p>
         Except for breaches of Section 8 (Confidentiality) or willful misconduct, neither Party shall be liable for
         indirect or consequential damages, and total aggregate liability shall not exceed total fees paid under this Agreement.
+        Marketing and creative services are provided without guaranteed ad platform approval, lead volume, or revenue outcomes.
       </p>
       <h3>9.2 Indemnification</h3>
       <ul>
-        <li>Client shall indemnify, defend, and hold harmless Photographer from third-party claims arising from Client’s misuse of deliverables, Client-supplied materials, lack of required permissions/releases, or breach of this Agreement.</li>
-        <li>Photographer shall indemnify, defend, and hold harmless Client from third-party claims alleging Photographer’s original deliverables infringe a valid copyright or intellectual property right, subject to prompt written notice and cooperation.</li>
+        <li>Client shall indemnify, defend, and hold harmless Service Provider from third-party claims arising from Client’s misuse of deliverables, Client-supplied materials, lack of required permissions/releases, or breach of this Agreement.</li>
+        <li>Service Provider shall indemnify, defend, and hold harmless Client from third-party claims alleging Service Provider’s original deliverables infringe a valid copyright or intellectual property right, subject to prompt written notice and cooperation.</li>
       </ul>
     </section>
 
@@ -395,10 +589,11 @@
         <li>More than ten (10) business days before the scheduled shoot: Client may cancel per the deposit/cancellation terms stated in the booking/SOW.</li>
         <li>Within ten (10) business days of the scheduled shoot: Deposit is forfeited and a cancellation fee (such as 50% of the remaining balance if specified) may apply.</li>
       </ul>
-      <h3>10.2 Rescheduling</h3>
+      <h3>10.2 Rescheduling & Weather</h3>
       <p>
         Either Party may request a reschedule with at least five (5) business days’ written notice; moving dates outside
-        the original window may require updated availability or a new deposit.
+        the original window may require updated availability or a new deposit. Service Provider reserves the right to
+        reschedule outdoor shoots (especially drone operations) due to rain, high winds, or unsafe conditions at no penalty.
       </p>
       <h3>10.3 Termination for Cause</h3>
       <p>
@@ -427,7 +622,7 @@
         <li><strong>Severability:</strong> Unenforceable provisions do not affect the validity of remaining provisions.</li>
         <li><strong>Amendments:</strong> Modifications must be in writing and signed by both Parties.</li>
         <li><strong>Assignment:</strong> Neither Party may assign without prior written consent, except to a successor in a merger or sale of substantially all assets.</li>
-        <li><strong>Notices:</strong> Written notices may be sent to <strong>matthew@mxmarketmedia.com</strong> (for Photographer) and to the respective Party’s address/contact on file.</li>
+        <li><strong>Notices:</strong> Written notices may be sent to <strong>matthew@mxmarketmedia.com</strong> (for Service Provider) and to the respective Party’s address/contact on file.</li>
       </ul>
     </section>
 
@@ -437,25 +632,79 @@
         This Agreement, together with any referenced schedules or Statements of Work, constitutes the entire agreement
         between the Parties and supersedes prior oral or written discussions on the subject matter.
       </p>
-      <div class="sig-grid">
-        <div class="sig-card">
-          <strong>Photographer: MxMarket Media LLC</strong><br />
-          Name: Matthew Fudala<br />
-          Title: Owner<br />
-          Email: matthew@mxmarketmedia.com<br /><br />
-          Signature: ___________________________<br />
-          Date: _______________________________
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="info-box-title">Service Provider: MxMarket Media LLC</span>
+          <strong>Name:</strong> Matthew Fudala<br />
+          <strong>Title:</strong> Owner<br />
+          <strong>Email:</strong> matthew@mxmarketmedia.com
+          <div class="sig-line">Signature & Date</div>
         </div>
-        <div class="sig-card">
-          <strong>Client: [Client Legal Name]</strong><br />
-          Name: [Client Representative Name]<br />
-          Title: [Client Representative Title]<br />
-          Email: [Client Email]<br /><br />
-          Signature: ___________________________<br />
-          Date: _______________________________
+        <div class="info-box">
+          <span class="info-box-title">Client: [Client Legal Name]</span>
+          <strong>Name:</strong> [Client Representative Name]<br />
+          <strong>Title:</strong> [Client Representative Title]<br />
+          <strong>Email:</strong> [Client Email]
+          <div class="sig-line">Signature & Date</div>
         </div>
       </div>
     </section>
+
+    <footer class="terms-footer">
+      <span>© 2026 MxMarket Media LLC (Mx Market Media) • Northglenn, CO</span>
+      <span><a href="index.html">Home</a> • <a href="privacy.html">Privacy Policy</a></span>
+    </footer>
   </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const wrap = document.getElementById('sectionMenuWrap');
+      const btn = document.getElementById('sectionMenuBtn');
+      const panel = document.getElementById('sectionMenuPanel');
+      const closeBtn = document.getElementById('sectionMenuClose');
+
+      function openMenu() {
+        panel.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMenu() {
+        panel.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (panel.classList.contains('is-open')) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeMenu();
+      });
+
+      panel.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          closeMenu();
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!wrap.contains(e.target)) {
+          closeMenu();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeMenu();
+        }
+      });
+    });
+  </script>
 </body>
 </html>
