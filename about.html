@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About the Founder | Colorado Commercial Videographer | Mx Market Media</title>
+  <meta name="description" content="Meet Matthew Fudala, founder of Mx Market Media in Northglenn, CO. He personally shoots, edits, and delivers every commercial photo, video, and marketing project across Colorado." />
+  <link rel="canonical" href="https://mxmarketmedia.com/about.html" />
+  <meta property="og:title" content="About the Founder | Mx Market Media" />
+  <meta property="og:description" content="Cinema-grade commercial production and direct-response marketing in Northglenn and the Denver metro—personally shot, edited, and delivered by Matthew Fudala." />
+  <meta property="og:url" content="https://mxmarketmedia.com/about.html" />
+  <meta property="og:type" content="website" />
 
   <link rel="stylesheet" href="style.css?v=8" />
 </head>
@@ -13,8 +19,8 @@
     <a href="index.html">
       <img src="images/logo.png" alt="Mx Market Media" class="site-logo" onerror="this.onerror=null; this.src='images/logo.webp';" />
     </a>
-       <nav>
-      <a href="index.html" class="active">Home</a>
+    <nav>
+      <a href="index.html">Home</a>
       
       <div class="dropdown" id="servicesDropdown">
         <span class="dropbtn">Services ▾</span>
@@ -35,22 +41,21 @@
         </div>
       </div>
     </nav>
-
   </header>
 
   <section class="page-hero">
     <h1>About Mx Market Media</h1>
-    <p>Cinema grade storytelling, technical precision, and high volume media delivery tailored for your needs.</p>
+    <p>Cinema-grade storytelling, technical precision, and high-volume media delivery tailored for your needs.</p>
   </section>
 
   <section class="content-section">
     <div class="info-card">
-      <h3>Our Vision & Standards</h3>
+      <h3>My Vision & Standards</h3>
       <p style="color: var(--text-muted); margin-bottom: 15px;">
-        Mx Market Media was founded to deliver modern, aggressive, high converting visual media across Colorado's commercial markets. I specialize in bringing true cinema grade production optics and color science into industries that demand visual authority.
+        I founded Mx Market Media to deliver modern, high-converting visual media across Colorado's commercial markets. Instead of handing your project off to junior freelancers or bloated agency teams, I personally shoot, edit, and deliver every production—bringing cinema-grade optics and color science into industries that demand visual authority.
       </p>
       <p style="color: var(--text-muted);">
-        Whether capturing luxury real estate listings, high-speed automotive films, or large scale private events, My focus remains absolute: clean glass, sharp audio, and rapid turnaround times.
+        Whether capturing luxury real estate listings, high-speed automotive films, live events, or direct-response brand campaigns, my focus remains absolute: clean glass, sharp audio, and rapid turnaround times.
       </p>
     </div>
   </section>
@@ -78,7 +83,7 @@
         </div>
         <div class="form-group">
           <label for="details">Project Details / Location</label>
-          <textarea id="details" name="details" rows="4" placeholder="Tell us about your timeline or location..."></textarea>
+          <textarea id="details" name="details" rows="4" placeholder="Tell me about your timeline or location..."></textarea>
         </div>
         <button type="submit" class="btn-gold" style="width: 100%;">Submit Request</button>
       </form>
@@ -89,7 +94,7 @@
     <div class="footer-grid">
       <div class="footer-col">
         <h4>Mx Market Media</h4>
-        <p>High end commercial media agency based in Colorado.</p>
+        <p>High-end commercial media and direct-response production agency based in Northglenn, CO.</p>
       </div>
       <div class="footer-col">
         <h4>Services</h4>
@@ -100,28 +105,15 @@
       </div>
       <div class="footer-col">
         <h4>Contact & Booking</h4>
-        <a href="mailto:MatthewFudala10623@gmail.com">Email: MatthewFudala10623@gmail.com</a>
-        <a href="tel:+1 (720) 745-9644">Phone: +1 (720) 745-9644</a>
+        <a href="mailto:matthew@mxmarketmedia.com">Email: matthew@mxmarketmedia.com</a>
+        <a href="tel:+17207459644">Phone: +1 (720) 745-9644</a>
         <a href="#booking" style="color: var(--accent-gold) !important; font-weight: 600; margin-top: 5px;">Book A Shoot ➔</a>
       </div>
     </div>
-    <div class="footer-bottom">&copy; 2026 MX Market Media. All rights reserved.</div>
+    <div class="footer-bottom">© 2026 MxMarket Media LLC • Northglenn, CO. All rights reserved.</div>
   </footer>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const drop = document.getElementById('servicesDropdown');
-      if (drop) {
-        drop.addEventListener('click', (e) => {
-          drop.classList.toggle('active');
-          e.stopPropagation();
-        });
-        document.addEventListener('click', () => drop.classList.remove('active'));
-      }
-    });
-  </script>
-
-<!-- Floating Booking Icon -->
+  <!-- Floating Booking Icon -->
   <div class="floating-booking-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matthewfudala10623/booking'}); return false;">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
@@ -131,11 +123,25 @@
     </svg>
   </div>
 
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
   <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
+      // Mobile Dropdown Toggle
+      document.querySelectorAll('.dropdown').forEach(dropdown => {
+        dropdown.addEventListener('click', (e) => {
+          document.querySelectorAll('.dropdown').forEach(other => {
+            if (other !== dropdown) other.classList.remove('active');
+          });
+          dropdown.classList.toggle('active');
+          e.stopPropagation();
+        });
+      });
+      document.addEventListener('click', () => {
+        document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+      });
+
       // Highlight Active Tab
       const currentPath = window.location.pathname.split("/").pop() || 'index.html';
       document.querySelectorAll('nav a').forEach(link => {
