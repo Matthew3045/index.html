@@ -5,242 +5,457 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Terms & Agreements | MxMarket Media LLC</title>
   <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #131722;
+      --surface-2: #191f2e;
+      --border: #262e42;
+      --text: #eef2f7;
+      --muted: #9aa6b8;
+      --accent: #4f8cff;
+      --accent-soft: rgba(79, 140, 255, 0.14);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.65;
-      color: #1f2933;
-      background-color: #f9fafb;
       margin: 0;
-      padding: 24px 16px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
     }
-    .terms-container {
-      max-width: 780px;
+    .top-anchor-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 13, 18, 0.94);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+    .top-anchor-inner {
+      max-width: 980px;
       margin: 0 auto;
-      background: #ffffff;
-      padding: 36px 32px;
-      border-radius: 10px;
-      border: 1px solid #e5e7eb;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
     }
-    h1 {
-      font-size: 1.85rem;
-      margin: 0 0 6px 0;
-      color: #111827;
+    .top-anchor-inner a {
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 6px 11px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .top-anchor-inner a:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .page-wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .doc-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .doc-header h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      color: #ffffff;
     }
     .doc-meta {
+      color: var(--muted);
       font-size: 0.92rem;
-      color: #4b5563;
-      margin-bottom: 24px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid #e5e7eb;
     }
-    .summary-box {
-      background: #f3f4f6;
-      border-left: 4px solid #111827;
-      padding: 14px 18px;
-      border-radius: 6px;
-      margin-bottom: 28px;
+    .doc-meta a {
+      color: var(--accent);
+      text-decoration: none;
     }
-    .summary-box p {
-      margin: 6px 0 0 0;
-      font-size: 0.95rem;
+    section.term-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+      scroll-margin-top: 76px;
     }
-    h2 {
+    section.term-section h2 {
+      margin: 0 0 12px;
       font-size: 1.25rem;
-      margin: 28px 0 10px 0;
-      color: #111827;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    section.term-section h3 {
+      margin: 14px 0 6px;
+      font-size: 1.02rem;
+      color: #dce5f2;
     }
     p {
-      margin: 0 0 12px 0;
+      margin: 0 0 12px;
+      color: var(--text);
     }
     ul {
-      margin: 6px 0 14px 20px;
-      padding: 0;
+      margin: 6px 0 14px;
+      padding-left: 22px;
     }
     li {
-      margin-bottom: 6px;
+      margin-bottom: 7px;
+      color: var(--text);
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      margin: 12px 0 16px 0;
-      font-size: 0.95rem;
+      margin: 12px 0 14px;
+      font-size: 0.94rem;
     }
     th, td {
-      border: 1px solid #d1d5db;
+      border: 1px solid var(--border);
       padding: 10px 12px;
       text-align: left;
     }
     th {
-      background: #f3f4f6;
-      color: #111827;
+      background: var(--surface-2);
+      color: #ffffff;
+    }
+    td {
+      background: rgba(19, 23, 34, 0.7);
+      color: var(--text);
     }
     .sig-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-top: 16px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
     }
-    .sig-box {
-      border: 1px solid #d1d5db;
-      border-radius: 8px;
+    .sig-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
       padding: 16px;
-      background: #fafafa;
     }
-    @media (max-width: 600px) {
-      .terms-container {
-        padding: 24px 18px;
-      }
+    @media (max-width: 680px) {
       .sig-grid {
         grid-template-columns: 1fr;
+      }
+      section.term-section,
+      .doc-header {
+        padding: 18px 16px;
       }
     }
   </style>
 </head>
 <body>
-  <article class="terms-container">
-    <h1>Terms & Services Agreement</h1>
-    <div class="doc-meta">
-      <strong>Provider:</strong> MxMarket Media LLC  | 
-      <strong>Location:</strong> Northglenn, Colorado  | 
-      <strong>Email:</strong> matthew@mxmarketmedia.com  | 
-      <strong>Phone:</strong> +1 (720) 745-9644  | 
-      <strong>Effective Date:</strong> [Effective Date]
+  <nav class="top-anchor-bar" aria-label="Agreement Sections">
+    <div class="top-anchor-inner">
+      <a href="#parties">1. Parties</a>
+      <a href="#recitals">2. Recitals</a>
+      <a href="#scope">3. Scope of Services</a>
+      <a href="#compensation">4. Compensation & Payment</a>
+      <a href="#timeline">5. Timeline, Delivery & Revisions</a>
+      <a href="#ip">6. IP & Licensing</a>
+      <a href="#client-responsibilities">7. Client Responsibilities</a>
+      <a href="#confidentiality">8. Confidentiality</a>
+      <a href="#liability">9. Liability & Indemnification</a>
+      <a href="#cancellation">10. Cancellation & Termination</a>
+      <a href="#governing-law">11. Governing Law & Misc.</a>
+      <a href="#entire-agreement">12. Entire Agreement & Signatures</a>
     </div>
+  </nav>
 
-    <div class="summary-box">
-      <strong>Plain-English Quick Summary</strong>
+  <main class="page-wrap">
+    <header class="doc-header">
+      <h1>Terms & Services Agreement</h1>
+      <div class="doc-meta">
+        <strong>MxMarket Media LLC</strong> • Northglenn, Colorado •
+        Email: <a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a> •
+        Phone: +1 (720) 745-9644 •
+        Effective Date: [Effective Date]
+      </div>
+    </header>
+
+    <section id="parties" class="term-section">
+      <h2>1. Parties</h2>
       <p>
-        This agreement explains how <strong>MxMarket Media LLC</strong> (“Provider” or “Photographer”) and you (“Client”)
-        work together on photo, video, aerial/drone, and marketing projects. Below are all full sections written so
-        they are easy to read and clear for both sides.
+        This Agreement is entered into as of the Effective Date between <strong>MxMarket Media LLC</strong>
+        (“Photographer” / “Service Provider”) and <strong>[Client Legal Name]</strong> (“Client”).
       </p>
-    </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Party</th>
+            <th>Legal Name</th>
+            <th>Type of Entity</th>
+            <th>Address / Contact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Service Provider / Photographer</td>
+            <td>MxMarket Media LLC</td>
+            <td>Colorado Limited Liability Company</td>
+            <td>Northglenn, CO • matthew@mxmarketmedia.com • +1 (720) 745-9644</td>
+          </tr>
+          <tr>
+            <td>Client</td>
+            <td>[Client Legal Name]</td>
+            <td>[Client Entity Type]</td>
+            <td>[Client Address] • [Client Email]</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
 
-    <h2>1. Parties</h2>
-    <p>This Agreement is between the following parties (each a “Party” and together the “Parties”):</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Role</th>
-          <th>Legal Name</th>
-          <th>Entity Type</th>
-          <th>Address / Contact</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Service Provider / Photographer</td>
-          <td>MxMarket Media LLC</td>
-          <td>Colorado Limited Liability Company</td>
-          <td>Northglenn, CO • matthew@mxmarketmedia.com • +1 (720) 745-9644</td>
-        </tr>
-        <tr>
-          <td>Client</td>
-          <td>[Client Legal Name]</td>
-          <td>[Client Entity Type]</td>
-          <td>[Client Address & Email]</td>
-        </tr>
-      </tbody>
-    </table>
+    <section id="recitals" class="term-section">
+      <h2>2. Recitals</h2>
+      <ul>
+        <li>WHEREAS, Photographer is engaged in producing photographic, video, aerial/drone imagery, and commercial media/marketing deliverables;</li>
+        <li>WHEREAS, Client wishes to retain Photographer for [brief description of project, e.g., “marketing and promotional content” or a signed Statement of Work];</li>
+        <li>WHEREAS, the Parties desire to set forth the terms and conditions governing these services.</li>
+      </ul>
+      <p>NOW, THEREFORE, in consideration of the mutual covenants contained herein, the Parties agree as follows:</p>
+    </section>
 
-    <h2>2. Background & Purpose (Recitals)</h2>
-    <ul>
-      <li>Provider creates photo, video, aerial/drone imagery, and commercial marketing/media deliverables.</li>
-      <li>Client wants to hire Provider for a project or scope of work (such as marketing, promotional content, or a signed Statement of Work / “SOW”).</li>
-      <li>Both Parties want clear, fair rules covering deliverables, payment, timelines, ownership, and privacy before work begins.</li>
-    </ul>
+    <section id="scope" class="term-section">
+      <h2>3. Scope of Services</h2>
+      <h3>3.1 Primary Deliverables</h3>
+      <p>
+        Photographer shall capture and deliver the agreed photographic, video, or media deliverables specified in the
+        project agreement or Statement of Work (for example, twenty-five (25) edited HDR photographs or agreed media assets).
+      </p>
+      <h3>3.2 Optional Aerial / Drone Services</h3>
+      <p>
+        Upon Client’s written request and safe/lawful operating conditions, Photographer may provide drone-captured media
+        at the agreed rate (such as $40.00 per shot or as specified in the project scope).
+      </p>
+      <h3>3.3 Format & Quality</h3>
+      <p>
+        Final deliverables shall be provided in digital format suitable for web and/or print use as specified for the project.
+      </p>
+      <h3>3.4 Exclusions</h3>
+      <ul>
+        <li>Physical prints, framing, or mounting unless expressly included in writing;</li>
+        <li>Travel or mileage outside the agreed service area/radius (such as beyond 30 miles of Northglenn, CO) unless pre-approved in writing;</li>
+        <li>Additional editing or scope changes beyond the included revision limits.</li>
+      </ul>
+    </section>
 
-    <h2>3. Scope of Services</h2>
-    <ul>
-      <li><strong>Core Deliverables:</strong> Provider will capture and deliver the agreed photo, video, or marketing deliverables described in the project quote or signed SOW (for example, 25 edited HDR photos, video edits, or campaign assets).</li>
-      <li><strong>Optional Aerial / Drone Services:</strong> If requested in writing and approved, drone/aerial shots are billed at the agreed rate (such as $40.00 per shot or as listed in the SOW), subject to weather, airspace rules, and safety conditions.</li>
-      <li><strong>File Format & Quality:</strong> Final digital images and media files are delivered in standard high-resolution formats suitable for web and print use unless otherwise agreed in writing.</li>
-      <li><strong>What Is Not Included by Default:</strong> Unless specifically added in writing, this does not include physical prints/framing/mounting, travel outside the agreed radius (such as beyond 30 miles of Northglenn, CO), or extra editing past the included revision rounds.</li>
-    </ul>
+    <section id="compensation" class="term-section">
+      <h2>4. Compensation & Payment Schedule</h2>
+      <h3>4.1 Fees</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Service / Deliverable</th>
+            <th>Quantity</th>
+            <th>Rate / Price</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>[Primary Package / Deliverable Scope]</td>
+            <td>[Qty]</td>
+            <td>[Rate]</td>
+            <td>[Total]</td>
+          </tr>
+          <tr>
+            <td>[Optional Add-On / Drone / Retainer Item]</td>
+            <td>[Qty]</td>
+            <td>[Rate]</td>
+            <td>[Total]</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>4.2 Payment Terms</h3>
+      <ul>
+        <li><strong>Deposit:</strong> Client shall remit the agreed non-refundable deposit (such as 30% of the project fee or as stated on the invoice/SOW) within five (5) business days of signing to reserve dates and production time.</li>
+        <li><strong>Balance:</strong> Remaining balances are due upon delivery of final deliverables (or within net terms stated on an approved invoice/SOW) via approved payment method.</li>
+      </ul>
+      <h3>4.3 Late Payment</h3>
+      <p>
+        Past-due amounts remaining unpaid after ten (10) days past due (or past due under applicable invoice terms) may
+        accrue interest at 1.5% per month or the maximum rate permitted by Colorado law, whichever is lower.
+      </p>
+      <h3>4.4 Additional Costs</h3>
+      <p>
+        Client shall reimburse Photographer for pre-approved out-of-pocket expenses (such as approved travel, permits, or
+        third-party expenses) supported by itemized receipts.
+      </p>
+    </section>
 
-    <h2>4. Compensation & Payment Schedule</h2>
-    <ul>
-      <li><strong>Fees & Estimates:</strong> Project pricing, package rates, or SOW terms apply as agreed before work starts (for example, a $165.00 HDR Photo Package or custom SOW pricing).</li>
-      <li><strong>Deposit & Balance:</strong> Unless stated otherwise in an SOW, a 30% non-refundable deposit is due within five (5) business days of signing to lock in dates and production time. Any remaining balance is due on delivery of final deliverables (or within 30 days of invoice where an SOW specifies net terms).</li>
-      <li><strong>Late Payments:</strong> Past-due balances (more than 10 days late on standard deliverables, or past due under an SOW) may accrue interest at 1.5% per month or the highest rate allowed by Colorado law, whichever is less.</li>
-      <li><strong>Approved Expenses:</strong> Pre-approved out-of-pocket costs (such as approved mileage/travel, permits, or third-party fees) are reimbursed per the agreed terms against itemized receipts.</li>
-    </ul>
+    <section id="timeline" class="term-section">
+      <h2>5. Timeline, Delivery & Revisions</h2>
+      <h3>5.1 Shoot & Project Dates</h3>
+      <p>
+        Production dates and milestones shall be scheduled by mutual agreement (or set forth in the applicable SOW),
+        subject to adjustment for weather, location access, or written schedule changes.
+      </p>
+      <h3>5.2 Delivery Schedule</h3>
+      <p>
+        Photographer shall deliver final files via a digital transfer/download link within the agreed turnaround period
+        (such as ten (10) business days after the shoot for primary photos or five (5) business days for drone stills, unless otherwise stated).
+      </p>
+      <h3>5.3 Revision Rights</h3>
+      <p>
+        Client is entitled to up to two (2) rounds of minor revisions (such as basic color/exposure adjustments, cropping,
+        or minor edits) at no additional charge when requested in writing within five (5) business days of delivery.
+      </p>
+      <h3>5.4 Additional Revisions</h3>
+      <p>
+        Revisions beyond the included rounds or outside the agreed scope shall be billed at $30.00 per hour or under a written change order.
+      </p>
+    </section>
 
-    <h2>5. Timeline, Delivery & Revisions</h2>
-    <ul>
-      <li><strong>Shoot & Project Dates:</strong> Session dates and project milestones are scheduled by mutual agreement (or set in the SOW) and may shift if weather, access issues, or written schedule changes occur.</li>
-      <li><strong>Delivery Timing:</strong> Standard deliverables are sent via a digital download/transfer link within the agreed turnaround window (such as within ten (10) business days after the shoot for primary photos, or five (5) business days for drone stills, unless another timeline is stated).</li>
-      <li><strong>Included Revisions:</strong> Unless an SOW states otherwise, up to two (2) rounds of minor adjustments (such as basic color/exposure tweaks, cropping, or minor text/trim edits) are included if requested in writing within five (5) business days of delivery.</li>
-      <li><strong>Extra Revisions & Scope Changes:</strong> Additional revision rounds or changes to project scope/schedule are billed at $30.00/hour or via a written amendment signed by both Parties.</li>
-    </ul>
+    <section id="ip" class="term-section">
+      <h2>6. Intellectual Property & Licensing</h2>
+      <h3>6.1 Ownership</h3>
+      <p>
+        Each Party retains ownership of its pre-existing materials and brand assets. Photographer retains underlying
+        copyright and creative rights in captured media and work-product until full payment is received.
+      </p>
+      <h3>6.2 License to Client</h3>
+      <p>
+        Upon full payment of all amounts due, Photographer grants Client a non-exclusive, worldwide, perpetual,
+        royalty-free license to use, reproduce, display, and distribute the delivered work for the agreed project/business purpose.
+      </p>
+      <h3>6.3 Photographer’s Portfolio Rights</h3>
+      <p>
+        Photographer may display completed work in portfolios, websites, social media, and promotional materials,
+        provided Client’s confidential or non-public business information is not disclosed.
+      </p>
+      <h3>6.4 Third-Party Materials</h3>
+      <p>
+        Any third-party licensed assets (such as music, stock media, or fonts) included in deliverables are subject to
+        their respective license terms, which shall be disclosed to Client.
+      </p>
+    </section>
 
-    <h2>6. Intellectual Property & Licensing</h2>
-    <ul>
-      <li><strong>Ownership & Pre-Existing IP:</strong> Each Party keeps ownership of its pre-existing materials and brand assets. Provider retains underlying copyright and creative rights in original captured media/work-product until full payment is received.</li>
-      <li><strong>Client License After Full Payment:</strong> Once all fees for the project or SOW are paid in full, Client receives a non-exclusive, worldwide, perpetual, royalty-free license to use, display, reproduce, and share the final delivered work for its business/marketing purpose.</li>
-      <li><strong>Portfolio & Promotion Rights:</strong> Provider may showcase completed work (including aerial/drone or campaign samples) in Provider’s portfolio, website, and social media, as long as Client’s confidential or non-public business information is protected.</li>
-      <li><strong>Third-Party Assets:</strong> If licensed music, stock media, fonts, or third-party elements are used, applicable license terms and any usage limits will be shared with Client.</li>
-    </ul>
+    <section id="client-responsibilities" class="term-section">
+      <h2>7. Client Responsibilities</h2>
+      <ul>
+        <li>Provide clear creative direction, brand guidelines, schedules, and required materials in advance (ideally at least 48 hours prior to a shoot);</li>
+        <li>Secure and provide necessary property access, permits, permissions, or model/talent releases for the shoot location and subjects;</li>
+        <li>Designate a point of contact available to approve framing/direction and provide timely feedback.</li>
+      </ul>
+    </section>
 
-    <h2>7. Client Responsibilities</h2>
-    <ul>
-      <li><strong>Clear Direction & Assets:</strong> Share project goals, brand guidelines, shot lists, and required assets on time (ideally at least 48 hours before a shoot).</li>
-      <li><strong>Access, Permissions & Releases:</strong> Make sure the location, property, subjects, or talent are cleared for filming/photography, with any needed property/model releases or permits arranged.</li>
-      <li><strong>Point of Contact:</strong> Have an authorized decision-maker available (on-site or reachable) to approve framing/direction and give timely feedback.</li>
-    </ul>
+    <section id="confidentiality" class="term-section">
+      <h2>8. Confidentiality</h2>
+      <h3>8.1 Definition</h3>
+      <p>
+        “Confidential Information” means non-public business, financial, technical, client, or project information disclosed
+        by one Party to the other in connection with this Agreement.
+      </p>
+      <h3>8.2 Obligations</h3>
+      <p>
+        Each Party shall protect Confidential Information using at least reasonable care, use it solely to perform under
+        this Agreement, and disclose it only to personnel or contractors with a need to know who are bound by confidentiality obligations.
+      </p>
+      <h3>8.3 Exclusions, Return/Destruction & Remedies</h3>
+      <p>
+        Confidential Information excludes information that is publicly available without breach, known prior to disclosure,
+        independently developed, or required to be disclosed by law. Upon written request or termination, confidential
+        materials shall be returned or destroyed, and breaches may be subject to legal or equitable remedies.
+      </p>
+    </section>
 
-    <h2>8. Confidentiality</h2>
-    <ul>
-      <li><strong>What Counts as Confidential:</strong> Non-public business plans, pricing, client lists, financial info, marketing strategies, creative concepts, login/account info, and unreleased project details shared by either Party.</li>
-      <li><strong>How Both Sides Protect It:</strong> Both Parties agree to keep confidential information private, use it only for the project/purpose, protect it with reasonable care, and only share it with team members or contractors who need it and are bound by similar confidentiality rules.</li>
-      <li><strong>Exceptions & Return/Destruction:</strong> Confidentiality does not cover info that is already public, independently developed, or legally required to be disclosed (with prompt notice when allowed by law). Upon written request or end of engagement, confidential materials are returned or destroyed, and a breach may entitle the harmed Party to seek legal or equitable/injunctive relief.</li>
-    </ul>
+    <section id="liability" class="term-section">
+      <h2>9. Limitation of Liability & Indemnification</h2>
+      <h3>9.1 Limitation of Liability</h3>
+      <p>
+        Except for breaches of Section 8 (Confidentiality) or willful misconduct, neither Party shall be liable for
+        indirect or consequential damages, and total aggregate liability shall not exceed total fees paid under this Agreement.
+      </p>
+      <h3>9.2 Indemnification</h3>
+      <ul>
+        <li>Client shall indemnify, defend, and hold harmless Photographer from third-party claims arising from Client’s misuse of deliverables, Client-supplied materials, lack of required permissions/releases, or breach of this Agreement.</li>
+        <li>Photographer shall indemnify, defend, and hold harmless Client from third-party claims alleging Photographer’s original deliverables infringe a valid copyright or intellectual property right, subject to prompt written notice and cooperation.</li>
+      </ul>
+    </section>
 
-    <h2>9. Limitation of Liability & Indemnification</h2>
-    <ul>
-      <li><strong>Liability Cap:</strong> Except for confidentiality breaches or willful misconduct, neither Party is liable for indirect or consequential damages, and total liability is capped at the total fees paid under the agreement/SOW (or as specified in a governing SOW).</li>
-      <li><strong>Client Indemnification:</strong> Client agrees to indemnify and hold Provider harmless from third-party claims caused by Client’s misuse of deliverables, inaccurate/unlawful materials supplied by Client, lack of required permissions/releases, or breach of this Agreement.</li>
-      <li><strong>Provider Indemnification:</strong> Provider agrees to indemnify and hold Client harmless from third-party claims alleging Provider’s original deliverables infringe a valid copyright or IP right, provided Client gives prompt written notice and reasonable cooperation.</li>
-    </ul>
+    <section id="cancellation" class="term-section">
+      <h2>10. Cancellation, Rescheduling & Termination</h2>
+      <h3>10.1 Cancellation by Client</h3>
+      <ul>
+        <li>More than ten (10) business days before the scheduled shoot: Client may cancel per the deposit/cancellation terms stated in the booking/SOW.</li>
+        <li>Within ten (10) business days of the scheduled shoot: Deposit is forfeited and a cancellation fee (such as 50% of the remaining balance if specified) may apply.</li>
+      </ul>
+      <h3>10.2 Rescheduling</h3>
+      <p>
+        Either Party may request a reschedule with at least five (5) business days’ written notice; moving dates outside
+        the original window may require updated availability or a new deposit.
+      </p>
+      <h3>10.3 Termination for Cause</h3>
+      <p>
+        Either Party may terminate upon written notice if the other Party materially breaches this Agreement and fails to
+        cure within seven (7) days after receiving written notice.
+      </p>
+      <h3>10.4 Effect of Termination</h3>
+      <p>
+        Upon termination, Client shall pay for all completed work and approved expenses incurred through the termination date.
+      </p>
+    </section>
 
-    <h2>10. Cancellation, Rescheduling & Termination</h2>
-    <ul>
-      <li><strong>Cancellation:</strong> Canceling more than ten (10) business days before a scheduled shoot/start date allows retaining or transferring per agreement terms; canceling within ten (10) business days may forfeit the deposit and incur a cancellation fee (such as 50% of the remaining balance if specified).</li>
-      <li><strong>Rescheduling:</strong> Either Party may request a new date with at least five (5) business days’ written notice; rescheduling outside the original window may require updated dates or a new deposit.</li>
-      <li><strong>Termination for Cause:</strong> Either Party may terminate in writing if the other Party materially breaches this Agreement and does not fix it within seven (7) days after written notice.</li>
-      <li><strong>Upon Termination:</strong> Client pays for completed work and approved expenses up to the termination date, and any non-refundable deposit/liquidated damages rules apply as stated.</li>
-    </ul>
+    <section id="governing-law" class="term-section">
+      <h2>11. Governing Law, Dispute Resolution & Miscellaneous</h2>
+      <h3>11.1 Governing Law</h3>
+      <p>
+        This Agreement is governed by the laws of the State of Colorado, without regard to conflict-of-law principles.
+      </p>
+      <h3>11.2 Dispute Resolution</h3>
+      <p>
+        The Parties agree to attempt good-faith mediation first (such as through the Colorado Mediation Center in Denver County),
+        and if unresolved within thirty (30) days, submit disputes to binding arbitration under AAA Commercial Arbitration Rules in Denver, Colorado.
+      </p>
+      <h3>11.3 Severability, Amendments, Assignment & Notices</h3>
+      <ul>
+        <li><strong>Severability:</strong> Unenforceable provisions do not affect the validity of remaining provisions.</li>
+        <li><strong>Amendments:</strong> Modifications must be in writing and signed by both Parties.</li>
+        <li><strong>Assignment:</strong> Neither Party may assign without prior written consent, except to a successor in a merger or sale of substantially all assets.</li>
+        <li><strong>Notices:</strong> Written notices may be sent to <strong>matthew@mxmarketmedia.com</strong> (for Photographer) and to the respective Party’s address/contact on file.</li>
+      </ul>
+    </section>
 
-    <h2>11. Governing Law, Dispute Resolution & Miscellaneous</h2>
-    <ul>
-      <li><strong>Governing Law:</strong> Governed by the laws of the State of Colorado, without regard to conflict-of-law rules.</li>
-      <li><strong>Dispute Resolution:</strong> The Parties agree to try good-faith mediation first (such as through the Colorado Mediation Center in Denver County), and if unresolved within thirty (30) days, resolve disputes through binding arbitration under AAA Commercial Arbitration Rules in Denver, Colorado.</li>
-      <li><strong>Severability, Amendments & Assignment:</strong> If any clause is found unenforceable, the rest still applies. Changes must be in writing and signed by both Parties. Neither Party may assign the Agreement without written consent except to a successor in a merger or sale of substantially all assets.</li>
-      <li><strong>Notices:</strong> Official notices must be in writing and sent by email to <strong>matthew@mxmarketmedia.com</strong> (for Provider) and/or by certified mail, courier, or hand delivery to the listed addresses.</li>
-    </ul>
-
-    <h2>12. Entire Agreement & Signatures</h2>
-    <p>
-      This Agreement (together with any signed SOW or written schedule) is the complete agreement between the Parties
-      and replaces prior informal discussions or understandings on the same subject.
-    </p>
-
-    <div class="sig-grid">
-      <div class="sig-box">
-        <strong>Provider: MxMarket Media LLC</strong><br />
-        Name: Matthew Fudala<br />
-        Title: Owner<br /><br />
-        Signature: ___________________________<br />
-        Date: _______________________________
+    <section id="entire-agreement" class="term-section">
+      <h2>12. Entire Agreement & Signatures</h2>
+      <p>
+        This Agreement, together with any referenced schedules or Statements of Work, constitutes the entire agreement
+        between the Parties and supersedes prior oral or written discussions on the subject matter.
+      </p>
+      <div class="sig-grid">
+        <div class="sig-card">
+          <strong>Photographer: MxMarket Media LLC</strong><br />
+          Name: Matthew Fudala<br />
+          Title: Owner<br />
+          Email: matthew@mxmarketmedia.com<br /><br />
+          Signature: ___________________________<br />
+          Date: _______________________________
+        </div>
+        <div class="sig-card">
+          <strong>Client: [Client Legal Name]</strong><br />
+          Name: [Client Representative Name]<br />
+          Title: [Client Representative Title]<br />
+          Email: [Client Email]<br /><br />
+          Signature: ___________________________<br />
+          Date: _______________________________
+        </div>
       </div>
-      <div class="sig-box">
-        <strong>Client: [Client Legal Name]</strong><br />
-        Name: [Client Representative Name]<br />
-        Title: [Client Representative Title]<br /><br />
-        Signature: ___________________________<br />
-        Date: _______________________________
-      </div>
-    </div>
-  </article>
+    </section>
+  </main>
 </body>
 </html>
