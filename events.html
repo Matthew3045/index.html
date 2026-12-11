@@ -12,6 +12,103 @@
   <meta property="og:type" content="website" />
 
   <link rel="stylesheet" href="style.css?v=8" />
+  <style>
+    .ba-slider {
+      position: relative;
+      height: 280px;
+      border-radius: 16px;
+      overflow: hidden;
+      user-select: none;
+      touch-action: pan-y;
+      background: #111;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .ba-slider img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      pointer-events: none;
+      display: block;
+    }
+    .ba-slider .ba-after {
+      clip-path: inset(0 50% 0 0);
+    }
+    .ba-slider .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: var(--accent-gold, #d4af37);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+      pointer-events: none;
+      transform: translateX(-50%);
+    }
+    .ba-slider .ba-knob {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--accent-gold, #d4af37);
+      color: #000;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.6);
+      pointer-events: none;
+    }
+    .ba-slider input[type="range"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      opacity: 0;
+      cursor: ew-resize;
+      z-index: 3;
+    }
+    .ba-badge {
+      position: absolute;
+      top: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(0, 0, 0, 0.68);
+      color: #fff;
+      pointer-events: none;
+      z-index: 2;
+    }
+    .ba-badge-before { right: 12px; }
+    .ba-badge-after { left: 12px; color: var(--accent-gold, #d4af37); }
+    .ba-expand-btn {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      z-index: 4;
+      background: rgba(0, 0, 0, 0.75);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ba-expand-btn:hover {
+      border-color: var(--accent-gold, #d4af37);
+      color: var(--accent-gold, #d4af37);
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -51,7 +148,18 @@
   <section class="content-section">
     <h2 class="section-title">Recent Event Highlights</h2>
     <div class="gallery-grid">
-      <div class="gallery-card"><img src="images/events-1.jpg" loading="lazy" decoding="async" alt="Event Coverage 1" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?w=800';" /></div>
+      <!-- Interactive Before/After Slider -->
+      <div class="ba-slider" data-ba-slider>
+        <img src="images/events-1-raw.jpg" alt="Raw unedited event photo" onerror="this.onerror=null; this.src='images/events-1.jpg';" />
+        <img src="images/events-1.jpg" class="ba-after" alt="Edited event highlight photo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1511578314322-379afb476865?w=800';" />
+        <span class="ba-badge ba-badge-after">Edited</span>
+        <span class="ba-badge ba-badge-before">Raw</span>
+        <div class="ba-divider"></div>
+        <div class="ba-knob">↔</div>
+        <input type="range" min="0" max="100" value="50" aria-label="Slide to compare raw and edited event photo" />
+        <button type="button" class="ba-expand-btn" data-full-src="images/events-1.jpg">⛶ Fullscreen</button>
+      </div>
+
       <div class="gallery-card"><img src="images/events-2.jpg" loading="lazy" decoding="async" alt="Event Coverage 2" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800';" /></div>
       <div class="gallery-card"><img src="images/events-3.jpg" loading="lazy" decoding="async" alt="Event Coverage 3" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800';" /></div>
       <div class="gallery-card"><img src="images/events-4.jpg" loading="lazy" decoding="async" alt="Event Coverage 4" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800';" /></div>
@@ -179,6 +287,24 @@
     })();
 
     document.addEventListener('DOMContentLoaded', () => {
+      // Before/After Slider Logic
+      document.querySelectorAll('[data-ba-slider]').forEach(slider => {
+        const range = slider.querySelector('input[type="range"]');
+        const afterImg = slider.querySelector('.ba-after');
+        const divider = slider.querySelector('.ba-divider');
+        const knob = slider.querySelector('.ba-knob');
+
+        const update = (val) => {
+          afterImg.style.clipPath = `inset(0 ${100 - val}% 0 0)`;
+          divider.style.left = val + '%';
+          knob.style.left = val + '%';
+        };
+
+        range.addEventListener('input', (e) => update(e.target.value));
+        update(range.value);
+      });
+
+      // Dropdown Menus
       document.querySelectorAll('.dropdown').forEach(dropdown => {
         dropdown.addEventListener('click', (e) => {
           document.querySelectorAll('.dropdown').forEach(other => {
@@ -192,20 +318,35 @@
         document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
       });
 
+      // Lightbox Logic (includes slider fullscreen button + all gallery cards)
       const lightbox = document.getElementById('lightbox');
       const lightboxImg = document.getElementById('lightbox-img');
+      const gallerySources = [];
+
+      document.querySelectorAll('.ba-expand-btn').forEach(expandBtn => {
+        const src = expandBtn.getAttribute('data-full-src');
+        const idx = gallerySources.push(src) - 1;
+        expandBtn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          currentIndex = idx;
+          lightboxImg.src = gallerySources[currentIndex];
+          lightbox.classList.add('active');
+        });
+      });
+
       const images = document.querySelectorAll('.gallery-card img');
       let currentIndex = 0;
 
-      if (lightbox && lightboxImg && images.length > 0) {
-        images.forEach((img, index) => {
-          img.addEventListener('click', () => {
-            currentIndex = index;
-            lightboxImg.src = images[currentIndex].src;
-            lightbox.classList.add('active');
-          });
+      images.forEach((img) => {
+        const idx = gallerySources.push(img.src) - 1;
+        img.addEventListener('click', () => {
+          currentIndex = idx;
+          lightboxImg.src = gallerySources[currentIndex];
+          lightbox.classList.add('active');
         });
+      });
 
+      if (lightbox && lightboxImg && gallerySources.length > 0) {
         const closeBtn = document.querySelector('.close-lightbox');
         const prevBtn = document.querySelector('.lightbox-prev');
         const nextBtn = document.querySelector('.lightbox-next');
@@ -213,14 +354,14 @@
         if (closeBtn) closeBtn.addEventListener('click', () => lightbox.classList.remove('active'));
         if (prevBtn) {
           prevBtn.addEventListener('click', () => {
-            currentIndex = (currentIndex > 0) ? currentIndex - 1 : images.length - 1;
-            lightboxImg.src = images[currentIndex].src;
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : gallerySources.length - 1;
+            lightboxImg.src = gallerySources[currentIndex];
           });
         }
         if (nextBtn) {
           nextBtn.addEventListener('click', () => {
-            currentIndex = (currentIndex < images.length - 1) ? currentIndex + 1 : 0;
-            lightboxImg.src = images[currentIndex].src;
+            currentIndex = (currentIndex < gallerySources.length - 1) ? currentIndex + 1 : 0;
+            lightboxImg.src = gallerySources[currentIndex];
           });
         }
 
@@ -236,6 +377,7 @@
         });
       }
 
+      // Highlight Active Tab
       const currentPath = window.location.pathname.split("/").pop() || 'index.html';
       document.querySelectorAll('nav a').forEach(link => {
         if (link.getAttribute('href') === currentPath) link.classList.add('active-link');
