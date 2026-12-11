@@ -4,16 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Real Estate Photography & 4K Drone Tours | Denver Metro | Mx Market Media</title>
+  <meta name="description" content="Real estate photography, 4K video tours, and drone aerials for agents in Denver, Northglenn, Westminster, and Thornton. Fast turnaround so listings go live sooner." />
+  <link rel="canonical" href="https://mxmarketmedia.com/real-estate.html" />
+  <meta property="og:title" content="Real Estate Photography & 4K Drone Tours | Mx Market Media" />
+  <meta property="og:description" content="HDR photography, 4K walkthrough video tours, and drone aerials tailored for real estate agents." />
+  <meta property="og:url" content="https://mxmarketmedia.com/real-estate.html" />
+  <meta property="og:type" content="website" />
 
-  <link rel="stylesheet" href="style.css?v=7" />
+  <link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
   <header>
     <a href="index.html">
       <img src="images/logo.png" alt="Mx Market Media" class="site-logo" onerror="this.onerror=null; this.src='images/logo.webp';" />
     </a>
-       <nav>
-      <a href="index.html" class="active">Home</a>
+    <nav>
+      <a href="index.html">Home</a>
       
       <div class="dropdown" id="servicesDropdown">
         <span class="dropbtn">Services ▾</span>
@@ -34,7 +40,6 @@
         </div>
       </div>
     </nav>
-
   </header>
 
   <section class="page-hero">
@@ -47,39 +52,34 @@
     <h2 class="section-title">Recent Real Estate Shoots</h2>
     <div class="gallery-grid">
       <!-- Interactive Real Estate Slider -->
-<div class="slider-wrapper" style="height: 280px; border-radius: 16px; overflow: hidden; position: relative;">
-  <img src="images/real-estate-1-raw.jpg" class="slider-img-layer" alt="Raw" />
-  <img src="images/real-estate-1.jpg" class="slider-img-layer slider-img-top" id="reSliderTop" alt="Edited" />
-  <input type="range" class="slider-input" min="0" max="100" value="50" oninput="updateReSlider(this.value)" />
-  <div class="slider-handle" id="reSliderHandle"></div>
-</div>
-<script>
-  function updateReSlider(val) {
-    document.getElementById('reSliderTop').style.width = val + '%';
-    document.getElementById('reSliderHandle').style.left = val + '%';
-  }
-</script>
-      <div class="gallery-card"><img src="images/real-estate-2.jpg" alt="Real Estate Shoot 2" onerror="this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800'" /></div>
-      <div class="gallery-card"><img src="images/real-estate-3.jpg" alt="Real Estate Shoot 3" onerror="this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800'" /></div>
-      <div class="gallery-card"><img src="images/real-estate-4.jpg" alt="Real Estate Shoot 4" onerror="this.src='https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800'" /></div>
-      <div class="gallery-card"><img src="images/real-estate-5.jpg" alt="Real Estate Shoot 5" onerror="this.src='https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800'" /></div>
-      <div class="gallery-card"><img src="images/real-estate-6.jpg" alt="Real Estate Shoot 6" onerror="this.src='https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800'" /></div>
+      <div class="slider-wrapper" style="height: 280px; border-radius: 16px; overflow: hidden; position: relative;">
+        <img src="images/real-estate-1-raw.jpg" class="slider-img-layer" alt="Raw listing photo before editing" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800';" />
+        <img src="images/real-estate-1.jpg" class="slider-img-layer slider-img-top" id="reSliderTop" alt="Edited HDR listing photo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800';" />
+        <input type="range" class="slider-input" min="0" max="100" value="50" aria-label="Compare raw and edited real estate photo" oninput="updateReSlider(this.value)" />
+        <div class="slider-handle" id="reSliderHandle"></div>
+      </div>
+
+      <div class="gallery-card"><img src="images/real-estate-2.jpg" alt="Real Estate Shoot 2" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800';" /></div>
+      <div class="gallery-card"><img src="images/real-estate-3.jpg" alt="Real Estate Shoot 3" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800';" /></div>
+      <div class="gallery-card"><img src="images/real-estate-4.jpg" alt="Real Estate Shoot 4" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=800';" /></div>
+      <div class="gallery-card"><img src="images/real-estate-5.jpg" alt="Real Estate Shoot 5" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=800';" /></div>
+      <div class="gallery-card"><img src="images/real-estate-6.jpg" alt="Real Estate Shoot 6" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=800';" /></div>
     </div>
   </section>
 
   <!-- Hidden Lightbox Structure -->
   <div id="lightbox" class="lightbox">
-    <span class="close-lightbox">&times;</span>
-    <button class="lightbox-prev">&#10094;</button>
-    <img class="lightbox-img" id="lightbox-img" src="" alt="Gallery Fullscreen">
-    <button class="lightbox-next">&#10095;</button>
+    <span class="close-lightbox" aria-label="Close lightbox">×</span>
+    <button type="button" class="lightbox-prev" aria-label="Previous photo">❮</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Gallery Fullscreen" />
+    <button type="button" class="lightbox-next" aria-label="Next photo">❯</button>
   </div>
 
   <section class="content-section" style="padding-top: 0;">
     <div class="info-card">
       <h3>Packages & Standard Pricing</h3>
       <p style="color: var(--text-muted); margin-bottom: 10px;">• <strong>Standard Listing Photography</strong>: $165 (Includes 15 High-Dynamic Range photos).</p>
-      <p style="color: var(--text-muted); margin-bottom: 10px;">• <strong>Drone Aerial Add on</strong>: +$80 (Includes aerial photo & video passes).</p>
+      <p style="color: var(--text-muted); margin-bottom: 10px;">• <strong>Drone Aerial Add-On</strong>: +$80 (Includes aerial photo & video passes).</p>
       <p style="color: var(--text-muted);">• <strong>4K Cinematic Video Tour</strong>: +$100 (Full interior & exterior walkthrough edit).</p>
     </div>
   </section>
@@ -87,11 +87,11 @@
   <section id="booking" class="booking-section">
     <div class="form-container">
       <h2 style="text-align: center; margin-bottom: 25px; color: #FFF;">Book Real Estate Media</h2>
-     <form action="https://formspree.io/f/mkodbawg" method="POST">
+      <form action="https://formspree.io/f/mkodbawg" method="POST">
         <div class="form-group">
           <label for="service">Select Service</label>
           <select id="service" name="service" required>
-            <option value="Real Estate">Real Estate Media</option>
+            <option value="Real Estate" selected>Real Estate Media</option>
             <option value="Automotive">Automotive Media</option>
             <option value="Event Coverage">Event Coverage</option>
             <option value="Commercial Marketing">Commercial / Brand</option>
@@ -116,26 +116,62 @@
 
   <footer>
     <div class="footer-grid">
-      <div class="footer-col"><h4>Mx Market Media LLC</h4><p>Denver, CO</p></div>
-      <div class="footer-col"><h4>Services</h4><a href="real-estate.html">Real Estate</a><a href="automotive.html">Automotive</a><a href="events.html">Events</a><a href="marketing.html">Marketing</a></div>
+      <div class="footer-col">
+        <h4>MxMarket Media LLC</h4>
+        <p>High-end commercial media and direct-response production agency based in Northglenn, CO.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="real-estate.html">Real Estate</a>
+        <a href="automotive.html">Automotive</a>
+        <a href="events.html">Events</a>
+        <a href="marketing.html">Marketing</a>
+      </div>
       <div class="footer-col">
         <h4>Contact & Booking</h4>
-        <a href="mailto:MatthewFudala10623@gmail.com">Email: MatthewFudala10623@gmail.com</a>
-        <a href="tel:7207459644">Phone: (720) 745-9644</a>
+        <a href="mailto:matthew@mxmarketmedia.com">Email: matthew@mxmarketmedia.com</a>
+        <a href="tel:+17207459644">Phone: +1 (720) 745-9644</a>
         <a href="#booking" style="color: var(--accent-gold) !important; font-weight: 600; margin-top: 5px;">Book A Shoot ➔</a>
       </div>
     </div>
-    <div class="footer-bottom">&copy; 2026 Mx Market Media.</div>
+    <div class="footer-bottom">© 2026 MxMarket Media LLC • Northglenn, CO. All rights reserved.</div>
   </footer>
 
+  <!-- Floating Booking Icon -->
+  <div class="floating-booking-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matthewfudala10623/booking'}); return false;">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+      <line x1="16" y1="2" x2="16" y2="6"></line>
+      <line x1="8" y1="2" x2="8" y2="6"></line>
+      <line x1="3" y1="10" x2="21" y2="10"></line>
+    </svg>
+  </div>
+
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+
   <script>
+    function updateReSlider(val) {
+      const topImg = document.getElementById('reSliderTop');
+      const handle = document.getElementById('reSliderHandle');
+      if (topImg) topImg.style.width = val + '%';
+      if (handle) handle.style.left = val + '%';
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
-      // Dropdown logic
-      const drop = document.getElementById('servicesDropdown');
-      if (drop) {
-        drop.addEventListener('click', (e) => { drop.classList.toggle('active'); e.stopPropagation(); });
-        document.addEventListener('click', () => drop.classList.remove('active'));
-      }
+      // Mobile & desktop dropdown toggle for Services and Company menus
+      document.querySelectorAll('.dropdown').forEach(dropdown => {
+        dropdown.addEventListener('click', (e) => {
+          document.querySelectorAll('.dropdown').forEach(other => {
+            if (other !== dropdown) other.classList.remove('active');
+          });
+          dropdown.classList.toggle('active');
+          e.stopPropagation();
+        });
+      });
+      document.addEventListener('click', () => {
+        document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+      });
 
       // Lightbox Logic
       const lightbox = document.getElementById('lightbox');
@@ -143,7 +179,7 @@
       const images = document.querySelectorAll('.gallery-card img');
       let currentIndex = 0;
 
-      if(lightbox && images.length > 0) {
+      if (lightbox && lightboxImg && images.length > 0) {
         images.forEach((img, index) => {
           img.addEventListener('click', () => {
             currentIndex = index;
@@ -156,17 +192,21 @@
         const prevBtn = document.querySelector('.lightbox-prev');
         const nextBtn = document.querySelector('.lightbox-next');
 
-        closeBtn.addEventListener('click', () => lightbox.classList.remove('active'));
-        
-        prevBtn.addEventListener('click', () => {
-          currentIndex = (currentIndex > 0) ? currentIndex - 1 : images.length - 1;
-          lightboxImg.src = images[currentIndex].src;
-        });
-        
-        nextBtn.addEventListener('click', () => {
-          currentIndex = (currentIndex < images.length - 1) ? currentIndex + 1 : 0;
-          lightboxImg.src = images[currentIndex].src;
-        });
+        if (closeBtn) closeBtn.addEventListener('click', () => lightbox.classList.remove('active'));
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex > 0) ? currentIndex - 1 : images.length - 1;
+            lightboxImg.src = images[currentIndex].src;
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex < images.length - 1) ? currentIndex + 1 : 0;
+            lightboxImg.src = images[currentIndex].src;
+          });
+        }
 
         // Close when clicking outside image
         lightbox.addEventListener('click', (e) => {
@@ -177,29 +217,11 @@
         document.addEventListener('keydown', (e) => {
           if (!lightbox.classList.contains('active')) return;
           if (e.key === 'Escape') lightbox.classList.remove('active');
-          if (e.key === 'ArrowLeft') prevBtn.click();
-          if (e.key === 'ArrowRight') nextBtn.click();
+          if (e.key === 'ArrowLeft' && prevBtn) prevBtn.click();
+          if (e.key === 'ArrowRight' && nextBtn) nextBtn.click();
         });
       }
-    });
-  </script>
 
-
-<!-- Floating Booking Icon -->
-  <div class="floating-booking-btn" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/matthewfudala10623/booking'}); return false;">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-      <line x1="16" y1="2" x2="16" y2="6"></line>
-      <line x1="8" y1="2" x2="8" y2="6"></line>
-      <line x1="3" y1="10" x2="21" y2="10"></line>
-    </svg>
-  </div>
-
-  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
-  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
       // Highlight Active Tab
       const currentPath = window.location.pathname.split("/").pop() || 'index.html';
       document.querySelectorAll('nav a').forEach(link => {
@@ -207,7 +229,6 @@
       });
     });
   </script>
-
   
 </body>
 </html>
