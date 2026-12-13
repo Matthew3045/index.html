@@ -583,10 +583,13 @@
   @media (min-width:880px){.gear-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
   .gear-card .gear-why{margin-top:8px;color:var(--muted);font-size:.95rem;line-height:1.6}
 
-  .founder-head{display:flex;align-items:center;gap:16px}
-  .founder-head .h2{margin-top:6px}
-  .avatar{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;border:1px solid var(--line-acc);box-shadow:0 0 0 4px rgba(212,175,55,.08)}
-  @media (min-width:980px){.avatar{width:92px;height:92px}}
+  /* Founder portrait (About): square, gold hairline frame with an offset echo */
+  .about-img.founder{aspect-ratio:1/1;width:calc(100% - 14px);max-width:460px;justify-self:center;overflow:visible;border:0;box-shadow:none;background:none}
+  .about-img.founder::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--line-acc);border-radius:var(--r-lg);pointer-events:none}
+  .about-img.founder img{position:relative;border-radius:var(--r-lg);border:1px solid var(--line-acc);box-shadow:var(--shadow-lg),0 0 40px rgba(212,175,55,.10)}
+  .about-img.founder figcaption{display:flex;flex-direction:column;gap:2px;left:14px;right:auto;bottom:14px;color:var(--muted)}
+  .about-img.founder figcaption b{font-family:var(--serif);font-size:1.12rem;font-weight:600;color:var(--text)}
+  @media (max-width:899px){.about-img.founder{max-width:330px}}
 
   /* Gallery sizes: 6 photos = 3 across on computers, 9 photos = big one + two rows of 4 */
   @media (max-width:759px){.mosaic.n6 .tile:first-child{grid-column:auto;aspect-ratio:1/1}}
@@ -656,10 +659,18 @@
       <div class="sec-head rv">
         <p class="eyebrow">Recent work</p>
         <h2 class="h2" id="work-title">Made to <em>stop the scroll.</em></h2>
-        <p class="lede">Product, food, and people, shot to sell. Tap the photo to view it full screen.</p>
+        <p class="lede">Food, drinks, and people, shot to sell. Tap any photo to view it full screen.</p>
       </div>
-      <div class="mosaic one n1 rv">
-        <button type="button" class="tile" data-lb="g-marketing" data-full="images/portfolio2.jpg" aria-label="View full screen: Cocktail product shot on a restaurant table"><img src="images/portfolio2.jpg" srcset="images/web/portfolio2-800.jpg 800w, images/web/portfolio2-1400.jpg 1400w, images/portfolio2.jpg 2528w" sizes="(min-width: 760px) 25vw, 50vw" alt="Cocktail product shot on a restaurant table" width="600" height="600" loading="lazy" decoding="async" /></button>
+      <div class="mosaic n9 rv">
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-1.jpg" aria-label="View full screen: Pistachio-crusted pork chop plated in front of the chef and the wood-fired oven"><img src="images/restaurant-1.jpg" srcset="images/web/restaurant-1-800.jpg 800w, images/web/restaurant-1-1400.jpg 1400w, images/restaurant-1.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Pistachio-crusted pork chop plated in front of the chef and the wood-fired oven" width="600" height="600" loading="lazy" decoding="async" style="object-position:58% 50%" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-2.jpg" aria-label="View full screen: Bartender straining a pink cocktail into a martini glass"><img src="images/restaurant-2.jpg" srcset="images/web/restaurant-2-800.jpg 800w, images/web/restaurant-2-1400.jpg 1400w, images/restaurant-2.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Bartender straining a pink cocktail into a martini glass" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-3.jpg" aria-label="View full screen: Two guests toasting cocktails at a window table"><img src="images/restaurant-3.jpg" srcset="images/web/restaurant-3-800.jpg 800w, images/web/restaurant-3-1400.jpg 1400w, images/restaurant-3.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Two guests toasting cocktails at a window table" width="600" height="600" loading="lazy" decoding="async" style="object-position:45% 50%" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-4.jpg" aria-label="View full screen: Wood-fired vegetable pizza in front of the oven"><img src="images/restaurant-4.jpg" srcset="images/web/restaurant-4-800.jpg 800w, images/web/restaurant-4-1400.jpg 1400w, images/restaurant-4.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Wood-fired vegetable pizza in front of the oven" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-5.jpg" aria-label="View full screen: Server smiling while carrying a tray of cocktails"><img src="images/restaurant-5.jpg" srcset="images/web/restaurant-5-800.jpg 800w, images/web/restaurant-5-1400.jpg 1400w, images/restaurant-5.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Server smiling while carrying a tray of cocktails" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-6.jpg" aria-label="View full screen: Roast chicken with vegetables in front of the wood-fired oven"><img src="images/restaurant-6.jpg" srcset="images/web/restaurant-6-800.jpg 800w, images/web/restaurant-6-1400.jpg 1400w, images/restaurant-6.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Roast chicken with vegetables in front of the wood-fired oven" width="600" height="600" loading="lazy" decoding="async" style="object-position:60% 50%" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-7.jpg" aria-label="View full screen: Guest laughing with a pink margarita"><img src="images/restaurant-7.jpg" srcset="images/web/restaurant-7-800.jpg 800w, images/web/restaurant-7-1400.jpg 1400w, images/restaurant-7.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Guest laughing with a pink margarita" width="600" height="600" loading="lazy" decoding="async" style="object-position:64% 50%" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-8.jpg" aria-label="View full screen: Cucumber and mint highball cocktail on a white tablecloth"><img src="images/restaurant-8.jpg" srcset="images/web/restaurant-8-800.jpg 800w, images/web/restaurant-8-1400.jpg 1400w, images/restaurant-8.jpg 2528w" sizes="(min-width: 760px) 25vw, 50vw" alt="Cucumber and mint highball cocktail on a white tablecloth" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-marketing" data-full="images/restaurant-9.jpg" aria-label="View full screen: Guest savoring a bite at a window table"><img src="images/restaurant-9.jpg" srcset="images/web/restaurant-9-800.jpg 800w, images/web/restaurant-9-1400.jpg 1400w, images/restaurant-9.jpg 2352w" sizes="(min-width: 760px) 25vw, 50vw" alt="Guest savoring a bite at a window table" width="600" height="600" loading="lazy" decoding="async" style="object-position:35% 50%" /></button>
       </div>
       <div class="reel-slot rv" data-reel="images/reel-marketing.mp4" hidden>
         <div class="gal-head"><h3>Watch a recent reel</h3><p>Tap play. Sound on is best.</p></div>
