@@ -544,7 +544,7 @@
   .mosaic.two{grid-template-columns:minmax(0,1fr)}
   .mosaic.two .tile,.mosaic.two .tile:first-child{grid-column:auto;grid-row:auto;aspect-ratio:3/2}
   @media (min-width:700px){.mosaic.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
   .tile:hover img{transform:scale(1.05)}
   .tile::after{content:"⛶";position:absolute;right:8px;bottom:8px;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:.8rem;background:rgba(11,12,16,.66);color:var(--text)}
 
@@ -582,6 +582,15 @@
   .gear-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
   @media (min-width:880px){.gear-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
   .gear-card .gear-why{margin-top:8px;color:var(--muted);font-size:.95rem;line-height:1.6}
+
+  .founder-head{display:flex;align-items:center;gap:16px}
+  .founder-head .h2{margin-top:6px}
+  .avatar{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;border:1px solid var(--line-acc);box-shadow:0 0 0 4px rgba(212,175,55,.08)}
+  @media (min-width:980px){.avatar{width:92px;height:92px}}
+
+  /* Gallery sizes: 6 photos = 3 across on computers, 9 photos = big one + two rows of 4 */
+  @media (max-width:759px){.mosaic.n6 .tile:first-child{grid-column:auto;aspect-ratio:1/1}}
+  @media (min-width:760px){.mosaic.n6{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
   /* ---------- 404 ---------- */
   .lost-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
@@ -668,12 +677,16 @@
         <video class="reel" controls playsinline preload="metadata"></video>
       </div>
       <div class="gal-head rv"><h3>Recent shoots</h3><p>Tap any photo to view it full screen.</p></div>
-      <div class="mosaic rv">
+      <div class="mosaic n9 rv">
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-7.jpg" aria-label="View full screen: Gray Audi sedan rear wheel against a red-lit wall"><img src="images/automotive-7.jpg" srcset="images/web/automotive-7-800.jpg 800w, images/web/automotive-7-1400.jpg 1400w, images/automotive-7.jpg 1659w" sizes="(min-width: 760px) 25vw, 50vw" alt="Gray Audi sedan rear wheel against a red-lit wall" width="600" height="600" loading="lazy" decoding="async" /></button>
         <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-3.jpg" aria-label="View full screen: Sports car shooting flames at a night car meet"><img src="images/automotive-3.jpg" srcset="images/web/automotive-3-800.jpg 800w, images/web/automotive-3-1400.jpg 1400w, images/automotive-3.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="Sports car shooting flames at a night car meet" width="600" height="600" loading="lazy" decoding="async" /></button>
-        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-2.jpg" aria-label="View full screen: Blue Honda Civic with the hood open at night"><img src="images/automotive-2.jpg" srcset="images/web/automotive-2-800.jpg 800w, images/web/automotive-2-1400.jpg 1400w, images/automotive-2.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="Blue Honda Civic with the hood open at night" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-8.jpg" aria-label="View full screen: Front wheel and red brake caliper of a lowered gray Audi"><img src="images/automotive-8.jpg" srcset="images/web/automotive-8-800.jpg 800w, images/web/automotive-8-1400.jpg 1400w, images/automotive-8.jpg 1660w" sizes="(min-width: 760px) 25vw, 50vw" alt="Front wheel and red brake caliper of a lowered gray Audi" width="600" height="600" loading="lazy" decoding="async" /></button>
         <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-4.jpg" aria-label="View full screen: White Mitsubishi Evolution lit at a night meet"><img src="images/automotive-4.jpg" srcset="images/web/automotive-4-800.jpg 800w, images/web/automotive-4-1400.jpg 1400w, images/automotive-4.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="White Mitsubishi Evolution lit at a night meet" width="600" height="600" loading="lazy" decoding="async" /></button>
-        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-5.jpg" aria-label="View full screen: F-150 feature poster design"><img src="images/automotive-5.jpg" srcset="images/web/automotive-5-800.jpg 800w, images/web/automotive-5-1400.jpg 1400w, images/automotive-5.jpg 1638w" sizes="(min-width: 760px) 25vw, 50vw" alt="F-150 feature poster design" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-9.jpg" aria-label="View full screen: Blacked-out Audi quattro grille close-up"><img src="images/automotive-9.jpg" srcset="images/web/automotive-9-800.jpg 800w, images/web/automotive-9-1400.jpg 1400w, images/automotive-9.jpg 1660w" sizes="(min-width: 760px) 25vw, 50vw" alt="Blacked-out Audi quattro grille close-up" width="600" height="600" loading="lazy" decoding="async" /></button>
         <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-6.jpg" aria-label="View full screen: Blue supercar in a rolling tracking shot"><img src="images/automotive-6.jpg" srcset="images/web/automotive-6-800.jpg 800w, images/web/automotive-6-1400.jpg 1400w, images/automotive-6.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="Blue supercar in a rolling tracking shot" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-2.jpg" aria-label="View full screen: Blue Honda Civic with the hood open at night"><img src="images/automotive-2.jpg" srcset="images/web/automotive-2-800.jpg 800w, images/web/automotive-2-1400.jpg 1400w, images/automotive-2.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="Blue Honda Civic with the hood open at night" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-5.jpg" aria-label="View full screen: F-150 feature poster design"><img src="images/automotive-5.jpg" srcset="images/web/automotive-5-800.jpg 800w, images/web/automotive-5-1400.jpg 1400w, images/automotive-5.jpg 1638w" sizes="(min-width: 760px) 25vw, 50vw" alt="F-150 feature poster design" width="600" height="600" loading="lazy" decoding="async" /></button>
+        <button type="button" class="tile" data-lb="g-automotive" data-full="images/automotive-1.jpg" aria-label="View full screen: Car edited from a raw night exposure"><img src="images/automotive-1.jpg" srcset="images/web/automotive-1-800.jpg 800w, images/web/automotive-1-1400.jpg 1400w, images/automotive-1.jpg 2048w" sizes="(min-width: 760px) 25vw, 50vw" alt="Car edited from a raw night exposure" width="600" height="600" loading="lazy" decoding="async" /></button>
       </div>
     </div>
   </section>

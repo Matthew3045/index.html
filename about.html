@@ -544,7 +544,7 @@
   .mosaic.two{grid-template-columns:minmax(0,1fr)}
   .mosaic.two .tile,.mosaic.two .tile:first-child{grid-column:auto;grid-row:auto;aspect-ratio:3/2}
   @media (min-width:700px){.mosaic.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  .tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
   .tile:hover img{transform:scale(1.05)}
   .tile::after{content:"⛶";position:absolute;right:8px;bottom:8px;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:.8rem;background:rgba(11,12,16,.66);color:var(--text)}
 
@@ -582,6 +582,15 @@
   .gear-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
   @media (min-width:880px){.gear-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
   .gear-card .gear-why{margin-top:8px;color:var(--muted);font-size:.95rem;line-height:1.6}
+
+  .founder-head{display:flex;align-items:center;gap:16px}
+  .founder-head .h2{margin-top:6px}
+  .avatar{flex:none;width:76px;height:76px;border-radius:50%;object-fit:cover;border:1px solid var(--line-acc);box-shadow:0 0 0 4px rgba(212,175,55,.08)}
+  @media (min-width:980px){.avatar{width:92px;height:92px}}
+
+  /* Gallery sizes: 6 photos = 3 across on computers, 9 photos = big one + two rows of 4 */
+  @media (max-width:759px){.mosaic.n6 .tile:first-child{grid-column:auto;aspect-ratio:1/1}}
+  @media (min-width:760px){.mosaic.n6{grid-template-columns:repeat(3,minmax(0,1fr))}}
 
   /* ---------- 404 ---------- */
   .lost-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
@@ -639,13 +648,18 @@
 
   <section class="sec" id="story" aria-labelledby="story-title">
     <div class="wrap about-grid">
-      <figure class="about-img portrait rv">
-        <img src="images/matthew-portrait.jpg" alt="Matthew Fudala, founder of Mx Market Media" width="1200" height="1500" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='images/automotive-3.jpg';this.alt='Sports car shooting flames at a night car meet';this.parentNode.classList.add('no-portrait')" />
-        <figcaption><span class="cap-p">Matthew Fudala · Founder &amp; lead creator</span><span class="cap-f">Shot, edited, and delivered by Matthew</span></figcaption>
+      <figure class="about-img rv">
+        <img src="images/automotive-3.jpg" srcset="images/web/automotive-3-800.jpg 800w, images/web/automotive-3-1400.jpg 1400w, images/automotive-3.jpg 2048w" sizes="(min-width: 1240px) 1200px, 100vw" alt="Sports car shooting flames at a night car meet" width="1400" height="933" loading="lazy" decoding="async" />
+        <figcaption>Shot, edited, and delivered by Matthew</figcaption>
       </figure>
       <div class="about-copy rv">
-        <p class="eyebrow">Meet the founder</p>
-        <h2 class="h2" id="story-title">Zero handoffs. <em>Zero worry.</em></h2>
+        <div class="founder-head">
+          <img class="avatar" src="images/matthew-avatar.jpg" alt="Matthew Fudala, founder of Mx Market Media" width="96" height="96" loading="lazy" decoding="async" />
+          <div>
+            <p class="eyebrow">Meet the founder</p>
+            <h2 class="h2" id="story-title">Zero handoffs. <em>Zero worry.</em></h2>
+          </div>
+        </div>
         <p>I’m <strong>Matthew Fudala</strong>. I founded <strong>MxMarket Media LLC</strong> in Northglenn, Colorado to give real estate agents, automotive brands, event organizers, and local business owners cinema-grade visuals and marketing without agency bloat, outsourced freelancers, or handoffs to junior editors.</p>
         <p>Most production companies split the person who pitches you from the person who films, then pass your footage to someone else to edit or post. That’s where details get missed, timelines drag, and the final product stops feeling like your brand.</p>
         <p>When you work with me, you work with me at every stage. The same person planning your shoot and running the camera also edits your footage, builds your online rollout, and handles your retouches, so nothing gets lost in translation.</p>
