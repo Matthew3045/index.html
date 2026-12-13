@@ -327,6 +327,22 @@
   .foot-logo{display:inline-flex;margin-bottom:14px}
   .foot-logo img{height:48px;width:auto}
 
+  /* Portrait slot: gold-framed; falls back to a work photo until images/matthew-portrait.jpg exists */
+  .about-img.portrait{border-color:var(--line-acc)}
+  .about-img.portrait:not(.no-portrait){aspect-ratio:4/5;max-height:82svh}
+  .about-img.portrait img{object-position:50% 30%}
+  .about-img.portrait::after{content:"";position:absolute;inset:14px;pointer-events:none;opacity:.85;background:
+      linear-gradient(var(--acc2),var(--acc2)) left top/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) left top/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) right top/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) right top/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) left bottom/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) left bottom/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) right bottom/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) right bottom/1px 22px no-repeat}
+  .about-img .cap-f,.about-img.no-portrait .cap-p{display:none}
+  .about-img.no-portrait .cap-f{display:inline}
+
+  /* Sample reel slots: stay hidden until the reel file exists */
+  .reel-slot{margin-top:clamp(36px,6vw,56px)}
+  .reel{display:block;width:100%;max-height:78svh;margin-top:16px;background:#000;border-radius:var(--r-lg);border:1px solid var(--line-acc);box-shadow:var(--shadow-lg)}
+
   /* Hero video: matching still underneath, video fades in once it is really playing */
   .hero-poster,.hero-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .hero-poster{z-index:-4}
@@ -575,7 +591,7 @@
             <div><span>Book today (50%)</span><b id="pkg-half">$82.50</b></div>
             <div><span>After you see it all, fully edited</span><b id="pkg-rest">$82.50</b></div>
           </div>
-          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc btn-block" data-calendly>Book this package</a>
+          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc btn-block" data-calendly data-umami-event="Book on calendar">Book this package</a>
           <button type="button" class="btn btn-ghost btn-block" id="pkg-send">Send it with the form</button>
           <p class="sum-fine">The 50% retainer is non-refundable. Travel more than 30 miles from Northglenn is quoted separately. <a href="terms.html">Terms</a></p>
         </div>
@@ -617,7 +633,7 @@
           <p class="qs-sum" id="qs-sum" aria-live="polite"></p>
           <div class="qs-actions">
             <button type="button" class="btn btn-acc" id="qs-send">Send to Matthew</button>
-            <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-calendly>Pick a time instead</a>
+            <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-calendly data-umami-event="Book on calendar">Pick a time instead</a>
           </div>
           <p class="qs-fine">Same terms on every project: book with 50%, see everything fully edited before you pay the rest.</p>
         </div>
@@ -653,17 +669,17 @@
           <div class="cal-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg></div>
           <h3>Pick a time on my calendar</h3>
           <p>See my open times and book in under a minute.</p>
-          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc btn-block" data-calendly>Open my calendar</a>
+          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc btn-block" data-calendly data-umami-event="Book on calendar">Open my calendar</a>
           <ul class="assure">
             <li>Book with 50% to reserve your date</li>
             <li>See every photo and video fully edited before you pay the rest</li>
             <li>Two free retouches included</li>
           </ul>
-          <p class="book-contact">Rather talk? <a href="tel:+17207459644">Call (720) 745-9644</a></p>
+          <p class="book-contact">Rather talk? <a href="tel:+17207459644" data-umami-event="Call">Call (720) 745-9644</a></p>
         </div>
         <div class="rv">
         <div class="form-card">
-        <p class="cal-line">Prefer to pick a time yourself? <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" data-calendly>Book instantly on my calendar ➔</a></p>
+        <p class="cal-line">Prefer to pick a time yourself? <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" data-calendly data-umami-event="Book on calendar">Book instantly on my calendar ➔</a></p>
         <form id="booking-form" action="https://formspree.io/f/mkodbawg" method="POST" data-ajax data-ok="booking-ok">
           <input type="hidden" name="_subject" value="New shoot request – mxmarketmedia.com" />
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
@@ -685,7 +701,7 @@
           </div>
           <div class="field"><label for="email">Email Address</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="john@example.com" required /></div>
           <div class="field"><label for="details">Project Details / Location</label><textarea id="details" name="details" rows="4" placeholder="Share your vision, the address or area, dates, lockbox codes, gate access, or any specific shot requirements here..."></textarea></div>
-          <button type="submit" class="btn btn-acc btn-block">Submit Request</button>
+          <button type="submit" data-umami-event="Booking form sent" class="btn btn-acc btn-block">Submit Request</button>
           <p class="form-note">Your date is confirmed with a 50% non-refundable retainer. You’ll see everything fully edited before you pay the rest. <a href="terms.html">Terms</a></p>
         </form>
         <div class="form-ok" id="booking-ok" tabindex="-1" hidden>
@@ -725,8 +741,8 @@
     </div>
     <div class="foot-col">
       <p class="foot-h">Contact &amp; Booking</p>
-      <a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a>
-      <a href="tel:+17207459644">+1 (720) 745-9644</a>
+      <a href="mailto:matthew@mxmarketmedia.com" data-umami-event="Email">matthew@mxmarketmedia.com</a>
+      <a href="tel:+17207459644" data-umami-event="Call">+1 (720) 745-9644</a>
       <a href="https://instagram.com/mx.photography0" target="_blank" rel="noopener noreferrer">Instagram @mx.photography0</a>
       <a href="#booking" class="foot-book">Book A Shoot ➔</a>
     </div>
@@ -749,9 +765,9 @@
   <p class="lb-count" aria-live="polite"></p>
 </div>
 <nav class="mbar" id="mbar" aria-label="Quick actions">
-  <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="mb-book" data-calendly><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book</a>
+  <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="mb-book" data-calendly data-umami-event="Book on calendar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book</a>
   <a href="faq.html#faq" id="mb-ask"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v10H9l-5 4z"/></svg>Ask</a>
-  <a href="tel:+17207459644"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>Call</a>
+  <a href="tel:+17207459644" data-umami-event="Call"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>Call</a>
 </nav>
 <script>
 (function () {
@@ -1052,6 +1068,18 @@
     });
     paint();
   }
+
+  /* Sample reels: show a slot only once its video file is on the site */
+  Array.prototype.forEach.call(d.querySelectorAll('[data-reel]'), function (slot) {
+    var url = slot.getAttribute('data-reel');
+    if (!window.fetch) return;
+    fetch(url, { method: 'HEAD' }).then(function (r) {
+      if (!r.ok) return;
+      var v = slot.querySelector('video');
+      v.src = url + '#t=0.1';
+      slot.hidden = false;
+    }).catch(function () {});
+  });
 
   /* Sticky phone bar: shows after the hero, hides at the booking section */
   var bar = d.getElementById('mbar'), hero = d.querySelector('.hero, .page-hero'), bookSec = d.getElementById('booking');

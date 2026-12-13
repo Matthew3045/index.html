@@ -327,6 +327,22 @@
   .foot-logo{display:inline-flex;margin-bottom:14px}
   .foot-logo img{height:48px;width:auto}
 
+  /* Portrait slot: gold-framed; falls back to a work photo until images/matthew-portrait.jpg exists */
+  .about-img.portrait{border-color:var(--line-acc)}
+  .about-img.portrait:not(.no-portrait){aspect-ratio:4/5;max-height:82svh}
+  .about-img.portrait img{object-position:50% 30%}
+  .about-img.portrait::after{content:"";position:absolute;inset:14px;pointer-events:none;opacity:.85;background:
+      linear-gradient(var(--acc2),var(--acc2)) left top/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) left top/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) right top/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) right top/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) left bottom/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) left bottom/1px 22px no-repeat,
+      linear-gradient(var(--acc2),var(--acc2)) right bottom/22px 1px no-repeat,linear-gradient(var(--acc2),var(--acc2)) right bottom/1px 22px no-repeat}
+  .about-img .cap-f,.about-img.no-portrait .cap-p{display:none}
+  .about-img.no-portrait .cap-f{display:inline}
+
+  /* Sample reel slots: stay hidden until the reel file exists */
+  .reel-slot{margin-top:clamp(36px,6vw,56px)}
+  .reel{display:block;width:100%;max-height:78svh;margin-top:16px;background:#000;border-radius:var(--r-lg);border:1px solid var(--line-acc);box-shadow:var(--shadow-lg)}
+
   /* Hero video: matching still underneath, video fades in once it is really playing */
   .hero-poster,.hero-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .hero-poster{z-index:-4}
@@ -620,7 +636,7 @@
           <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="field"><label for="ask-email">Your email</label><input id="ask-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required /></div>
           <div class="field"><label for="ask-question">Your question</label><textarea id="ask-question" name="message" rows="3" required></textarea></div>
-          <button type="submit" class="btn btn-acc">Send my question</button>
+          <button type="submit" data-umami-event="Question sent" class="btn btn-acc">Send my question</button>
         </form>
         <div class="form-ok" id="ask-ok" tabindex="-1" hidden>
           <p><strong>Sent!</strong> I’ll email you back personally.</p>
@@ -642,9 +658,9 @@
         <p class="lede">Book with 50%. See every photo and video fully edited before you pay the rest.</p>
       </div>
       <div class="reach rv">
-        <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="gold" data-calendly><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book on my calendar</a>
-        <a href="tel:+17207459644"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>(720) 745-9644</a>
-        <a href="mailto:matthew@mxmarketmedia.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>matthew@mxmarketmedia.com</a>
+        <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="gold" data-calendly data-umami-event="Book on calendar"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book on my calendar</a>
+        <a href="tel:+17207459644" data-umami-event="Call"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>(720) 745-9644</a>
+        <a href="mailto:matthew@mxmarketmedia.com" data-umami-event="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>matthew@mxmarketmedia.com</a>
       </div>
       <p class="rv" style="margin-top:22px"><a class="text-link" href="pricing.html">See pricing and build your package ➔</a></p>
     </div>
@@ -676,8 +692,8 @@
     </div>
     <div class="foot-col">
       <p class="foot-h">Contact &amp; Booking</p>
-      <a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a>
-      <a href="tel:+17207459644">+1 (720) 745-9644</a>
+      <a href="mailto:matthew@mxmarketmedia.com" data-umami-event="Email">matthew@mxmarketmedia.com</a>
+      <a href="tel:+17207459644" data-umami-event="Call">+1 (720) 745-9644</a>
       <a href="https://instagram.com/mx.photography0" target="_blank" rel="noopener noreferrer">Instagram @mx.photography0</a>
       <a href="index.html#booking" class="foot-book">Book A Shoot ➔</a>
     </div>
@@ -700,9 +716,9 @@
   <p class="lb-count" aria-live="polite"></p>
 </div>
 <nav class="mbar" id="mbar" aria-label="Quick actions">
-  <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="mb-book" data-calendly><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book</a>
+  <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="mb-book" data-calendly data-umami-event="Book on calendar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>Book</a>
   <a href="faq.html#faq" id="mb-ask"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5h16v10H9l-5 4z"/></svg>Ask</a>
-  <a href="tel:+17207459644"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>Call</a>
+  <a href="tel:+17207459644" data-umami-event="Call"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4-2.1 1.3a11 11 0 0 0 5.5 5.5l1.3-2.1 4 1.6V17a2.5 2.5 0 0 1-2.7 2.5A15.5 15.5 0 0 1 2.5 6.2 2.5 2.5 0 0 1 5 3.5z"/></svg>Call</a>
 </nav>
 <script>
 (function () {
@@ -1003,6 +1019,18 @@
     });
     paint();
   }
+
+  /* Sample reels: show a slot only once its video file is on the site */
+  Array.prototype.forEach.call(d.querySelectorAll('[data-reel]'), function (slot) {
+    var url = slot.getAttribute('data-reel');
+    if (!window.fetch) return;
+    fetch(url, { method: 'HEAD' }).then(function (r) {
+      if (!r.ok) return;
+      var v = slot.querySelector('video');
+      v.src = url + '#t=0.1';
+      slot.hidden = false;
+    }).catch(function () {});
+  });
 
   /* Sticky phone bar: shows after the hero, hides at the booking section */
   var bar = d.getElementById('mbar'), hero = d.querySelector('.hero, .page-hero'), bookSec = d.getElementById('booking');
