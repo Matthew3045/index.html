@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terms &amp; Conditions | MxMarket Media LLC</title>
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<meta name="description" content="Clear terms for MxMarket Media LLC projects in Northglenn and Denver, Colorado: 50% retainer, delivery times, 2 free retouches, usage rights, rescheduling and cancellations.">
+<link rel="canonical" href="https://mxmarketmedia.com/terms.html">
+<meta name="theme-color" content="#050507">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/plus-jakarta-sans@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/cormorant-garamond@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/cormorant-garamond@5/wght-italic.css">
+<style>
+  :root{
+    --bg-dark:#0b0c10;
+    --card-bg:rgba(18,21,30,.78);
+    --inset-bg:rgba(11,12,16,.82);
+    --accent-gold:#F5C451;
+    --gold-glow:rgba(212,175,55,.3);
+    --text-main:#F4F5F7;
+    --text-muted:#A3A9B7;
+    --glass-border:rgba(244,245,247,.1);
+    --line:rgba(244,245,247,.07);
+    --serif:"Cormorant Garamond Variable","Cormorant Garamond",Garamond,"Times New Roman",serif;
+    --haze:rgba(212,175,55,.28);
+    --focus-glow:0 0 0 4px rgba(212,175,55,.22),0 0 18px rgba(245,196,81,.4);
+    --gutter:clamp(16px,5vw,32px);
+    --bar:69px;
+  }
+
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  *{-webkit-tap-highlight-color:rgba(212,175,55,.28)}
+
+  html{
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+    scroll-behavior:smooth;
+    overflow-x:clip;
+    background:var(--bg-dark);
+  }
+  body{
+    min-height:100vh;
+    background-color:var(--bg-dark);
+    color:var(--text-main);
+    font-family:"Plus Jakarta Sans Variable","Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    overflow-x:clip;
+  }
+  ::selection{background:var(--haze);color:#fff}
+  a,a:visited{color:var(--text-main);text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+  :focus:not(:focus-visible){outline:none}
+  :focus-visible{outline:none;box-shadow:var(--focus-glow)}
+  svg{display:block;flex:none}
+  .nw{white-space:nowrap}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  /* ---------- Slim two-button sticky bar ---------- */
+  .topbar{
+    position:sticky;
+    top:0;
+    z-index:100;
+    padding-top:env(safe-area-inset-top);
+    background:rgba(11,12,16,.74);
+    -webkit-backdrop-filter:blur(10px);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--glass-border);
+  }
+  .topbar-inner{
+    position:relative;
+    max-width:900px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px max(var(--gutter),env(safe-area-inset-right)) 12px max(var(--gutter),env(safe-area-inset-left));
+  }
+  .pill{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    min-height:44px;
+    padding:0 18px;
+    border-radius:99px;
+    border:1px solid var(--glass-border);
+    background:var(--card-bg);
+    color:rgba(255,255,255,.88);
+    font-size:.95rem;
+    font-weight:500;
+    line-height:1;
+    white-space:nowrap;
+    transition:border-color .2s ease,box-shadow .2s ease;
+  }
+  a.pill,a.pill:visited{color:rgba(255,255,255,.88)}
+  .pill:hover,.pill[aria-expanded="true"]{border-color:rgba(212,175,55,.5);box-shadow:0 0 25px var(--gold-glow)}
+  .pill:active{box-shadow:var(--focus-glow)}
+  .caret{font-size:.75rem;color:var(--accent-gold);transition:transform .2s ease}
+  [aria-expanded="true"] .caret{transform:rotate(180deg)}
+
+  /* ---------- Jump menu ---------- */
+  .menu{
+    position:absolute;
+    top:calc(100% + 6px);
+    right:max(var(--gutter),env(safe-area-inset-right));
+    width:min(360px,calc(100vw - 2 * var(--gutter)));
+    max-height:calc(100vh - 96px);
+    max-height:calc(100dvh - 96px - env(safe-area-inset-top));
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    padding:6px;
+    border-radius:12px;
+    border:1px solid var(--glass-border);
+    background:rgba(10,10,14,.98);
+    box-shadow:0 15px 35px rgba(0,0,0,.9);
+  }
+  .menu[hidden]{display:none}
+  .menu-close{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    min-height:46px;
+    border-bottom:1px solid var(--line);
+    color:var(--accent-gold);
+    font-weight:700;
+  }
+  .menu-list{list-style:none;padding-top:4px}
+  .menu-list a{
+    display:flex;
+    gap:12px;
+    align-items:center;
+    min-height:46px;
+    padding:10px 14px;
+    border-radius:8px;
+    font-size:.95rem;
+    line-height:1.35;
+  }
+  .menu-list a:hover,.menu-list a[aria-current="true"]{background:rgba(212,175,55,.08)}
+  .menu-list .n{min-width:22px;color:var(--accent-gold);font-weight:700;font-size:.85rem}
+
+  /* ---------- Page hero (same as the other pages) ---------- */
+  .page-hero{
+    padding:56px 5% 48px;
+    text-align:center;
+    background:linear-gradient(to bottom,rgba(12,12,16,.85),var(--bg-dark));
+    border-bottom:1px solid var(--glass-border);
+  }
+  .page-hero h1{
+    font-size:clamp(2.4rem,7vw,4rem);
+    font-weight:800;
+    line-height:1.15;
+    margin-bottom:15px;
+    color:#fff;
+    text-shadow:0 2px 20px rgba(0,0,0,.8);
+  }
+  .page-hero p{color:var(--text-muted);font-size:1.1rem;max-width:640px;margin:0 auto}
+
+  /* ---------- Content ---------- */
+  main{
+    max-width:900px;
+    margin:0 auto;
+    padding:40px max(var(--gutter),env(safe-area-inset-right)) 0 max(var(--gutter),env(safe-area-inset-left));
+  }
+  .card{
+    background:var(--card-bg);
+    padding:30px 24px;
+    border-radius:16px;
+    border:1px solid var(--glass-border);
+    -webkit-backdrop-filter:blur(20px);
+    backdrop-filter:blur(20px);
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    scroll-margin-top:calc(var(--bar) + 16px + env(safe-area-inset-top));
+  }
+  .card .kicker{
+    color:var(--accent-gold);
+    font-size:.78rem;
+    font-weight:700;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    margin-bottom:12px;
+  }
+  .card p{color:var(--text-muted)}
+  .card p strong{color:var(--text-main)}
+
+  /* Intro card with contact info (shown once) */
+  .intro-card .lead{color:var(--text-main);font-size:1.15rem;font-weight:600;line-height:1.5;margin-bottom:12px}
+  .contact{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+    margin-top:22px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+  }
+  .contact div{min-width:0}
+  .contact dt{color:var(--text-muted);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+  .contact dd{font-weight:600;overflow-wrap:anywhere}
+  .contact a,.contact a:visited{color:var(--accent-gold)}
+  .contact a:hover{text-decoration:underline}
+  @media (max-width:599px){.contact .wide{grid-column:1/-1}}
+  @media (max-width:359px){.contact{grid-template-columns:1fr}}
+
+  /* Key terms tiles */
+  .section-title{
+    text-align:center;
+    font-size:clamp(1.6rem,5vw,2.2rem);
+    font-weight:800;
+    color:#fff;
+    text-shadow:0 0 15px rgba(212,175,55,.15);
+    margin:56px 0 24px;
+  }
+  .tiles{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tiles li{display:flex;min-width:0}
+  .tile{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    padding:20px 16px;
+    border-radius:16px;
+    border:1px solid var(--glass-border);
+    background:var(--card-bg);
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+    transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;
+  }
+  .tile:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.4);box-shadow:0 0 25px var(--gold-glow)}
+  .tile:active{box-shadow:var(--focus-glow)}
+  .tile svg{width:26px;height:26px;color:var(--accent-gold)}
+  .tile-title{margin-top:12px;color:#fff;font-size:1.05rem;font-weight:800;line-height:1.25}
+  .tile-text{flex:1 0 auto;margin-top:6px;color:var(--text-muted);font-size:.85rem;line-height:1.5}
+  .tile-more{margin-top:12px;color:var(--accent-gold);font-size:.8rem;font-weight:700}
+  @media (min-width:860px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.tile{padding:24px 20px}}
+
+  /* Section cards */
+  .terms{display:grid;gap:22px}
+  .terms h2{color:var(--accent-gold);font-size:1.3rem;font-weight:700;line-height:1.3;margin-bottom:8px}
+  .points{list-style:none}
+  .points li{padding:14px 0 14px 20px;position:relative;border-bottom:1px solid var(--line)}
+  .points li:last-child{border-bottom:none;padding-bottom:0}
+  .points li::before{
+    content:"";
+    position:absolute;
+    left:2px;
+    top:calc(14px + .8em);
+    width:6px;
+    height:6px;
+    border-radius:50%;
+    background:var(--accent-gold);
+    transform:translateY(-50%);
+  }
+  .points p{font-size:.98rem}
+  .card .section-intro{color:var(--text-main);margin:4px 0 0}
+  .gold{color:var(--accent-gold)!important}
+
+  /* Highlighted Section 04 */
+  .card.feature{border-color:rgba(212,175,55,.5);box-shadow:0 0 25px var(--gold-glow)}
+  .card .tag{
+    display:inline-block;
+    margin-bottom:12px;
+    padding:6px 12px;
+    border-radius:99px;
+    background:var(--accent-gold);
+    color:#000;
+    font-size:.72rem;
+    font-weight:700;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+
+  /* Side-by-side comparison boxes (Sections 04 & 07) */
+  .sec-body{container-type:inline-size}
+  .compare{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:18px 0 6px}
+  @container (min-width:520px){.compare{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .opt{min-width:0;padding:18px;border-radius:12px;background:var(--inset-bg);border:1px solid var(--glass-border)}
+  .opt.yes{border-color:rgba(212,175,55,.4)}
+  .opt-label{font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--text-muted)}
+  .opt.yes .opt-label{color:var(--accent-gold)}
+  .opt h3{margin:6px 0;color:#fff;font-size:1.05rem;font-weight:700;line-height:1.35}
+  .opt p{font-size:.93rem}
+
+  /* ---------- Minimal footer ---------- */
+  footer{
+    margin-top:72px;
+    padding:30px 5% calc(30px + env(safe-area-inset-bottom));
+    background:#08090c;
+    border-top:1px solid var(--glass-border);
+    text-align:center;
+  }
+  .footer-links{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0 6px}
+  .footer-links a,.footer-links a:visited{
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+    padding:0 10px;
+    border-radius:99px;
+    color:var(--accent-gold);
+    font-size:.9rem;
+    font-weight:700;
+  }
+  .footer-links a:hover{text-decoration:underline}
+  .footer-links .dot{color:var(--text-muted)}
+  .copyright{margin-top:6px;color:var(--text-muted);font-size:.8rem}
+
+  @media (min-width:600px){
+    .card{padding:36px}
+    main{padding-top:56px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important}
+  }
+  @media print{
+    .topbar{display:none}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+
+  /* ---------- Matched to the new site: serif headings, softer gold ---------- */
+  .page-hero{background:radial-gradient(700px 360px at 85% 0%,rgba(212,175,55,.12),transparent 65%),linear-gradient(to bottom,rgba(18,21,30,.6),var(--bg-dark))}
+  .page-hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(2.8rem,8.6vw,4.6rem);line-height:1.04;letter-spacing:-.01em;color:var(--text-main);text-shadow:none}
+  .page-hero h1 em{font-style:italic;background:linear-gradient(135deg,#f7d57a 0%,#f5c451 30%,#d4af37 70%,#b8922a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+  .section-title{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,6vw,2.7rem);letter-spacing:0;text-shadow:none}
+  .terms h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,4.6vw,1.8rem);line-height:1.2}
+  .card .tag{background:linear-gradient(135deg,#f7d57a 0%,#f5c451 30%,#d4af37 70%,#b8922a 100%);color:#0b0c10}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="pill" href="index.html">Home</a>
+    <button class="pill" id="jump-toggle" type="button" aria-expanded="false" aria-controls="jump-menu">Jump to Section <span class="caret" aria-hidden="true">▾</span></button>
+    <nav class="menu" id="jump-menu" aria-label="Terms sections" hidden>
+      <button class="menu-close" id="jump-close" type="button">✕ Close</button>
+      <ol class="menu-list" role="list">
+        <li><a href="#scope"><span class="n">01</span><span>Scope of Services</span></a></li>
+        <li><a href="#payments"><span class="n">02</span><span>Booking, Retainer &amp; Payments</span></a></li>
+        <li><a href="#delivery"><span class="n">03</span><span>Turnaround &amp; Delivery</span></a></li>
+        <li><a href="#retouches"><span class="n">04</span><span>2 Free Retouches</span></a></li>
+        <li><a href="#rights"><span class="n">05</span><span>Copyright &amp; Usage Rights</span></a></li>
+        <li><a href="#responsibilities"><span class="n">06</span><span>Your Responsibilities</span></a></li>
+        <li><a href="#cancellations"><span class="n">07</span><span>Weather, Rescheduling &amp; Cancellations</span></a></li>
+        <li><a href="#liability"><span class="n">08</span><span>Liability &amp; Claims</span></a></li>
+        <li><a href="#law"><span class="n">09</span><span>Governing Law &amp; Disputes</span></a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <h1>Terms <em>&amp; Conditions</em></h1>
+  <p>Clear terms, zero surprises. Here’s exactly how booking, payment, delivery, retouches, and rescheduling work when you hire me.</p>
+</div>
+
+<main>
+  <section class="card intro-card" id="top" aria-label="About these terms">
+    <p class="kicker">MxMarket Media LLC • d/b/a Mx Market Media</p>
+    <p class="lead">These terms apply to every photography, cinema video, drone, editing, and web funnel project with MxMarket Media LLC.</p>
+    <p>Booking a date, approving a quote, or paying your retainer means you accept them. Throughout, “I,” “me,” and “my” mean MxMarket Media LLC, and “you” means the person or business booking the project.</p>
+    <dl class="contact">
+      <div><dt>Location</dt><dd>Northglenn, CO</dd></div>
+      <div><dt>Last Updated</dt><dd>December 2026</dd></div>
+      <div class="wide"><dt>Email</dt><dd><a href="mailto:matthew@mxmarketmedia.com">matthew@mxmarketmedia.com</a></dd></div>
+      <div class="wide"><dt>Phone</dt><dd><a href="tel:+17207459644">+1 (720) 745-9644</a></dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="glance-title">
+    <h2 class="section-title" id="glance-title">Key Terms At-a-Glance</h2>
+    <ul class="tiles" role="list">
+      <li>
+        <a class="tile" href="#payments">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 14.6 2.1 2.1 4.2-4.3"/></svg>
+          <span class="tile-title">50% Retainer</span>
+          <span class="tile-text">Non-refundable payment that locks in your shoot date.</span>
+          <span class="tile-more">Section 02 ➔</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="#delivery">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 2.8 5.6 13.1h5.6l-1 8.1 7.7-10.4h-5.6l.9-8z"/></svg>
+          <span class="tile-title">Fast Delivery</span>
+          <span class="tile-text">24–48 hrs for real estate; 3–5 business days for video.</span>
+          <span class="tile-more">Section 03 ➔</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="#retouches">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9"/><path d="M18 3.6v3.9h-3.9"/><path d="M19.5 12a7.5 7.5 0 0 1-13.2 4.9"/><path d="M6 20.4v-3.9h3.9"/></svg>
+          <span class="tile-title">2 Free Retouches</span>
+          <span class="tile-text">Full video or full photo album <span class="nw">re-edited</span> up to twice.</span>
+          <span class="tile-more">Section 04 ➔</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="#cancellations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M8.5 15h7m-2.6-2.6 2.6 2.6-2.6 2.6"/></svg>
+          <span class="tile-title">Flexible Rescheduling</span>
+          <span class="tile-text">Over 10 business days’ notice transfers your retainer once.</span>
+          <span class="tile-more">Section 07 ➔</span>
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <h2 class="section-title">The Full Terms</h2>
+
+  <div class="terms">
+
+    <section class="card" id="scope" aria-labelledby="scope-title">
+      <h2 id="scope-title">01. Scope of Services</h2>
+      <ul class="points" role="list">
+        <li><p><strong>What you get.</strong> I deliver exactly what’s listed in your confirmed booking, invoice, or Statement of Work (SOW): photography, 4K cinema video, drone aerials, edited content, or web funnel assets.</p></li>
+        <li><p><strong>Drone flights.</strong> Every flight follows FAA rules and only goes ahead when the weather is safe and airspace and property clearance are confirmed.</p></li>
+        <li><p><strong>Not included unless added in writing.</strong> Prints or framing, raw/unedited camera files, travel more than 30 miles from Northglenn, CO, and any work outside your confirmed scope.</p></li>
+      </ul>
+    </section>
+
+    <section class="card" id="payments" aria-labelledby="payments-title">
+      <h2 id="payments-title">02. Booking, Retainer &amp; Payments</h2>
+      <ul class="points" role="list">
+        <li><p><strong>50% retainer to book.</strong> A 50% retainer locks in your production date, crew, and gear. Your date is only reserved once the retainer is paid.</p></li>
+        <li><p><strong>Non-refundable at all times.</strong> Your retainer is never refunded in cash. With enough notice, it can transfer once to a new shoot date (see Section 07).</p></li>
+        <li><p><strong>Final 50% balance.</strong> The remaining 50% is due when your project is complete, before I release your unwatermarked, full-resolution files, unless I’ve approved different payment terms in writing.</p></li>
+        <li><p><strong>Watermarked previews.</strong> Preview galleries and draft edits stay watermarked until your final invoice is paid.</p></li>
+        <li><p><strong>Late payments.</strong> Invoices more than 10 days past due may be charged a late fee of 1.5% per month, or the maximum rate Colorado law allows, whichever is lower.</p></li>
+        <li><p><strong>Pre-approved expenses.</strong> Out-of-pocket costs you approve in advance, like location permits, specialty talent, licensed music, or extended travel, are billed at cost with itemized receipts.</p></li>
+      </ul>
+    </section>
+
+    <section class="card" id="delivery" aria-labelledby="delivery-title">
+      <h2 id="delivery-title">03. Turnaround &amp; Delivery</h2>
+      <ul class="points" role="list">
+        <li><p><strong>Real estate photos.</strong> Delivered within 24–48 hours of your shoot.</p></li>
+        <li><p><strong>Video edits.</strong> Automotive, event, and commercial edits are delivered within 3–5 business days, depending on the scope of your project, unless we confirm a different timeline in writing.</p></li>
+        <li><p><strong>Private download portal.</strong> Your final full-resolution files are delivered through a private online download portal.</p></li>
+        <li><p><strong>Back up your files.</strong> You’re responsible for downloading and backing up your files within 30 days of delivery. After that, I can’t guarantee they’ll still be available.</p></li>
+      </ul>
+    </section>
+
+    <section class="card feature" id="retouches" aria-labelledby="retouches-title">
+      <p class="tag">Included with every project</p>
+      <h2 id="retouches-title">04. 2 Free Retouches</h2>
+      <div class="sec-body">
+        <p class="section-intro">Every project includes <strong class="gold">two (2) free retouches</strong>. I’ll re-edit your entire video twice, or your entire photo album twice, at no extra charge, so the finished work matches <strong>Your Vision. Our Lens.</strong></p>
+        <ul class="compare" role="list">
+          <li class="opt yes">
+            <p class="opt-label">Included free</p>
+            <h3>Retouches 1 &amp; 2</h3>
+            <p>Full re-edits of your entire video or entire photo album, including pacing, cuts, color, exposure, and crops.</p>
+          </li>
+          <li class="opt">
+            <p class="opt-label">Extra fee</p>
+            <h3>Retouch 3 and beyond</h3>
+            <p>Any retouches requested after your first two carry an extra fee based on scope. I’ll quote it before any work begins.</p>
+          </li>
+        </ul>
+        <ul class="points" role="list">
+          <li><p><strong>How to request.</strong> Send your retouch requests in writing (email works) within 5 business days of receiving your preview.</p></li>
+          <li><p><strong>New ideas aren’t retouches.</strong> Big changes outside your original brief, like a new concept or a different deliverable, are quoted and agreed on before work begins.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="rights" aria-labelledby="rights-title">
+      <h2 id="rights-title">05. Copyright &amp; Usage Rights</h2>
+      <ul class="points" role="list">
+        <li><p><strong>Your brand stays yours.</strong> You keep full ownership of your logos, brand assets, and any materials you provide, and I keep ownership of my own pre-existing materials.</p></li>
+        <li><p><strong>Copyright &amp; raw files.</strong> I keep the copyright to the photos and video I create, along with all raw/unedited camera files, unless you buy the raw footage through a separate written agreement.</p></li>
+        <li><p><strong>Your usage license.</strong> Once you’ve paid in full, you get a worldwide, permanent, non-exclusive, royalty-free license to publish, share, and promote your final deliverables commercially: on your website, MLS and listing sites, social media, and paid ads.</p></li>
+        <li><p><strong>Portfolio rights.</strong> I may feature finished work in my portfolio, website, reels, and social media, unless we’ve signed a non-disclosure agreement (NDA) that says otherwise.</p></li>
+      </ul>
+    </section>
+
+    <section class="card" id="responsibilities" aria-labelledby="responsibilities-title">
+      <h2 id="responsibilities-title">06. Your Responsibilities</h2>
+      <ul class="points" role="list">
+        <li><p><strong>Send your brief early.</strong> Share your goals, brand guidelines, shot list, logos, and access details at least 48 hours before the shoot.</p></li>
+        <li><p><strong>Clear every location and person.</strong> Make sure all locations, properties, vehicles, and people on camera are cleared for filming, with any HOA, venue, or model releases secured in advance.</p></li>
+        <li><p><strong>Choose one decision-maker.</strong> Name one person who can approve framing and creative direction on set and send combined feedback during reviews.</p></li>
+      </ul>
+    </section>
+
+    <section class="card" id="cancellations" aria-labelledby="cancellations-title">
+      <h2 id="cancellations-title">07. Weather, Rescheduling &amp; Cancellations</h2>
+      <div class="sec-body">
+        <p class="section-intro">Plans change. Here’s exactly what happens to your <strong class="gold">50% retainer</strong> when they do.</p>
+        <ul class="compare" role="list">
+          <li class="opt yes">
+            <p class="opt-label">Retainer transfers</p>
+            <h3>More than 10 business days before your shoot</h3>
+            <p>No cash refund, but your full 50% retainer becomes a credit toward <strong>one (1) rescheduled shoot</strong> within 60 days of your original date, subject to my calendar availability.</p>
+          </li>
+          <li class="opt">
+            <p class="opt-label">Retainer forfeited</p>
+            <h3>Within 10 business days of your shoot</h3>
+            <p>Cancelling forfeits your 50% retainer in full to cover the production time I reserved for you.</p>
+          </li>
+        </ul>
+        <ul class="points" role="list">
+          <li><p><strong>Notice in writing.</strong> Cancellations and reschedule requests must be sent in writing (email works). Notice is counted in business days before your original shoot date.</p></li>
+          <li><p><strong>One transfer only.</strong> Your retainer can move to a new date once. If the rescheduled shoot is cancelled or moved again, the retainer is forfeited. Credit not used for a shoot within 60 days of your original date expires.</p></li>
+          <li><p><strong>Late changes count as cancellations.</strong> A request to move your shoot made within 10 business days of the shoot date is treated as a cancellation, unless I agree to a new date in writing.</p></li>
+          <li><p><strong>Weather &amp; safety.</strong> I can reschedule outdoor or drone shoots at zero penalty when rain, snow, high winds, low visibility, or unsafe airspace or site conditions make it unsafe to shoot. Your full retainer carries over to the new date (which then counts as your original shoot date), and it doesn’t use up your one transfer.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="card" id="liability" aria-labelledby="liability-title">
+      <h2 id="liability-title">08. Liability &amp; Claims</h2>
+      <ul class="points" role="list">
+        <li><p><strong>Indirect losses.</strong> To the fullest extent the law allows, neither of us is liable to the other for indirect, incidental, or consequential losses, such as ad platform performance, search rankings, or revenue results.</p></li>
+        <li><p><strong>Liability cap.</strong> My total liability for all claims related to a project is capped at the fees you actually paid for that project.</p></li>
+        <li><p><strong>Claims from your materials.</strong> You agree to indemnify me, meaning you’ll cover my costs and losses, for any claim that comes from materials you supplied, locations or people you weren’t authorized to film, or misuse of the final work.</p></li>
+        <li><p><strong>My original work.</strong> To my knowledge, the original work I deliver doesn’t infringe anyone else’s copyright.</p></li>
+      </ul>
+    </section>
+
+    <section class="card" id="law" aria-labelledby="law-title">
+      <h2 id="law-title">09. Governing Law &amp; Disputes</h2>
+      <ul class="points" role="list">
+        <li><p><strong>Colorado law.</strong> Colorado law governs these terms and our work together, without applying any other state’s laws.</p></li>
+        <li><p><strong>Talk first.</strong> If a disagreement comes up, we’ll first try to resolve it directly and in good faith.</p></li>
+        <li><p><strong>Where disputes are decided.</strong> If we can’t resolve it, it will be decided in the state or federal courts serving Adams County or Denver County, Colorado.</p></li>
+        <li><p><strong>If one part fails.</strong> If any part of these terms is found unenforceable, the rest still applies.</p></li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="index.html">Home</a>
+    <span class="dot" aria-hidden="true">•</span>
+    <a href="index.html#services">View Services ➔</a>
+  </nav>
+  <p class="copyright">© 2026 MxMarket Media LLC • Northglenn, CO</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var toggle = document.getElementById('jump-toggle');
+  var menu = document.getElementById('jump-menu');
+  var closeBtn = document.getElementById('jump-close');
+  if (!toggle || !menu || !closeBtn) return;
+  var links = Array.prototype.slice.call(menu.querySelectorAll('a[href^="#"]'));
+
+  function isOpen() { return !menu.hidden; }
+  function setOpen(open) {
+    menu.hidden = !open;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  function outside(t) { return !menu.contains(t) && !toggle.contains(t); }
+
+  toggle.addEventListener('click', function (e) {
+    var open = !isOpen();
+    setOpen(open);
+    if (open && e.detail === 0) closeBtn.focus();
+  });
+  closeBtn.addEventListener('click', function (e) {
+    var hadFocus = menu.contains(document.activeElement);
+    setOpen(false);
+    if (e.detail === 0 || hadFocus) toggle.focus();
+  });
+  menu.addEventListener('click', function (e) {
+    for (var t = e.target; t && t !== menu; t = t.parentNode) {
+      if (t.tagName === 'A') { setOpen(false); return; }
+    }
+  });
+  if (window.PointerEvent) {
+    document.addEventListener('pointerdown', function (e) { if (isOpen() && outside(e.target)) setOpen(false); });
+  } else {
+    document.addEventListener('touchstart', function (e) { if (isOpen() && outside(e.target)) setOpen(false); }, { passive: true });
+    document.addEventListener('mousedown', function (e) { if (isOpen() && outside(e.target)) setOpen(false); });
+  }
+  document.addEventListener('keydown', function (e) {
+    if ((e.key === 'Escape' || e.key === 'Esc') && isOpen()) { setOpen(false); toggle.focus(); }
+  });
+
+  /* Highlight the section you're reading inside the menu */
+  if ('IntersectionObserver' in window) {
+    var byId = {};
+    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (a) {
+          if (a === byId[entry.target.id]) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-30% 0px -65% 0px' });
+    document.querySelectorAll('section.card[id]').forEach(function (s) { spy.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
