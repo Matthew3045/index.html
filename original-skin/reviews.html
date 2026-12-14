@@ -618,6 +618,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
       <form id="chat-form" action="https://formspree.io/f/mkodbawg" method="POST">
         <input type="hidden" name="_subject" value="New free 15-min chat request (Client Stories page)">
         <input type="hidden" name="starting_point" id="plan-field" value="">
+        <input type="hidden" name="funnel_version" id="funnel-field" value="">
         <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
         <fieldset>
           <legend>What’s on your mind?</legend>
@@ -811,6 +812,9 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
   });
 
   /* Any concern, treatment or specialist button fills in the booking form */
+  /* Tag every request with the page or funnel version it came from */
+  var funnelField=$('#funnel-field');
+  if(funnelField)funnelField.value=document.body.getAttribute('data-funnel')||(location.pathname.split('/').pop()||'index.html');
   var whoSel=$('#who'), planField=$('#plan-field');
   $$('[data-chip],[data-who]').forEach(function(a){a.addEventListener('click',function(){
     if(a.dataset.chip)chips.forEach(function(c){c.checked=(c.value===a.dataset.chip)});
