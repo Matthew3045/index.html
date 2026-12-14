@@ -359,6 +359,19 @@
   .hero-link:hover{color:var(--acc2)}
   @media (max-width:420px){.hero-ctas .btn{flex:0 1 auto}}
   .hero-fine{margin-top:20px}
+  /* Phones: the video gets its own window up top and the words sit below it on solid black,
+     so the footage and the headline never fight each other. */
+  @media (max-width:760px){
+    .hero{display:block;min-height:0}
+    .hero-poster,.hero-video{top:0;bottom:auto;height:58svh}
+    .hero-scrim{background:linear-gradient(180deg,rgba(11,12,16,.55) 0,rgba(11,12,16,0) 90px,rgba(11,12,16,0) 44svh,#0b0c10 58svh)}
+    .hero-frame{bottom:auto;height:calc(58svh - 130px)}
+    .hero-inner{padding-top:52svh;padding-bottom:34px}
+    .hero h1{font-size:2rem;line-height:1.08;margin-top:14px}
+    .hero-promise{font-size:1.18rem;margin-top:12px}
+    .hero-ctas{margin-top:20px}
+    .hero-fine{margin-top:14px}
+  }
 
   /* Reviews carousel */
   .rev-car{max-width:900px}
@@ -584,11 +597,12 @@
   .gear-card .gear-why{margin-top:8px;color:var(--muted);font-size:.95rem;line-height:1.6}
 
   /* Founder portrait (About): square, gold hairline frame with an offset echo */
-  .about-img.founder{aspect-ratio:1/1;width:calc(100% - 14px);max-width:460px;justify-self:center;overflow:visible;border:0;box-shadow:none;background:none}
-  .about-img.founder::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--line-acc);border-radius:var(--r-lg);pointer-events:none}
-  .about-img.founder img{position:relative;border-radius:var(--r-lg);border:1px solid var(--line-acc);box-shadow:var(--shadow-lg),0 0 40px rgba(212,175,55,.10)}
-  .about-img.founder figcaption{display:flex;flex-direction:column;gap:2px;left:14px;right:auto;bottom:14px;color:var(--muted)}
-  .about-img.founder figcaption b{font-family:var(--serif);font-size:1.12rem;font-weight:600;color:var(--text)}
+  .about-img.founder{aspect-ratio:auto;width:calc(100% - 14px);max-width:460px;justify-self:center;overflow:visible;border:0;box-shadow:none;background:none}
+  .about-img.founder::before{content:"";position:absolute;top:14px;left:14px;width:100%;aspect-ratio:1/1;border:1px solid var(--line-acc);border-radius:var(--r-lg);pointer-events:none}
+  .about-img.founder img{position:relative;aspect-ratio:1/1;height:auto;border-radius:var(--r-lg);border:1px solid var(--line-acc);box-shadow:var(--shadow-lg),0 0 40px rgba(212,175,55,.10)}
+  /* Name sits under the photo, never on top of it */
+  .about-img.founder figcaption{position:static;margin-top:30px;padding:0 0 0 14px;border-left:1px solid var(--acc);border-radius:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;display:flex;flex-direction:column;gap:2px;color:var(--muted);font-size:.82rem;letter-spacing:.04em}
+  .about-img.founder figcaption b{font-family:var(--serif);font-size:1.2rem;font-weight:600;letter-spacing:0;color:var(--text)}
   @media (max-width:899px){.about-img.founder{max-width:330px}}
 
   /* Gallery sizes: 6 photos = 3 across on computers, 9 photos = big one + two rows of 4 */
