@@ -346,7 +346,6 @@ form .btn{width:100%;margin-top:4px}
 .typing{align-self:flex-start;background:#2F2A27;border-radius:18px;padding:12px 14px;display:flex;gap:4px}
 .typing i{width:7px;height:7px;border-radius:50%;background:#8E857B;animation:blink 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-.deliv{align-self:flex-start;font-size:.76rem;color:var(--gold-lt);font-weight:700;padding-left:4px}
 @keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
 .done h3{margin-bottom:8px}
@@ -508,6 +507,15 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
   .ed-spread .small{margin-bottom:-72px}
   .ed-founder{grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:60px;align-items:center;margin-top:150px!important}
 }
+/* Preview version switcher */
+.vbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#191716;border-top:1px solid rgba(200,161,82,.45);font:600 .84rem/1.1 var(--sans)}
+.vbar .vl{color:#B8AEA2;font-weight:500;margin-right:2px;white-space:nowrap}
+.vbar a{flex:1 1 0;max-width:150px;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(200,161,82,.45);border-radius:999px;color:#EDE6DC;text-decoration:none;white-space:nowrap}
+.vbar a[aria-current]{background:#C8A152;border-color:#C8A152;color:#191716;font-weight:700}
+.vbar a:focus-visible{outline:2px solid #EDE6DC;outline-offset:2px}
+body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
+@media (max-width:350px){.vbar .vl{display:none}}
+@media print{.vbar{display:none}body{padding-bottom:0}}
 </style>
 <noscript><style>header{position:static}@media(max-width:999px){.bar{height:auto;min-height:64px;flex-wrap:wrap;padding-top:10px;padding-bottom:4px}.menu-btn{display:none}nav.main{display:flex;flex-wrap:wrap;gap:0 18px;position:static;order:3;width:100%;padding:0;border:0;background:none}nav.main a{min-height:44px;border:0}}.js-only{display:none!important}.bk-form [type="submit"]{display:none}</style></noscript>
 </head>
@@ -549,7 +557,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
 
   <div class="ed-spread">
     <figure class="big"><img src="images/studio-room-960.jpg" srcset="images/studio-room-480.jpg 480w, images/studio-room-960.jpg 960w, images/studio-room-1440.jpg 1440w, images/studio-room.jpg 1982w" sizes="(min-width:900px) 62vw, 100vw" width="1982" height="1324" alt="Private treatment suite with a black treatment chair, black cabinets and gold hardware" loading="lazy" decoding="async"><figcaption>The private suite.</figcaption></figure>
-    <figure class="small"><img src="images/studio-lobby-cropped-960.jpg" srcset="images/studio-lobby-cropped-480.jpg 480w, images/studio-lobby-cropped-960.jpg 960w, images/studio-lobby-cropped.jpg 1274w" sizes="(min-width:900px) 34vw, 100vw" width="1274" height="1318" alt="Front desk under a gold ring light" loading="lazy" decoding="async"><figcaption>The front desk, under the gold ring light.</figcaption></figure>
+    <figure class="small"><img onerror="if(this.srcset){this.removeAttribute('srcset');this.removeAttribute('sizes');return};if(this.src.indexOf('lobby-cropped')>-1){this.src='images/studio-lobby.jpg';return}" src="images/studio-lobby-cropped-960.jpg" srcset="images/studio-lobby-cropped-480.jpg 480w, images/studio-lobby-cropped-960.jpg 960w, images/studio-lobby-cropped.jpg 1274w" sizes="(min-width:900px) 34vw, 100vw" width="1274" height="1318" alt="Front desk under a gold ring light" loading="lazy" decoding="async"><figcaption>The front desk, under the gold ring light.</figcaption></figure>
   </div>
 
   <section class="ed-founder" aria-labelledby="ch2">
@@ -567,7 +575,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
     <div class="ed-frame">
       <p class="ed-num">III</p>
       <h2 id="ch3">The zero-pressure charter</h2>
-      <p class="ed-frame-lede">Four commitments for every visit, in writing.</p>
+      <p class="ed-frame-lede">Four proposed commitments, for Shiloh to confirm or change at onboarding.</p>
       <ol>
         <li>We explain prep, process and aftercare before we start.</li>
         <li>We recommend only what fits your features, and we say no when something won’t.</li>
@@ -575,7 +583,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
         <li>Same-day treatment is always optional.</li>
       </ol>
     </div>
-    <p class="ed-note">The first commitment is how Carlee Hoover describes her first visit: “She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after.”</p>
+    <p class="ed-note">The first one matches how Carlee Hoover describes her visit: “She thoroughly explained how to prepare beforehand, what to expect during the appointment, and exactly what to do after.”</p>
   </section>
 
   <section class="ed-voices" aria-labelledby="ch4">
@@ -636,8 +644,8 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
       <p class="consent">By sending this form, you agree that Original Skin Medspa may call or text you about your request. Message and data rates may apply. Please don’t include medical history.</p>
     </form>
     <div class="done" id="done" role="status" tabindex="-1" hidden>
-            <h3>Request received</h3>
-            <p class="done-lede">Here’s the text that would land on your phone.</p>
+            <h3 id="done-h">Request received</h3>
+            <p class="done-lede" id="done-lede">Request received. Shiloh’s coordinator will call or text you back to confirm your time.</p>
             <div class="phone"><div class="screen">
               <div class="thread-head"><span class="av" aria-hidden="true">OS</span><b>Original Skin Medspa</b><small>Text message</small></div>
               <div class="thread" id="thread"></div>
@@ -657,6 +665,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
 <p class="legal" style="margin-bottom:10px;color:var(--gold-lt)">Concept preview by MxMarket Media LLC for Original Skin Medspa. This is not the clinic’s official website, and forms on this page do not send.</p>
 <p class="legal">© 2026 Original Skin Medspa. BOTOX® Cosmetic, Juvederm®, Volbella®, Voluma® and Vollure® are trademarks of their owners. Suitability is decided at consultation, and individual results vary.</p>
 </div></footer>
+<nav class="vbar" aria-label="Preview versions"><span class="vl">Preview</span><a href="index.html">1 Welcome</a><a href="v2-quiz.html">2 Quiz</a><a href="v3-editorial.html" aria-current="page">3 Story</a></nav>
 
 <script>
 (function(){
@@ -689,6 +698,10 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
     if(/^A Saturday/.test(day||'')){if(p&&p[0]==='midday')p=['midday','noon–1 pm'];return p?'a Saturday '+p[0]+', '+p[1]:'a Saturday, 9 am–1 pm';}
     return p?'a Tuesday–Friday '+p[0]+', '+p[1]:'first available, Tuesday–Friday';
   }
+  /* SMS NOTE: Formspree only emails a notification to the clinic. It does not send a text.
+     The sample text thread is for the preview only and stays hidden when SEND_LIVE is true.
+     If automated SMS is turned on later, the first text must include "Reply STOP to opt out"
+     and the number needs A2P 10DLC registration first. */
   function textDemo(info){
     var th=$('#thread'); th.innerHTML='';
     var now=new Date(), hh=now.getHours()%12||12, mm=('0'+now.getMinutes()).slice(-2);
@@ -701,9 +714,9 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
       'We received your free 15-minute consultation request'+(info.tx?' for '+info.tx:'')+' ('+windowOf(info.day,info.time)+').',
       'Shiloh’s coordinator will text or call you shortly from (303) 438-8555 to lock in your time.',
       'Have a quick question before then? Just reply right here.'];
-    setTimeout(function(){ typing.remove(); var b=el('div','bub in');lines.forEach(function(t){b.appendChild(el('p',null,t))});th.appendChild(b); th.appendChild(el('p','deliv','Delivered 3 seconds after you sent it')); }, reduce?200:2600);
+    setTimeout(function(){ typing.remove(); var b=el('div','bub in');lines.forEach(function(t){b.appendChild(el('p',null,t))});th.appendChild(b); }, reduce?200:2600);
   }
-  function finish(info){form.hidden=true;done.hidden=false;done.focus();textDemo(info);}
+  function finish(info,live){form.hidden=true;done.hidden=false;if(live){$('#done-h').textContent='Thank you';$('.phone',done).hidden=true;}else textDemo(info);done.focus();}
   form.addEventListener('submit',function(e){
     e.preventDefault(); status.hidden=true;
     if(form.querySelector('[name="_gotcha"]').value)return;
@@ -711,10 +724,10 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
     var data=new FormData(form);
     var info={name:data.get('name')||'',tx:TX(),day:data.get('preferred_day')||'',time:data.get('preferred_time')||''};
     data.set('treatment',info.tx); data.set('preferred_window',windowOf(info.day,info.time));
-    if(!SEND_LIVE){$('#preview-note').hidden=false;finish(info);return;}
+    if(!SEND_LIVE){$('#preview-note').hidden=false;$('#done-lede').textContent='Here’s the text that would land on your phone.';finish(info);return;}
     submit.disabled=true; submit.textContent='Sending…';
     fetch(form.getAttribute('data-endpoint'),{method:'POST',body:data,headers:{'Accept':'application/json'}})
-      .then(function(r){if(!r.ok)throw 0;finish(info);})
+      .then(function(r){if(!r.ok)throw 0;$('#done-lede').textContent='Request received. Shiloh’s coordinator will call or text you back to confirm your time.';finish(info,true);})
       .catch(function(){status.textContent='That didn’t send. Please try again, or call (303) 438-8555.';status.hidden=false;})
       .then(function(){submit.disabled=false;submit.textContent=label;});
   });

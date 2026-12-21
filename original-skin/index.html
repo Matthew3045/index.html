@@ -355,7 +355,6 @@ form .btn{width:100%;margin-top:4px}
 .typing{align-self:flex-start;background:#2F2A27;border-radius:18px;padding:12px 14px;display:flex;gap:4px}
 .typing i{width:7px;height:7px;border-radius:50%;background:#8E857B;animation:blink 1s infinite}
 .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-.deliv{align-self:flex-start;font-size:.76rem;color:var(--gold-lt);font-weight:700;padding-left:4px}
 @keyframes pop{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
 @keyframes blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
 .done h3{margin-bottom:8px}
@@ -436,6 +435,15 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
  .book{grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.js .reveal img{transform:none}@view-transition{navigation:none}}
+/* Preview version switcher */
+.vbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#191716;border-top:1px solid rgba(200,161,82,.45);font:600 .84rem/1.1 var(--sans)}
+.vbar .vl{color:#B8AEA2;font-weight:500;margin-right:2px;white-space:nowrap}
+.vbar a{flex:1 1 0;max-width:150px;min-height:44px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(200,161,82,.45);border-radius:999px;color:#EDE6DC;text-decoration:none;white-space:nowrap}
+.vbar a[aria-current]{background:#C8A152;border-color:#C8A152;color:#191716;font-weight:700}
+.vbar a:focus-visible{outline:2px solid #EDE6DC;outline-offset:2px}
+body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
+@media (max-width:350px){.vbar .vl{display:none}}
+@media print{.vbar{display:none}body{padding-bottom:0}}
 </style>
 <noscript><style>header{position:static}@media(max-width:999px){.bar{height:auto;min-height:64px;flex-wrap:wrap;padding-top:10px;padding-bottom:4px}.menu-btn{display:none}nav.main{display:flex;flex-wrap:wrap;gap:0 18px;position:static;order:3;width:100%;padding:0;border:0;background:none}nav.main a{min-height:44px;border:0}}#chat-form [type="submit"]{display:none}</style></noscript>
 </head>
@@ -543,7 +551,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
         <div class="m-body">
           <h3>Dullness &amp; Sun Spots</h3>
           <p class="m-why">HydraFacial®, photofacial or laser, matched to your skin.</p>
-          <dl class="m-rows"><div><dt>Visit</dt><dd>HydraFacial® about an hour</dd></div><div><dt>Comfort</dt><dd>No discomfort</dd></div><div><dt>Downtime</dt><dd>Pinkness fades within the hour</dd></div></dl>
+          <dl class="m-rows"><div><dt>Visit</dt><dd>HydraFacial® about an hour</dd></div><div><dt>Comfort</dt><dd>Facials are gentle. Light and laser treatments vary</dd></div><div><dt>Downtime</dt><dd>Minimal after gentle facials. Light and laser treatments vary</dd></div></dl>
           <a class="btn btn-gold" href="#book" data-chip="HydraFacial &amp; Laser" data-who="Emily E" data-plan="Dullness &amp; Sun Spots">Ask Emily E About Dullness &amp; Sun Spots</a>
         </div>
       </div>
@@ -630,7 +638,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
         </figure>
         <figure class="rcard" id="lynnette" data-clamp aria-roledescription="slide" aria-label="Review 4 of 9">
           <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p><span class="ctx">A custom skincare plan</span>
-          <blockquote class="clamp" id="q-lynnette">"If you're looking for a skincare place that genuinely cares about results, this is it. The team is professional, experienced, and takes time to customize treatments based on your skin's needs. The environment is spotless and relaxing, and every step is explained clearly so you feel comfortable and confident. Since starting treatments here, my skin has improved significantly — clearer, brighter, and more hydrated. I confidently recommend this place to anyone serious about improving their skin. Five stars all the way!"</blockquote>
+          <blockquote class="clamp" id="q-lynnette">"If you're looking for a skincare place that genuinely cares about results, this is it. The team is professional, experienced, and takes time to customize treatments based on your skin's needs. The environment is spotless and relaxing, and every step of the process is explained clearly so you feel comfortable and confident. Since starting treatments here, my skin has improved significantly — clearer, brighter, and more hydrated. I confidently recommend this place to anyone serious about improving their skin. Five stars all the way!"</blockquote>
           <button class="rmore" type="button" aria-expanded="false" aria-controls="q-lynnette">Read more</button>
           <div class="byline"><cite>Lynnette Martinez</cite><a class="link" href="reviews.html#lynnette">Lynnette’s story</a></div>
         </figure>
@@ -696,7 +704,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
   <div class="wrap book">
     <div>
       <h2 id="book-h">Your free 15&#8209;minute chat</h2>
-      <p class="promise">Our Broomfield coordinator calls or texts you back within 60 seconds—even evenings and weekends.</p>
+      <p class="promise">Our Broomfield coordinator will call or text you back.</p>
       <p class="pay">Rather call? <a href="tel:+13034388555">(303) 438-8555</a></p>
     </div>
     <div>
@@ -742,8 +750,8 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
         <p class="fine">By sending this form, you agree that Original Skin Medspa may call, text or email you about your request. Message and data rates may apply. Please don’t include medical history.</p>
       </form>
       <div class="done" id="done" role="status" tabindex="-1" hidden>
-        <h3>Request received</h3>
-        <p class="done-lede" id="done-lede">Keep your phone close. Our coordinator will call or text you within 60 seconds to set your time.</p>
+        <h3 id="done-h">Request received</h3>
+        <p class="done-lede" id="done-lede">Our coordinator will call or text you to set your time.</p>
         <div class="phone">
           <div class="screen">
             <div class="thread-head"><span class="av" aria-hidden="true">OS</span><b>Original Skin Medspa</b><small>Text message</small></div>
@@ -765,6 +773,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
 <p class="legal" style="margin-bottom:10px;color:var(--gold-lt)">Concept preview by MxMarket Media LLC for Original Skin Medspa. This is not the clinic’s official website, and forms on this page do not send.</p>
 <p class="legal">© 2026 Original Skin Medspa. BOTOX® Cosmetic, Juvederm®, Volbella®, Voluma® and Vollure® are trademarks of their owners. Suitability is decided at consultation, and individual results vary.</p>
 </div></footer>
+<nav class="vbar" aria-label="Preview versions"><span class="vl">Preview</span><a href="index.html" aria-current="page">1 Welcome</a><a href="v2-quiz.html">2 Quiz</a><a href="v3-editorial.html">3 Story</a></nav>
 
 <script>
 (function(){
@@ -921,6 +930,10 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
     if(m)return p?FULL[m[1]]+' '+p[0]+', '+m[2]+' '+m[3]+', '+p[1]:FULL[m[1]]+', '+m[2]+' '+m[3]+', any time';
     return p?'first available '+p[0]+', '+p[1]:'first available time';
   }
+  /* SMS NOTE: Formspree only emails a notification to the clinic. It does not send a text.
+     The sample text thread is for the preview only and stays hidden when SEND_LIVE is true.
+     If automated SMS is turned on later, the first text must include "Reply STOP to opt out"
+     and the number needs A2P 10DLC registration first. */
   function textDemo(info){
     var th=$('#thread'); if(!th)return; th.innerHTML='';
     var now=new Date(), hh=now.getHours()%12||12, mm=('0'+now.getMinutes()).slice(-2);
@@ -934,20 +947,19 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
       'We received your free 15-minute consultation request'+(tx.length?' for '+listOf(tx):'')+' ('+windowOf(info.day,info.time)+').',
       'Shiloh’s coordinator will text or call you shortly from (303) 438-8555 to lock in your time.',
       'Have a quick question before then? Just reply right here.'];
-    var secs=3;
-    setTimeout(function(){ typing.remove(); var b=el('div','bub in');lines.forEach(function(t){b.appendChild(el('p',null,t))});th.appendChild(b); th.appendChild(el('p','deliv','Delivered '+secs+' seconds after you sent it')); }, reduce?200:2600);
+    setTimeout(function(){ typing.remove(); var b=el('div','bub in');lines.forEach(function(t){b.appendChild(el('p',null,t))});th.appendChild(b); }, reduce?200:2600);
   }
-  function finish(info){form.reset();satHours();form.hidden=true;done.hidden=false;done.focus();textDemo(info);}
+  function finish(info,live){form.reset();satHours();form.hidden=true;done.hidden=false;if(live){$('#done-h').textContent='Thank you';$('.phone',done).hidden=true;}else textDemo(info);done.focus();}
   form.addEventListener('submit',function(e){
     e.preventDefault(); status.hidden=true;
     if(!form.checkValidity()){form.reportValidity();return;}
     var data=new FormData(form), picked=data.getAll('concerns');
     var info={name:data.get('name')||'',concerns:picked,day:data.get('preferred_day')||'',time:data.get('preferred_time')||''};
     data.delete('concerns'); data.append('concerns',picked.join(', ')||'None selected');
-    if(!SEND_LIVE){$('#preview-note').hidden=false;$('#done-lede').textContent='Keep your phone close. Here’s the text that would land within 60 seconds.';finish(info);return;}
+    if(!SEND_LIVE){$('#preview-note').hidden=false;$('#done-lede').textContent='Here’s a sample of a text your coordinator could send.';finish(info);return;}
     submit.disabled=true; submit.textContent='Sending…';
     fetch(form.getAttribute('data-endpoint'),{method:'POST',body:data,headers:{'Accept':'application/json'}})
-      .then(function(r){if(!r.ok)throw 0;$('#done-lede').textContent='Keep your phone close. This text is on its way.';finish(info);})
+      .then(function(r){if(!r.ok)throw 0;$('#done-lede').textContent='Request received. Shiloh’s coordinator will call or text you back to confirm your time.';finish(info,true);})
       .catch(function(){status.textContent='That didn’t send. Please try again, or call (303) 438-8555.';status.hidden=false;})
       .then(function(){submit.disabled=false;submit.textContent=label;});
   });
