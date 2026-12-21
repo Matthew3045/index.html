@@ -362,7 +362,7 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:559px){.foot{display:grid;grid-template-columns:repeat(2,auto);justify-content:center;justify-items:center;gap:0 30px}}
 .foot a{text-decoration:none;color:var(--alabaster);font-weight:600}
 .legal{font-size:.78rem;max-width:620px;margin:0 auto}
-.disclose{max-width:620px;margin:0 auto 12px;padding:10px 14px;border:1px dashed rgba(200,161,82,.4);border-radius:12px;font-size:.78rem;color:var(--ink-body)}
+.disclose{max-width:620px;margin:0 auto 12px;padding:10px 14px;border:1px solid rgba(200,161,82,.28);border-radius:12px;background:rgba(42,38,35,.35);font-size:.78rem;color:var(--ink-body)}
 
 @media(hover:hover){
  .rcard,.story,.path,.plan>div{transition:border-color .3s,transform .35s cubic-bezier(.2,.7,.2,1),background .25s}
@@ -516,6 +516,8 @@ address a,.foot a{display:inline-flex;align-items:center;min-height:44px}
 body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 @media (max-width:350px){.vbar .vl{display:none}}
 @media print{.vbar{display:none}body{padding-bottom:0}}
+/* Keep plain hyphens looking like hyphens: this font draws a hyphen between two numbers as a dash */
+html,body,input,button,select,textarea{font-variant-ligatures:no-contextual;font-feature-settings:"calt" 0}
 </style>
 <noscript><style>header{position:static}@media(max-width:999px){.bar{height:auto;min-height:64px;flex-wrap:wrap;padding-top:10px;padding-bottom:4px}.menu-btn{display:none}nav.main{display:flex;flex-wrap:wrap;gap:0 18px;position:static;order:3;width:100%;padding:0;border:0;background:none}nav.main a{min-height:44px;border:0}}.js-only{display:none!important}.bk-form [type="submit"]{display:none}</style></noscript>
 </head>
@@ -525,21 +527,21 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 <header><div class="bar">
 <a class="brand" href="index.html" aria-label="Original Skin Medspa home"><img src="images/logo-horizontal-480.png" srcset="images/logo-horizontal-480.png 480w, images/logo-horizontal.png 803w" sizes="(min-width:720px) 160px, 140px" width="803" height="243" alt="Original Skin Medspa" class="logo-h" onerror="this.outerHTML='&lt;span class=&quot;word&quot;&gt;Original Skin&lt;/span&gt;'"></a>
 <nav class="main" id="nav" aria-label="Main"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="about.html">Meet the Team</a><a href="reviews.html">Client Stories</a></nav>
-<div class="actions"><a class="btn btn-gold pill" href="#invite" aria-label="Free 15-Min Chat"><span class="s">Free Chat</span><span class="l">Free 15-Min Chat</span></a>
+<div class="actions"><a class="btn btn-gold pill" href="#invite" aria-label="Book a free chat"><span class="s">Free Chat</span><span class="l">Book a Free Chat</span></a>
 <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open menu">☰</button></div></div></header>
 
 <main id="main">
 <article class="ed" aria-labelledby="ed-h">
   <div class="ed-mast wrap">
-    <div class="ed-flag"><p class="ed-kicker">THE BROOMFIELD STANDARD • STUDIO FEATURE</p><p class="ed-by">From Original Skin Medspa, 6821 W 120th Ave, Broomfield</p></div>
+    <div class="ed-flag"><p class="ed-kicker">The Broomfield Standard, a studio feature</p><p class="ed-by">From Original Skin Medspa, 6821 W 120th Ave, Broomfield</p></div>
     <h1 id="ed-h">The quiet room on 120th Avenue.</h1>
-    <p class="ed-deck">For more than 18 years, Original Skin Medspa has looked after clients in Broomfield. Today its owner, Shiloh Brown, runs it as an unhurried, owner-led studio.</p>
+    <p class="ed-deck">For more than 18 years, Original Skin Medspa has looked after clients in Broomfield. Today its owner, Shiloh Brown, runs the studio herself at an unhurried pace.</p>
   </div>
 
   <figure class="ed-lead"><img src="images/studio-hero-960.jpg" srcset="images/studio-hero-480.jpg 480w, images/studio-hero-960.jpg 960w, images/studio-hero-1440.jpg 1440w, images/studio-hero.jpg 1982w" sizes="100vw" width="1982" height="1322" alt="The Original Skin Medspa lounge, with the lit gold tree sign and peacock velvet chairs" fetchpriority="high" decoding="async"><figcaption>The lounge at 6821 W 120th Ave, Suite A.</figcaption></figure>
 
   <section class="ed-ch ed-col" aria-labelledby="ch1">
-    <p class="ed-num">I</p><h2 id="ch1">The studio</h2>
+    <h2 id="ch1">The studio</h2>
     <p class="ed-drop">Original Skin Medspa has looked after clients for more than 18 years. It lives in a single suite at 6821 W 120th Ave, the same address as Illuma Beauty Studios, the studio of its owner, Shiloh Brown.</p>
     <p>Illuma is a play on illuminate: to light it up, or shine light on it. Brightening clients’ lives has always been the intention, the studio says, and the room shows it. A lit gold tree glows on the lounge wall, peacock-blue velvet chairs wait by the window, and the private suite is finished in black and gold.</p>
     <p>Shiloh has worked in beauty since 2005. Originally from Utah, she owned a salon for more than ten years, became a Master Aesthetician and permanent makeup artist in 2010, and moved to Colorado in 2016. She is a five-times certified permanent cosmetics artist.</p>
@@ -548,11 +550,11 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 
       <figure class="ed-pull" id="voice-roberta">
       <blockquote>“Patty was right, Shiloh is a sweetheart and I will be well taken care of.”</blockquote>
-      <figcaption><cite>Roberta Cruz</cite><span>A long-time client · Google review</span><a href="reviews.html#roberta">Read Roberta’s full review</a></figcaption>
+      <figcaption><cite>Roberta Cruz</cite><span>A long-time client, Google review</span><a href="reviews.html#roberta">Read Roberta’s full review</a></figcaption>
     </figure>
 
   <section class="ed-col ed-cont" aria-label="The studio, continued">
-    <p>What the studio isn’t built for is volume. Every visit starts with a free 15-minute chat, the plan starts with the whole face, and nobody is hurried toward a yes.</p>
+    <p>What the studio isn’t built for is volume. Every visit starts with a free chat, the plan starts with the whole face, and nobody is hurried toward a yes.</p>
   </section>
 
   <div class="ed-spread">
@@ -563,8 +565,8 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
   <section class="ed-founder" aria-labelledby="ch2">
     <figure><img src="images/shiloh-brown-960.jpg" srcset="images/shiloh-brown-480.jpg 480w, images/shiloh-brown-960.jpg 960w, images/shiloh-brown-1440.jpg 1440w, images/shiloh-brown.jpg 1980w" sizes="(min-width:900px) 44vw, 100vw" width="1980" height="2392" alt="Shiloh Brown, owner of Original Skin Medspa" loading="lazy" decoding="async"></figure>
     <div>
-      <p class="ed-num">II</p><h2 id="ch2">Who you’ll see</h2>
-      <p class="ed-cred">Shiloh Brown <span>Owner • Master Aesthetician &amp; 5× Certified PMU Artist • CO Lic. #COZ.6000735</span></p>
+      <h2 id="ch2">Who you’ll see</h2>
+      <p class="ed-cred">Shiloh Brown <span>Owner, Master Aesthetician &amp; 5× Certified PMU Artist, CO Lic. #COZ.6000735</span></p>
       <p>Shiloh handles injectables and permanent makeup herself.</p>
       <p>Emily Higgins, known in the studio as Emily H, is a licensed aesthetician certified with Elleebana®. She does lash lifts and tints, and lash extensions.</p>
       <p>Emily Eastburn, Emily E, is a licensed aesthetician and massage therapist. She does UV lashes and HydraFacial® treatments, which take about an hour.</p>
@@ -573,7 +575,7 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 
   <section class="ed-charter" aria-labelledby="ch3">
     <div class="ed-frame">
-      <p class="ed-num">III</p>
+      
       <h2 id="ch3">The zero-pressure charter</h2>
       <p class="ed-frame-lede">Four proposed commitments, for Shiloh to confirm or change at onboarding.</p>
       <ol>
@@ -587,29 +589,29 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
   </section>
 
   <section class="ed-voices" aria-labelledby="ch4">
-    <div class="ed-col"><p class="ed-num">IV</p><h2 id="ch4">Voices from Broomfield</h2></div>
+    <div class="ed-col"><h2 id="ch4">Voices from Broomfield</h2></div>
     <figure class="ed-pull" id="voice-carlee">
       <blockquote>“She made me feel completely calm and comfortable the entire time.”</blockquote>
-      <figcaption><cite>Carlee Hoover</cite><span>First-time BOTOX® · Google review</span><a href="reviews.html#carlee">Read Carlee’s full review</a></figcaption>
+      <figcaption><cite>Carlee Hoover</cite><span>First-time BOTOX®, Google review</span><a href="reviews.html#carlee">Read Carlee’s full review</a></figcaption>
     </figure>
     <figure class="ed-pull r" id="voice-rikki">
       <blockquote>“I was a lil nervous to do lip filler, but Shiloh put me at ease and did EXACTLY what I asked her for.”</blockquote>
-      <figcaption><cite>Rikki Weis</cite><span>Lip filler · Google review</span><a href="reviews.html#rikki">Read Rikki’s full review</a></figcaption>
+      <figcaption><cite>Rikki Weis</cite><span>Lip filler, Google review</span><a href="reviews.html#rikki">Read Rikki’s full review</a></figcaption>
     </figure>
     <figure class="ed-pull" id="voice-shannon">
       <blockquote>“The environment is so welcoming and comfortable, it honestly feels like a second home every time I walk in.”</blockquote>
-      <figcaption><cite>Shannon Foley</cite><span>Two years of lashes · Google review</span><a href="reviews.html#shannon">Read Shannon’s full review</a></figcaption>
+      <figcaption><cite>Shannon Foley</cite><span>Two years of lashes, Google review</span><a href="reviews.html#shannon">Read Shannon’s full review</a></figcaption>
     </figure>
     <figure class="ed-pull r" id="voice-lynnette">
       <blockquote>“The team is professional, experienced, and takes time to customize treatments based on your skin's needs.”</blockquote>
-      <figcaption><cite>Lynnette Martinez</cite><span>A custom skincare plan · Google review</span><a href="reviews.html#lynnette">Read Lynnette’s full review</a></figcaption>
+      <figcaption><cite>Lynnette Martinez</cite><span>A custom skincare plan, Google review</span><a href="reviews.html#lynnette">Read Lynnette’s full review</a></figcaption>
     </figure>
-    <p class="ed-col ed-all"><a href="reviews.html">Read every client story</a> · <span>4.9 ★ (89 Google Reviews)</span></p>
+    <p class="ed-col ed-all"><a href="reviews.html">Read every client story</a> <span>(4.9 ★ from 89 Google reviews)</span></p>
   </section>
 
   <section class="ed-invite" id="invite" aria-labelledby="ch5">
-    <p class="ed-num">V</p>
-    <h2 id="ch5">Start with fifteen minutes.</h2>
+    
+    <h2 id="ch5">Start with a free chat.</h2>
     <p class="ed-invite-lede">A free chat about what you’d like, and what you wouldn’t. Leave your name and number, and Shiloh’s coordinator will text or call from (303) 438-8555 to set a time.</p>
     <form class="bk-form" id="e-form" method="POST" data-endpoint="https://formspree.io/f/mkodbawg" novalidate>
       <input type="hidden" name="funnel_version" id="funnel-field" value="">
@@ -625,7 +627,7 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
           <option value="HydraFacial®">HydraFacial®, with Emily E</option>
         </select></div>
       <fieldset><legend>Day</legend><div class="chips" role="radiogroup" aria-label="Day">
-              <label class="chip"><input type="radio" name="preferred_day" value="Tue–Fri daytime" checked><span>Tue–Fri daytime</span></label>
+              <label class="chip"><input type="radio" name="preferred_day" value="Tuesday to Friday daytime" checked><span>Tuesday to Friday</span></label>
               <label class="chip"><input type="radio" name="preferred_day" value="A Saturday (every other, 9 to 1)"><span>Every other Saturday</span></label>
             </div></fieldset>
       <fieldset><legend>Time of day</legend><div class="chips times" role="radiogroup" aria-label="Time of day">
@@ -639,7 +641,7 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
         <div class="field"><label class="f" for="e-phone">Mobile number</label><input id="e-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required></div>
       </div>
       <noscript><p class="nojs-call">To book without JavaScript, call <a href="tel:+13034388555">(303) 438-8555</a>, Tuesday to Friday 9 to 5 or every other Saturday 9 to 1.</p></noscript>
-      <button class="btn btn-gold" type="submit">Request My Free 15-Min Chat</button>
+      <button class="btn btn-gold" type="submit">Request My Free Chat</button>
       <p class="status" role="alert" hidden></p>
       <p class="consent">By sending this form, you agree that Original Skin Medspa may call or text you about your request. Message and data rates may apply. Please don’t include medical history.</p>
     </form>
@@ -659,7 +661,7 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
 
 <footer><div class="wrap">
 <a class="brand" href="index.html" aria-label="Original Skin Medspa home"><img src="images/logo-stacked-420.png" srcset="images/logo-stacked-420.png 420w, images/logo-stacked.png 500w" sizes="210px" width="500" height="500" alt="Original Skin Medspa" class="logo-s" loading="lazy" decoding="async" onerror="this.outerHTML='&lt;span class=&quot;word&quot;&gt;Original Skin Medspa&lt;/span&gt;'"></a>
-<address>6821 W 120th Ave, Suite A, Broomfield, CO 80020<br>Tue–Fri 9–5 and every other Saturday 9–1<br><a href="tel:+13034388555">(303) 438-8555</a>&emsp;<a href="mailto:info@originalskinclinic.com">info@originalskinclinic.com</a></address>
+<address>6821 W 120th Ave, Suite A, Broomfield, CO 80020<br>Tuesday to Friday 9 to 5, and every other Saturday 9 to 1<br><a href="tel:+13034388555">(303) 438-8555</a>&emsp;<a href="mailto:info@originalskinclinic.com">info@originalskinclinic.com</a></address>
 <nav class="foot" aria-label="Footer"><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="about.html">Meet the Team</a><a href="reviews.html">Client Stories</a></nav>
 <p class="disclose">Colorado HB25-1024 disclosure (C.R.S. §§ 12-240-147 and 12-255-137): delegating physician or APRN name and Colorado license number, to be added at onboarding.</p>
 <p class="legal" style="margin-bottom:10px;color:var(--gold-lt)">Concept preview by MxMarket Media LLC for Original Skin Medspa. This is not the clinic’s official website, and forms on this page do not send.</p>
@@ -692,11 +694,11 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
     mid.nextElementSibling.querySelector('small').textContent=isSat?'12 to 1':'12 to 2';
   }
   $$('input[name="preferred_day"]',form).forEach(function(r){r.addEventListener('change',satHours)});
-  var PART={'Morning, 9 to 12':['morning','9 am–noon'],'Midday, 12 to 2':['midday','noon–2 pm'],'Afternoon, 2 to 5':['afternoon','2–5 pm']};
+  var PART={'Morning, 9 to 12':['morning','9 am to noon'],'Midday, 12 to 2':['midday','noon to 2 pm'],'Afternoon, 2 to 5':['afternoon','2 to 5 pm']};
   function windowOf(day,time){
     var p=PART[time];
-    if(/^A Saturday/.test(day||'')){if(p&&p[0]==='midday')p=['midday','noon–1 pm'];return p?'a Saturday '+p[0]+', '+p[1]:'a Saturday, 9 am–1 pm';}
-    return p?'a Tuesday–Friday '+p[0]+', '+p[1]:'first available, Tuesday–Friday';
+    if(/^A Saturday/.test(day||'')){if(p&&p[0]==='midday')p=['midday','noon to 1 pm'];return p?'a Saturday '+p[0]+', '+p[1]:'a Saturday, 9 am to 1 pm';}
+    return p?'a Tuesday to Friday '+p[0]+', '+p[1]:'first available, Tuesday to Friday';
   }
   /* SMS NOTE: Formspree only emails a notification to the clinic. It does not send a text.
      The sample text thread is for the preview only and stays hidden when SEND_LIVE is true.
@@ -707,11 +709,11 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
     var now=new Date(), hh=now.getHours()%12||12, mm=('0'+now.getMinutes()).slice(-2);
     function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;}
     th.appendChild(el('p','stamp','Today '+hh+':'+mm+(now.getHours()<12?' AM':' PM')));
-    th.appendChild(el('div','bub out','Free 15-minute chat request'));
+    th.appendChild(el('div','bub out','Free chat request'));
     var typing=el('div','typing'); typing.innerHTML='<i></i><i></i><i></i>'; typing.setAttribute('aria-label','Typing'); th.appendChild(typing);
     var first=(info.name.trim().split(/\s+/)[0]||'there'); first=first.charAt(0).toUpperCase()+first.slice(1);
-    var lines=['Hi '+first+' — it’s Original Skin Medspa.',
-      'We received your free 15-minute consultation request'+(info.tx?' for '+info.tx:'')+' ('+windowOf(info.day,info.time)+').',
+    var lines=['Hi '+first+', it’s Original Skin Medspa.',
+      'We received your free consultation request'+(info.tx?' for '+info.tx:'')+' ('+windowOf(info.day,info.time)+').',
       'Shiloh’s coordinator will text or call you shortly from (303) 438-8555 to lock in your time.',
       'Have a quick question before then? Just reply right here.'];
     setTimeout(function(){ typing.remove(); var b=el('div','bub in');lines.forEach(function(t){b.appendChild(el('p',null,t))});th.appendChild(b); }, reduce?200:2600);
@@ -725,7 +727,7 @@ body{padding-bottom:calc(61px + env(safe-area-inset-bottom))}
     var info={name:data.get('name')||'',tx:TX(),day:data.get('preferred_day')||'',time:data.get('preferred_time')||''};
     data.set('treatment',info.tx); data.set('preferred_window',windowOf(info.day,info.time));
     if(!SEND_LIVE){$('#preview-note').hidden=false;$('#done-lede').textContent='Here’s the text that would land on your phone.';finish(info);return;}
-    submit.disabled=true; submit.textContent='Sending…';
+    submit.disabled=true; submit.textContent='Sending';
     fetch(form.getAttribute('data-endpoint'),{method:'POST',body:data,headers:{'Accept':'application/json'}})
       .then(function(r){if(!r.ok)throw 0;$('#done-lede').textContent='Request received. Shiloh’s coordinator will call or text you back to confirm your time.';finish(info,true);})
       .catch(function(){status.textContent='That didn’t send. Please try again, or call (303) 438-8555.';status.hidden=false;})
