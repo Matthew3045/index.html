@@ -328,6 +328,14 @@
   .section-title{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,6vw,2.7rem);letter-spacing:0;text-shadow:none}
   .terms h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,4.6vw,1.8rem);line-height:1.2}
   .card .tag{background:linear-gradient(135deg,#f7d57a 0%,#f5c451 30%,#d4af37 70%,#b8922a 100%);color:#0b0c10}
+
+  .page-hero{position:relative;background:linear-gradient(180deg,rgba(11,12,16,0) 0,rgba(11,12,16,0) calc(100% - 170px),#0b0c10 100%),linear-gradient(122deg,#0b0a0a 0 34%,#2a1e0c 46%,#0d0b09 55%,#0b0a0a 70%,#1f1709 82%,#0b0a0a 92%);border-bottom:0}
+  .page-hero h1 em{display:block}
+  .cnr{position:absolute;width:26px;height:26px;border:0 solid #d4af37;pointer-events:none}
+  .cnr.a,.cnr.b{top:10px}.cnr.c,.cnr.d{bottom:10px}.cnr.a,.cnr.c{left:10px}.cnr.b,.cnr.d{right:10px}
+  .cnr.a{border-width:1.5px 0 0 1.5px}.cnr.b{border-width:1.5px 1.5px 0 0}.cnr.c{border-width:0 0 1.5px 1.5px}.cnr.d{border-width:0 1.5px 1.5px 0}
+  body{background-image:radial-gradient(90% 700px at 0% 30%,rgba(212,175,55,.10),transparent 70%),radial-gradient(90% 700px at 100% 68%,rgba(212,175,55,.08),transparent 70%)}
+  .card{border-color:rgba(212,175,55,.38);background-image:linear-gradient(90deg,transparent,#f5c451,transparent),radial-gradient(130% 40% at 0% 0%,rgba(212,175,55,.10),transparent 62%);background-size:100% 1px,100% 100%;background-repeat:no-repeat}
 </style>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="6b19db3f-43b6-4977-90e3-e21279865c65"></script>
 </head>
@@ -355,6 +363,7 @@
 </header>
 
 <div class="page-hero">
+  <i class="cnr a"></i><i class="cnr b"></i><i class="cnr c"></i><i class="cnr d"></i>
   <h1>Terms <em>&amp; Conditions</em></h1>
   <p>Clear terms, zero surprises. Here’s exactly how booking, payment, delivery, retouches, and rescheduling work when you hire me.</p>
 </div>

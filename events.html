@@ -612,6 +612,60 @@
   /* ---------- 404 ---------- */
   .lost-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
 
+  /* ---------- Flow: soft edges between sections ---------- */
+  .sec-alt{background:linear-gradient(180deg,rgba(18,21,30,0),rgba(18,21,30,.55) 140px,rgba(18,21,30,.3) calc(100% - 140px),rgba(18,21,30,0))}
+  @media (max-width:759px){.sec{padding:64px 0}}
+
+  /* ---------- Golden opening, same as the homepage ---------- */
+  .page-hero,.svc-hero{background:linear-gradient(180deg,rgba(11,12,16,0) 0,rgba(11,12,16,0) calc(100% - 170px),#0b0c10 100%),linear-gradient(122deg,#0b0a0a 0 34%,#2a1e0c 46%,#0d0b09 55%,#0b0a0a 70%,#1f1709 82%,#0b0a0a 92%);text-align:center;padding-top:calc(128px + env(safe-area-inset-top));padding-bottom:56px}
+  .page-hero::before,.svc-hero::before{display:none}
+  .page-hero::after,.svc-hero::after{left:50%;right:auto;bottom:0;width:1px;height:38px;background:linear-gradient(180deg,rgba(212,175,55,0),#d4af37)}
+  .cnr{position:absolute;width:26px;height:26px;border:0 solid #d4af37;pointer-events:none}
+  .cnr.a,.cnr.b{top:calc(82px + env(safe-area-inset-top))}.cnr.c,.cnr.d{bottom:8px}
+  .cnr.a,.cnr.c{left:8px}.cnr.b,.cnr.d{right:8px}
+  .cnr.a{border-width:1.5px 0 0 1.5px}.cnr.b{border-width:1.5px 1.5px 0 0}.cnr.c{border-width:0 0 1.5px 1.5px}.cnr.d{border-width:0 1.5px 1.5px 0}
+  .page-hero .crumbs,.svc-hero .crumbs{display:none}
+  .page-hero .eyebrow::after,.svc-hero .eyebrow::after{content:"";width:34px;height:1px;background:linear-gradient(90deg,var(--acc),transparent)}
+  .page-hero h1,.svc-hero h1{margin-top:12px;font-family:var(--serif);font-weight:700;font-size:clamp(2.2rem,10.3vw,2.6rem);line-height:1.02;letter-spacing:0;color:#fff;text-wrap:balance}
+  .page-hero h1 em,.svc-hero h1 em{display:block;font-style:italic;background:none;color:var(--acc2);padding-right:0}
+  .page-hero .lede,.svc-hero .lede{margin:16px auto 0;font-size:.95rem;line-height:1.65;color:#d7d9df;text-wrap:pretty}
+  .page-hero .hero-ctas,.svc-hero .hero-ctas{justify-content:center;gap:10px;margin-top:18px}
+  .page-hero .hero-ctas .btn,.svc-hero .hero-ctas .btn{flex:1 1 100%}
+  .page-hero .jump,.page-hero .lost-links{justify-content:center}
+  .svc-hero .svc-shot{border:1px solid #d4af37;border-radius:10px}
+  .svc-hero .svc-shot::after{display:none}
+  .page-hero+.sec,.svc-hero+.sec{padding-top:48px}
+  @media (max-width:959px){
+    .svc-hero .svc-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
+    .svc-hero .svc-grid>div{display:contents}
+    .svc-hero .eyebrow{order:1;align-self:center}
+    .svc-hero h1{order:2}
+    .svc-hero .svc-shot{order:3;width:100%;margin-top:16px}
+    .svc-hero .svc-shot img,.svc-hero .svc-shot.tall img{aspect-ratio:16/10;max-height:none;object-position:50% 35%}
+    .svc-hero .lede{order:4}
+    .svc-hero .hero-ctas{order:5}
+  }
+  @media (min-width:760px){
+    .page-hero h1,.svc-hero h1{font-size:clamp(3.2rem,5vw,4.6rem)}
+    .page-hero .hero-ctas .btn,.svc-hero .hero-ctas .btn{flex:0 0 auto;min-width:280px}
+  }
+  @media (min-width:960px){
+    .svc-hero{text-align:left}
+    .svc-hero .lede{margin-left:0}
+    .svc-hero .hero-ctas{justify-content:flex-start}
+    .svc-hero .eyebrow::after{display:none}
+    .svc-hero .svc-shot img,.svc-hero .svc-shot.tall img{aspect-ratio:4/3;width:100%;height:auto;max-height:none;object-fit:cover;object-position:50% 30%}
+  }
+
+  /* ---------- Gold accents ---------- */
+  .sec{position:relative;background:linear-gradient(180deg,#0b0c10 0,rgba(11,12,16,0) 150px,rgba(11,12,16,0) calc(100% - 150px),#0b0c10 100%),radial-gradient(130% 520px at 0% 18%,rgba(212,175,55,.15),transparent 68%),radial-gradient(120% 480px at 100% 82%,rgba(212,175,55,.09),transparent 68%)}
+  .sec.sec-alt{background:linear-gradient(180deg,#0b0c10 0,rgba(11,12,16,0) 170px,rgba(11,12,16,0) calc(100% - 170px),#0b0c10 100%),linear-gradient(122deg,transparent 0 30%,rgba(212,175,55,.13) 45%,transparent 58%,transparent 70%,rgba(212,175,55,.085) 82%,transparent 94%),#0d0c0c}
+  .sec+.sec::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(320px,76%);height:1px;background:linear-gradient(90deg,transparent,#d4af37,transparent)}
+  .sec+.sec::after{content:"";position:absolute;top:-3px;left:50%;width:7px;height:7px;margin-left:-3.5px;transform:rotate(45deg);background:#d4af37;box-shadow:0 0 14px rgba(245,196,81,.85)}
+  .panel,.form-card,.cal-card,.tile,.card{border-color:rgba(212,175,55,.38);background-color:#13151d;background-image:linear-gradient(90deg,transparent,#f5c451,transparent),radial-gradient(130% 80% at 0% 0%,rgba(212,175,55,.13),transparent 62%);background-size:100% 1px,100% 100%;background-repeat:no-repeat;box-shadow:0 18px 44px rgba(0,0,0,.45),0 0 28px rgba(212,175,55,.07)}
+  .faq-list details,.qa,.faq-mini details{border-color:rgba(212,175,55,.34)}
+  .site-footer{border-top:1px solid rgba(212,175,55,.45);background:radial-gradient(80% 260px at 50% 0,rgba(212,175,55,.14),transparent 72%),#030305}
+
   </style>
 
   
@@ -651,14 +705,15 @@
 </header>
 <main id="main">
   <section class="svc-hero" aria-labelledby="page-title">
+    <i class="cnr a"></i><i class="cnr b"></i><i class="cnr c"></i><i class="cnr d"></i>
     <div class="wrap svc-grid">
       <div>
         <p class="crumbs"><a href="index.html">Home</a><span>/</span>Events</p>
         <p class="eyebrow">Event Coverage</p>
-        <h1 id="page-title">It only happens once. <em>Relive it in 4K.</em></h1>
+        <h1 id="page-title">It only happens once, <em>so relive it in 4K</em></h1>
         <p class="lede">There’s no redo for the speech, the surprise, or the moment the room erupts. I capture it with cinema cameras and clean wireless audio, then cut a highlight reel you’ll actually rewatch.</p>
         <div class="hero-ctas">
-          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc" data-calendly data-umami-event="Book on calendar">Book on my calendar</a>
+          <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc" data-calendly data-umami-event="Book on calendar">Book your shoot</a>
           <a href="pricing.html#quote" class="hero-link">Get a quote ➔</a>
         </div>
       </div>
@@ -672,7 +727,7 @@
     <div class="wrap">
       <div class="sec-head rv">
         <p class="eyebrow">The difference</p>
-        <h2 class="h2" id="work-title">Raw file in. <em>Finished frame</em> out.</h2>
+        <h2 class="h2" id="work-title">From raw file to <em>finished frame</em></h2>
         <p class="lede">Drag the slider to compare a raw camera file with my final edit, then browse recent work.</p>
       </div>
       <div class="rv">
@@ -811,7 +866,7 @@
     <div class="wrap">
       <div class="sec-head book-head rv">
         <p class="eyebrow">Book a shoot</p>
-        <h2 class="h2" id="book-title">Two ways to <em>book.</em></h2>
+        <h2 class="h2" id="book-title">Two ways to <em>book</em></h2>
         <p class="lede">Send me your date and venue, or pick a time to talk it through.</p>
       </div>
       <div class="book-grid">
