@@ -511,6 +511,40 @@
   }
   @media (prefers-reduced-motion:reduce){.rec i{animation:none}.mm .ptr,.follow{transition:none}}
 
+  /* ---------- Room to breathe ---------- */
+  .lp{min-height:0;display:block;padding-bottom:56px}
+  .lp-grid{grid-template-areas:"head" "screen" "act";gap:26px}
+  .lp-head{padding-top:26px}
+  .lp h1{font-size:clamp(2.6rem,12vw,3.2rem);line-height:1.04}
+  .screen{aspect-ratio:4/3}
+  .lp-line{font-size:1rem;line-height:1.65}
+  .lp-act .btn{margin-top:22px}
+  .lp-fine{margin-top:14px}
+  @media (max-width:899px) and (max-height:750px){.lp{padding-bottom:44px}.lp-grid{gap:18px}.lp-head{padding-top:12px}.lp h1{font-size:2.4rem}.screen{aspect-ratio:16/11}.lp-line{font-size:.92rem;line-height:1.5}.lp-act .btn{min-height:50px;margin-top:14px}}
+  .shots-sec{text-align:center}
+  .lp+.shots-sec.sec{padding-top:20px}
+  .shots-sec .lp-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;max-width:620px;margin:0 auto}
+  .shots-sec .lp-tiles a{height:auto;overflow:visible;border-radius:0}
+  .shots-sec .lp-tiles img{height:auto;aspect-ratio:4/5;border:1px solid rgba(212,175,55,.55);border-radius:8px}
+  .shots-sec .lp-tiles span{position:static;display:block;margin-top:8px;padding:0;background:none;font-size:.86rem;line-height:1.15;white-space:nowrap}
+  @media (min-width:760px){.shots-sec .lp-tiles{gap:18px}.shots-sec .lp-tiles span{font-size:1.1rem;margin-top:10px}}
+  .shots-sec .lp-rev{max-width:620px;margin:40px auto 0;padding-top:34px}
+  .shots-sec .swipe .q{font-size:1.25rem;line-height:1.5}
+  .shots-sec .swipe a{text-align:center}
+  .shots-sec .swipe .who{margin-top:14px}
+  .shots-sec .dots{justify-content:center;margin-top:16px}
+  @media (min-width:760px){.shots-sec .lp-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}}
+  @media (min-width:900px){.lp{padding:130px 0 90px}.lp-grid{grid-template-areas:"head screen" "act screen";row-gap:28px}.lp-head{padding-top:0}.screen{align-self:center}.lp h1{font-size:clamp(3.4rem,5.4vw,5rem)}}
+  .sec-head{margin-bottom:clamp(44px,7vw,72px)}
+  .sec .lede{line-height:1.75}
+  .steps li{padding-top:36px;padding-bottom:36px;row-gap:12px}
+  .steps p{line-height:1.75}
+  .price-list li{padding:19px 0}
+  .price-list{margin:32px 0 26px}
+  .faq-list{gap:16px;margin-top:18px}
+  @media (max-width:759px){.sec{padding:68px 0}.lp+.sec{padding-top:52px}.price-main{padding:40px 26px}}
+  @media (min-width:760px){.steps li{padding-top:36px;padding-bottom:0}}
+
   </style>
   
 
@@ -654,16 +688,21 @@
         <button type="button" class="rec stby" id="rec" aria-label="Play the video" hidden><i></i><span>STBY</span></button>
         <div class="mm" aria-hidden="true"><svg viewBox="0 0 212 34"><text x="16" y="11" text-anchor="middle" font-size="11">3</text><text x="8" y="11" text-anchor="middle" font-size="11">-</text><circle cx="26" cy="7.5" r="1.4"/><circle cx="36" cy="7.5" r="1.4"/><text x="46" y="11" text-anchor="middle" font-size="11">2</text><circle cx="56" cy="7.5" r="1.4"/><circle cx="66" cy="7.5" r="1.4"/><text x="76" y="11" text-anchor="middle" font-size="11">1</text><circle cx="86" cy="7.5" r="1.4"/><circle cx="96" cy="7.5" r="1.4"/><text x="106" y="11" text-anchor="middle" font-size="11">0</text><circle cx="116" cy="7.5" r="1.4"/><circle cx="126" cy="7.5" r="1.4"/><text x="136" y="11" text-anchor="middle" font-size="11">1</text><circle cx="146" cy="7.5" r="1.4"/><circle cx="156" cy="7.5" r="1.4"/><text x="166" y="11" text-anchor="middle" font-size="11">2</text><circle cx="176" cy="7.5" r="1.4"/><circle cx="186" cy="7.5" r="1.4"/><text x="196" y="11" text-anchor="middle" font-size="11">3</text><text x="204" y="11" text-anchor="middle" font-size="11">+</text><g class="ptr" id="mm-ptr"><path d="M106 14l4.5 6h-9z"/></g><text x="106" y="32" text-anchor="middle" font-size="11" id="mm-val">M.M. ±0.0</text></svg></div>
       </div>
-      <div class="lp-tiles" id="services">
-        <a href="real-estate.html"><img src="images/card-realestate.jpg" alt="Front of a townhome" width="240" height="300" decoding="async" /><span>Real Estate</span></a>
-        <a href="automotive.html"><img src="images/card-automotive.jpg" alt="Blue supercar in motion" width="240" height="300" decoding="async" /><span>Automotive</span></a>
-        <a href="events.html"><img src="images/card-events.jpg" alt="Kids at a birthday party" width="240" height="300" decoding="async" /><span>Events</span></a>
-        <a href="marketing.html"><img src="images/card-marketing.jpg" alt="Server presenting a dish to a guest" width="240" height="300" decoding="async" /><span>Marketing</span></a>
-      </div>
       <div class="lp-act">
         <p class="lp-line">Photo, video and marketing in Colorado. Book with half, and pay the rest after you&rsquo;ve seen it all edited.</p>
         <a href="https://calendly.com/matthewfudala10623/booking" target="_blank" rel="noopener noreferrer" class="btn btn-acc btn-block" data-calendly data-umami-event="Book on calendar">Book your shoot</a>
         <p class="lp-fine">The 50% retainer is non-refundable. <a href="terms.html">Terms</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec shots-sec" id="services" aria-label="Services">
+    <div class="wrap">
+      <div class="lp-tiles">
+        <a href="real-estate.html"><img src="images/tile-realestate.jpg" alt="Front of a townhome" width="640" height="800" loading="lazy" decoding="async" /><span>Real Estate</span></a>
+        <a href="automotive.html"><img src="images/tile-automotive.jpg" alt="Blue supercar in motion" width="640" height="800" loading="lazy" decoding="async" /><span>Automotive</span></a>
+        <a href="events.html"><img src="images/tile-events.jpg" alt="Kids at a birthday party" width="640" height="800" loading="lazy" decoding="async" /><span>Events</span></a>
+        <a href="marketing.html"><img src="images/tile-marketing.jpg" alt="Server presenting a dish to a guest" width="640" height="800" loading="lazy" decoding="async" /><span>Marketing</span></a>
       </div>
       <div class="lp-rev" data-carousel aria-roledescription="carousel" aria-label="Client reviews"><div class="swipe" tabindex="0"><a href="#reviews"><span class="q">&ldquo;I&rsquo;ve worked with Mx Market Media multiple times and always see fast turnaround times and amazing quality.&rdquo;</span><span class="who">Emily &middot; Real Estate</span></a><a href="#reviews"><span class="q">&ldquo;From day one, he made the whole process easy and helped bring my vision to life.&rdquo;</span><span class="who">Adam &middot; Gym Coach</span></a><a href="#reviews"><span class="q">&ldquo;Mx Market Media helped me out a bunch with all of the UCCS content, and even a year later, I was able to get all of the footage and an amazing edit within the same week!&rdquo;</span><span class="who">Evolution Car Group &middot; Automotive</span></a></div><div class="dots"></div></div>
     </div>
@@ -1415,7 +1454,7 @@
   });
 
   var f = d.getElementById('follow'), hero = d.querySelector('.lp'), hdr = d.querySelector('.site-header'), off = false;
-  var quiet = ['work', 'reviews', 'faq', 'booking'].map(function (id) { return d.getElementById(id); });
+  var quiet = ['services', 'work', 'reviews', 'faq', 'booking'].map(function (id) { return d.getElementById(id); });
   function upd() {
     var h = window.innerHeight, past = hero.getBoundingClientRect().bottom;
     d.body.classList.toggle('lp-top', past > h * 0.45);
